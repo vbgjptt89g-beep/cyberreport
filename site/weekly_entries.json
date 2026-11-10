@@ -1,490 +1,530 @@
 [
   {
     "source": "Xataka",
-    "title": "Google recibe un revés ante el TJUE por el uso de noticias en Gemini y los medios ganan terreno para reclamar compensaciones",
-    "link": "https://www.xataka.com/robotica-e-ia/google-recibe-reves-tjue-uso-noticias-gemini-medios-ganan-terreno-para-reclamar-compensaciones",
-    "summary": "Una noticia puede llegar a millones de personas sin que todas ellas visiten el medio que la publicó. Durante años, los buscadores han servido como intermediarios entre quienes producen información y quienes quieren encontrarla, proporcionando un flujo de visitas que ayuda a sostener el negocio de la prensa digital. Sin embargo, la inteligencia artificial ha introducido un nuevo escenario: los usuarios pueden obtener respuestas directamente, sin necesidad de acceder a las fuentes originales . Para el lector puede resultar cómodo, pero para los medios plantea una cuestión de fondo sobre el valor de sus contenidos y cómo se remunera su trabajo. Esa tensión acaba de trasladarse a la justicia europea. Este martes, 3 de noviembre, el abogado general del Tribunal de Justicia de la Unión Europea (TJUE) , Maciej Szpunar, ha concluido que Gemini puede vulnerar los derechos de los editores cuando recupera y reutiliza sus publicaciones para generar respuestas en determinadas circunstancias. Su interpretación supone un revés para Google y abre una posible vía para futuras reclamaciones económicas por parte de los medios. Sin embargo, hay un matiz importante: se trata de unas conclusiones no vin",
-    "published": "2026-11-03T19:25:52+00:00",
-    "image": "https://i.blogs.es/845fb1/tjue-apps-ia/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "Olvídate de las sesiones de gimnasio de una hora: \"picar\" ejercicio a lo largo del día te da una fuerza parecida",
-    "link": "https://www.xataka.com/medicina-y-salud/olvidate-sesiones-gimnasio-hora-picar-ejercicio-a-largo-dia-te-da-fuerza-parecida-encima-te-pasas-mejor",
-    "summary": "Todos tenemos clara la importancia de hacer ejercicio . Otra cosa es que seamos capaces de reunir suficiente tiempo libre para practicarlo. Lógicamente, la salud es lo primero y deberíamos dedicarle el tiempo que merece, pero por desgracia nuestras rutinas no siempre nos lo permiten. Por eso, hace años que se estudian los beneficios del exercise snacking , una forma de entrenamiento que consiste, básicamente, en cambiar una sesión larga por varias sesiones cortas a lo largo del día. Hasta ahora se habían estudiado mayormente sus efectos cuando se usa para sustituir largos entrenamientos aeróbicos. Sin embargo, un equipo de científicos de la Universidad de Tongji, en China, acaba de demostrar que también es útil con el ejercicio de fuerza. El experimento. Para la realización de este estudio se contó con 45 voluntarios, todos ellos hombres estudiantes, acostumbrados al ejercicio de fuerza y con edades comprendidas entre los 18 y los 25 años. Se dividieron en tres grupos, uno control y dos experimentales. En los dos grupos experimentales hicieron un entrenamiento de 8 semanas, con tres días de ejercicio semanales. Cada uno de esos días, los del primer grupo hicieron una sola sesión co",
-    "published": "2026-11-03T19:01:28+00:00",
-    "image": "https://i.blogs.es/9028ab/sentadillas/1024_2000.jpeg"
+    "title": "España llega tarde al DAB+ pero llega: el estándar digital de radio que Europa lleva usando una década empieza su despliegue",
+    "link": "https://www.xataka.com/servicios/espana-llega-tarde-al-dab-llega-estandar-digital-radio-que-europa-lleva-usando-decada-empieza-su-despliegue",
+    "summary": "El Gobierno ha aprobado un real decreto que agrupa una serie de medidas de impulso para la tecnología de radio digital DAB+ (Digital Audio Broadcasting Plus). Con él se da el espaldarazo definitivo para arrancar la radio digital terrestre en España, un proyecto que llevaba décadas en el cajón y no termina de desplegarse. En este sentido, España llega con mucho retraso con respecto a otros países del viejo continente como Noruega, que preparaba el apagón de su FM para 2017, mientras aquí la radio digital seguía en pruebas. Con el nuevo decreto del Gobierno, se establecen normas y plazos, aunque se deja en el tintero fijar alguna fecha para que el dial de la FM deje de sonar. Qué cambia con el decreto . El Real Decreto 958/2026, publicado en el BOE no parte de cero ya que recoge parte del plan técnico ya previsto en 1999 y seguirá vigente aplicando ciertas modificaciones necesarias para impulsar la implantación de este nuevo estándar para la radio digital en España. Uno de los objetivos de la nueva normativa es hacer que DAB+ gane en cobertura de servicio. Esta tecnología permite agrupar varias emisoras en un mismo bloque de frecuencias de emisión, por lo que no es necesaria una frec",
+    "published": "2026-11-10T20:01:49+00:00",
+    "image": "https://i.blogs.es/4a7fad/israa-ali-gf3t1at2mw0-unsplash/1024_2000.jpeg"
   },
   {
     "source": "Hipertextual",
-    "title": "Roborock adelanta el Black Friday en El Corte Inglés con fuertes rebajas en robots aspiradores",
-    "link": "https://hipertextual.com/tecnologia/roborock-black-friday-el-corte-ingles-ofertas-aspiradores/",
-    "summary": "Roborock decidió adelantarse al Black Friday y anunció una serie de ofertas en El Corte Inglés que estarán disponibles hasta el 30 de noviembre. La campaña incluye rebajas en algunos de sus robots aspiradores más recientes, como los Q7 TF+, Qrevo Edge 2 Pro y Qrevo 2 ProX. Dependiendo del modelo, algunos descuentos alcanzan el […] Seguir leyendo: Roborock adelanta el Black Friday en El Corte Inglés con fuertes rebajas en robots aspiradores",
-    "published": "2026-11-03T18:58:00+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/roborock-ofertas.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+    "title": "Anthropic crea su propio Office con Claude y quiere cambiar tu forma de trabajar",
+    "link": "https://hipertextual.com/inteligencia-artificial/anthropic-claude-office-ia-herramientas-productividad/",
+    "summary": "Anthropic está a nada de salir a la bolsa y, como parte de su estrategia para la oferta pública inicial, la empresa ha lanzado su versión de Office impulsada por IA. En un evento para medios, el gigante tecnológico presentó nuevas funciones que convierten a Claude en una suite ofimática. Entre ellas se encuentra Claude […] Seguir leyendo: Anthropic crea su propio Office con Claude y quiere cambiar tu forma de trabajar",
+    "published": "2026-11-10T19:23:16+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/04/claude-laptop-1.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
   },
   {
     "source": "Xataka",
-    "title": "José Luis Gómez-Pardo, CEO de Nixval: \"La factura de agua de nuestro centro de datos es literalmente la del consumo de los baños\"",
-    "link": "https://www.xataka.com/empresas-y-economia/jose-luis-gomez-pardo-ceo-nixval-factura-agua-nuestro-centro-datos-literalmente-consumo-banos",
-    "summary": "Pocas infraestructuras tecnológicas han causado tanta controversia durante los últimos años como los centros de datos. Aunque su existencia precede a la inteligencia artificial, ha sido desde su auge cuando han cobrado una inusitada relevancia pública. Las ingentes necesidades de cómputo de los LLM han provocado que las grandes tecnológicas desplieguen enormes cantidades de centros de datos por todo el mundo, España incluida. Las cifras hablan por sí solas: solo en nuestro país hay más de un centenar de centros de datos construidos o previstos, con un total de 2,9 GW de potencia; a nivel internacional, las cinco grandes tecnológicas estadounidenses gastarán este año unos 900.000 millones de dólares , sin duda la factura más elevada que deja la IA. La descomunal inversión en centros de datos es a día de hoy el factor limitante más claro para la rentabilidad de la IA, fruto de los costes siempre crecientes que representan. Y en paralelo ha sucedido otra cosa: los centros de datos han sido instrumentalizados políticamente. Al ser poco intensivos en mano de obra, ocupar mucho espacio y consumir mucha energía, su construcción ha despertado recelos tanto en las poblaciones locales como e",
-    "published": "2026-11-03T18:30:00+00:00",
-    "image": "https://i.blogs.es/9b8291/jose-luis-gomez-pardo-nixval-entrevista/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "\"Cada vez estoy más cerca\". Un policía explica cómo encontrar un iPhone robado",
-    "link": "https://www.applesfera.com/tutoriales/cada-vez-estoy-cerca-policia-explica-como-encontrar-iphone-robado",
-    "summary": "Imagina que te roban el iPhone, abres Buscar y el mapa te lleva hasta un parking. Sabes que está por ahí, pero hay decenas de coches y no tienes ni idea de cuál es el tuyo . Enric Serrano , policía y divulgador de seguridad con unos 330.000 seguidores en Instagram, ha enseñado en un vídeo cómo dar ese último paso. Con la Búsqueda de precisión, el iPhone te dice a cuántos metros está lo que buscas y hacia dónde caminar. Él va siguiendo la flecha entre los coches hasta dar con él. Lo hace buscando a una persona y no un iPhone, pero d e ahí sale una idea que puede venirnos muy bien para dejarlo todo preparado antes de que nos roben el móvil. Aunque esperemos que algo así nunca llegue a pasar. Vamos a ver cómo funciona. Un parking, muchos coches y una flecha El vídeo empieza con una escena que todos nos hemos temido alguna vez. Un iPhone robado y nosotros tras su búsqueda . El mapa nos lleva hasta un parking y sabemos que está por ahí, pero entre tantos coches no hay manera de saber en cuál. Es aquí cuando el policía abre la app Buscar y, en cuanto el iPhone conecta, empieza a ver a cuántos metros está y hacia dónde tiene que caminar. Va siguiendo la flecha entre los coches y cada vez ",
-    "published": "2026-11-03T18:01:30+00:00",
-    "image": "https://i.blogs.es/3c41e9/iphone-robado/1024_2000.jpeg"
-  },
-  {
-    "source": "Hipertextual",
-    "title": "‘GTA 6’ confirma fecha y hora de la precarga: desde cuándo lo podrás instalar en tu PS5 o Xbox",
-    "link": "https://hipertextual.com/videojuegos/gta-6-fecha-y-hora-del-inicio-de-la-precarga-en-ps5-y-xbox/",
-    "summary": "Cada día que pasa, el hype por GTA 6 está un poco más alto. El nuevo juego de Rockstar Games estará disponible a partir del jueves 19 de noviembre y tiene todo para ser el lanzamiento más grande de la historia de los videojuegos. Con tamaña expectativa, toda noticia sobre su lanzamiento dispara la ilusión […] Seguir leyendo: ‘GTA 6’ confirma fecha y hora de la precarga: desde cuándo lo podrás instalar en tu PS5 o Xbox",
-    "published": "2026-11-03T17:55:32+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/Official_Cover_Art_landscape-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-  },
-  {
-    "source": "Xataka",
-    "title": "La salida a bolsa de Anthropic conseguirá algo tan poco habitual como que el 80% de su plantilla se haga millonaria",
-    "link": "https://www.xataka.com/empresas-y-economia/salida-a-bolsa-anthropic-conseguira-algo-poco-habitual-como-que-80-su-plantilla-se-haga-millonaria",
-    "summary": "2026 está siendo un año de infarto para los gestores de fondos, no solo por el nivel de beneficios que está reportando a los inversores las cotizaciones estratosféricas de las grandes tecnológicas, sino por la salida a bolsa de los nuevos pesos pesados de la IA como SpaceX o Anthropic. La salida a bolsa de SpaceX ya hizo millonarios a muchos de sus empleados, pero en el caso de Anthropic, el fenómeno se intensifica y el resultado es que ocho de cada diez empleados de Dario Amodei y sus socios serán millonarios el día después de esa salida a bolsa. Cuatro de cada cinco . La empresa ya presentó su documento ante la SEC y, según informó Bloomberg, quiere debutar hacia mediados del mes de noviembre. Aún no se ha fijado un precio de salida para su cotización ni una fecha concreta, pero se habla de una valoración de entre 1,5 y 2 billones de dólares . Según recoge The Observer , un informe de la plataforma financiera Hill reparte el botín de sus empleados por tramos. Sumados todos ellos, salen unos 4.250 nuevos millonarios de entre los 5.300 empleados que Anthropic declaraba en su informe S-1 ante la autoridad bursátil norteamericana. Eso representa el 80% de la plantilla, una suma que n",
-    "published": "2026-11-03T17:47:31+00:00",
-    "image": "https://i.blogs.es/a9450b/53201932199_6923580f86_k/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "La UE autoriza la compra de la matriz de MediaMarkt por el gigante chino JD.com por 2.200 millones de euros",
-    "link": "https://www.xataka.com/empresas-y-economia/ue-autoriza-compra-matriz-mediamarkt-gigante-chino-jd-com-2-200-millones-euros",
-    "summary": "Si vives en España o en buena parte de Europa, seguramente conozcas MediaMarkt . Sus tiendas de electrónica , con esos característicos carteles rojos y blancos, forman parte del paisaje comercial de numerosas ciudades. Es fácil que alguna vez hayas entrado en una de ellas para comprar un móvil, un ordenador o simplemente echar un vistazo a las últimas novedades tecnológicas. Lo que probablemente te resulte menos familiar es el nombre de JD.com , un gigante chino del comercio electrónico que ahora está a punto de hacerse con el control de la empresa que está detrás de esas tiendas. El paso decisivo ha llegado desde Bruselas. Este 3 de noviembre, la Comisión Europea ha autorizado, con condiciones , la adquisición de Ceconomy, el grupo alemán propietario de MediaMarkt y Saturn. La oferta, anunciada en julio de 2025 , fijó un precio de 4,60 euros por acción y valoró la totalidad del capital en unos 2.200 millones de euros, aproximadamente 2.500 millones de dólares , una cifra que no equivale al desembolso efectivo del comprador. El visto bueno europeo despeja el último obstáculo regulatorio pendiente, pero no significa que la compra ya se haya completado. La compañía china espera cerra",
-    "published": "2026-11-03T17:45:00+00:00",
-    "image": "https://i.blogs.es/147bce/mediamarkt-jd/1024_2000.jpeg"
+    "title": "El Black Friday de PcComponentes ya ha empezado con descuentos de hasta el 60 % en portátiles, móviles, videojuegos y más",
+    "link": "https://www.xataka.com/seleccion/black-friday-pccomponentes-ha-empezado-descuentos-60-portatiles-moviles-videojuegos",
+    "summary": "Sí, el Black Friday ya ha comenzado en varias tiendas de España. Eso es una muy buena noticia para nuestro bolsillo, puesto que podemos lanzarnos a comprar casi cualquier dispositivo a precios que no solemos ver el resto del año. Una de las tiendas que más variedad de descuentos tiene activos ahora mismo es PcComponentes , que tiene, solo hasta el 29 de noviembre, descuentos de hasta el 60 % en móviles, ordenadores, electrodomésticos y mucho más . PcCom Ready Intel Core i7-14700KF / 32GB / 1TB SSD / RTX 5060 Blanco / Windows 11 Home PVP en PcComponentes — 1.499,00 € El precio podría variar. Obtenemos comisión por estos enlaces Más allá de los precios, también cabe destacar que tenemos envío gratis en pedidos a partir de 50 euros y devoluciones ampliadas hasta mediados de enero , por lo que también es ideal si queremos adelantar nuestras compras de Navidad. Hay mucho donde elegir, pero nosotros os hemos hecho una selección de cinco ofertas que nos llaman mucho la atención: Portátil Lenovo IdeaPad Slim 3 por 649 euros , precio mínimo histórico para un equipo ideal tanto para trabajar como para estudiar. PcCom Ready por 1.499 euros , un PC gaming premontado pensado para jugar a 1080p ",
+    "published": "2026-11-10T18:45:50+00:00",
+    "image": "https://i.blogs.es/abd0ad/pccomponentes-zelda-black-friday-portada/1024_2000.jpeg"
   },
   {
     "source": "MuyComputer",
-    "title": "DLSS 5 llega a Hogwarts Legacy y amplía su catálogo en noviembre",
-    "link": "https://www.muycomputer.com/2026/11/03/dlss-5-llega-a-hogwarts-legacy-y-amplia-su-catalogo-en-noviembre/",
-    "summary": "DLSS 5 está demostrando que los gráficos de un videojuego pueden mejorar considerablemente incluso años después de su lanzamiento, y sin necesidad de rehacer sus escenarios, personajes o motor gráfico. Durante mucho tiempo, las grandes mejoras visuales dependían de actualizaciones de texturas, nuevos efectos de iluminación o versiones remasterizadas. Ahora, el renderizado neuronal abre otra […] La entrada DLSS 5 llega a Hogwarts Legacy y amplía su catálogo en noviembre se publicó primero en MuyComputer .",
-    "published": "2026-11-03T17:27:39+00:00",
+    "title": "Rockstar confirma que GTA VI se podrá jugar en Xbox One a través de la nube",
+    "link": "https://www.muycomputer.com/2026/11/10/rockstar-confirma-que-gta-vi-se-podra-jugar-en-xbox-one-a-traves-de-la-nube/",
+    "summary": "A poco más de una semana del lanzamiento del videojuego más esperado de los últimos años, Rockstar Games ha confirmado que Grand Theft Auto VI se podrá jugar también en Xbox One, la anterior generación de las consolas de Microsoft, gracias al juego en la nube. La compañía lo ha anunciado en su último comunicado, […] La entrada Rockstar confirma que GTA VI se podrá jugar en Xbox One a través de la nube se publicó primero en MuyComputer .",
+    "published": "2026-11-10T18:24:47+00:00",
+    "image": ""
+  },
+  {
+    "source": "Hipertextual",
+    "title": "Meta lanza una actualización urgente para sus gafas inteligentes: si tienes este modelo, descárgala cuanto antes",
+    "link": "https://hipertextual.com/tecnologia/meta-actualizacion-urgente-gafas-sobrecalentamiento/",
+    "summary": "Meta ha lanzado una actualización de emergencia para algunas de sus gafas inteligentes. Luego de que decenas de usuarios reportaran problemas de sobrecalentamiento, la compañía desplegó un parche que corrige el aumento excesivo de temperatura. La medida afecta a determinados modelos de las Meta Glasses, una familia de gafas más baratas que las Ray-Ban y […] Seguir leyendo: Meta lanza una actualización urgente para sus gafas inteligentes: si tienes este modelo, descárgala cuanto antes",
+    "published": "2026-11-10T18:06:00+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/meta-glasses.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "Applesfera",
+    "title": "Nuevo macOS 28 - Todo lo que sabemos de la próxima gran actualización de los Mac",
+    "link": "https://www.applesfera.com/nuevo/apple-macos-28-informacion",
+    "summary": "Aunque está aún lejos, ya se empieza hablar de la próxima gran actualización para los Mac . Una para la que no hará falta cambiar de ordenador, ya que se trata del software. macOS 28 está ya asomando en el horizonte y repasamos aquí todo lo que se sabe al respecto. Índice de Contenidos (13) ¿Cuál es la última versión de macOS? ¿Cuándo se presenta macOS 28? ¿Cuándo lanzará Apple macOS 28? ¿Qué Mac serán compatibles con macOS 28? MacBook Neo MacBook Air MacBook Pro iMac Mac mini Mac Studio Mac Pro ¿Qué novedades se esperan para macOS 28? ¿Cómo se llamará macOS 28? ¿Cuál es la última versión de macOS? Es macOS 27 Golden Gate la última actualización de Apple para los Mac. La versión 27.0, que fue la primera, se lanzó el 14 de septiembre de 2026 y a esa actualización le han ido siguiendo actualizaciones intermedias con novedades visuales, funcionales y/o parches de seguridad. De hecho, se espera que macOS 27 siga recibiendo actualizaciones hasta, como mínimo, agosto de 2027. Por tanto, está será la versión estable vigente incluso cuando ya se haya presentado oficialmente macOS 28. ¿Cuándo se presenta macOS 28? Apple suele presentar sus nuevos sistemas operativos en la WWDC (World Wide D",
+    "published": "2026-11-10T18:01:49+00:00",
+    "image": "https://i.blogs.es/92977d/macos-28/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "La fusión de Warner y Paramount sigue haciendo rodar cabezas: James Gunn sale de DC y su proyecto de universo se desmorona",
+    "link": "https://www.xataka.com/cine-y-tv/fusion-warner-paramount-sigue-haciendo-rodar-cabezas-james-gunn-sale-dc-su-proyecto-universo-se-desmorona",
+    "summary": "'Superman' recaudó 618 millones y dio beneficios. 'Clayface' superó en recaudación el doble de su presupuesto. No son cifras comparables a las de Marvel, pero son muy competentes. Sin embargo, un matiz del contrato de James Gunn ha acabado llevando a su salida y la de Peter Safran como grandes responsables del Universo DC en la pantalla. Qué ha pasado. El viernes 6 de noviembre, David Ellison y Ynon Kreiz, consejeros delegados de Skydance, se presentaron en los despachos de Gunn y Safran en el estudio de Warner en Burbank. Les dijeron que las garantías que habían recibido semanas antes de que se respetaría su plan de relanzamiento del universo DC en cine ya no valían , según un artículo de The Hollywood Reporter de donde salen muchas de las intrahistorias de este despido. Gunn ha terminado de rodar 'Man of Tomorrow', la secuela de su 'Superman' , y estaba escribiendo una tercera entrega. Seguía así el plan de estrenar una película de Superman cada dos años, con la posibilidad de que la saga acabara desembocando en la presentación de la Liga de la Justicia. En Xataka Las flojas previsiones de taquilla de Supergirl no son por su calidad, sino por su fecha de estreno, la peor posible ",
+    "published": "2026-11-10T17:31:49+00:00",
+    "image": "https://i.blogs.es/f7269e/james_gunn_-53817354521-/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "Nuevo tráiler de ‘GTA VI’ y ya sabemos lo que significa eso de “mejor en PS5” y cómo poder jugar en Xbox One",
+    "link": "https://www.xataka.com/videojuegos/nuevo-trailer-gta-vi-sabemos-que-significa-eso-mejor-ps5-como-poder-jugar-xbox-one",
+    "summary": "Queda poco más de una semana para que podamos jugar a ' GTA VI' y Rockstar, que durante mucho tiempo se mantuvo en un perfil bajo, lleva tiempo con la maquinaria del marketing a toda potencia . Hoy han soltado un nuevo tráiler con alguna secuencia nueva, pero sobre todo han arrojado algo de luz a tres temas importantes. Entre ellos, las mejoras de 'Grand Theft Auto VI' en PS5 Pro y, para variar, detalles sobre la versión de Xbox. 'GTA VI' en PS5 Pro Hasta ahora, el contenido que hemos visto del juego se ha mostrado en una PS5 . La consola de Sony es la base en la promoción del título y ya sabemos cómo suele funcionar esto: si hay acuerdos de por medio, las versiones de otras plataformas se mencionan lo mínimo posible. Además, todo apuntaba que lo que habíamos visto hasta ahora era en la PS5 base , la consola de 2020, por lo que había quienes nos preguntábamos qué mejoras tendría en PS5 Pro . Han tardado, pero por fin han dado respuesta: \"La experiencia visual en PlayStation 5 Pro no tiene parangón, ya que presenta una mayor claridad de imagen gracias a PlayStation Spectral Super Resolution (PSSR) y sombras con trazado de rayos, disponibles exclusivamente en PlayStation 5 Pro\". En X",
+    "published": "2026-11-10T17:16:26+00:00",
+    "image": "https://i.blogs.es/231140/jason_lucia_lock_and_load_landscape/1024_2000.jpeg"
+  },
+  {
+    "source": "Hipertextual",
+    "title": "‘GTA 6’ estará en Xbox Cloud Gaming desde el primer día: gran noticia si tienes una Xbox One, pero no si usas un PC",
+    "link": "https://hipertextual.com/videojuegos/gta-6-estara-en-xbox-cloud-gaming-desde-el-primer-dia/",
+    "summary": "GTA 6 estará disponible en Xbox Cloud Gaming desde el primer día, ha confirmado Rockstar Games. El estudio ha revelado que su nuevo (y muy esperado) título se incorporará al catálogo de Microsoft para jugar desde la nube el próximo 19 de noviembre, en simultáneo con su debut en PS5 y Xbox Series X|S. Aunque […] Seguir leyendo: ‘GTA 6’ estará en Xbox Cloud Gaming desde el primer día: gran noticia si tienes una Xbox One, pero no si usas un PC",
+    "published": "2026-11-10T17:02:03+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/Jason_Lucia_Lock_And_Load_ultrawide-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "Applesfera",
+    "title": "El súper barco Venus de Steve Jobs sigue siendo un misterio a día de hoy. Y la historia de su creación no es para menos",
+    "link": "https://www.applesfera.com/curiosidades/super-barco-venus-steve-jobs-sigue-siendo-misterio-a-dia-hoy-historia-su-creacion-no-para-2",
+    "summary": "Parece de ciencia ficción: de los muchos productos que Steve Jobs co-diseño a lo largo de su vida, como el iPod, el iPhone, el iPad y el Mac, hay uno que destaca sobre el resto. En cuanto a diseño, sabemos que también estuvo involucrado en el del Apple Park y, mucho menos conocido, en un pequeño proyecto personal llamado Venus . Sí, el mismo que chocó contra otro yate de un millonario mexicano. Venus es el nombre del superyate que Steve Jobs diseñó junto a Philippe Starck, el famoso creador parisino. Un yate del que se sabe muy poco, pero que desde que fue botado en 2012 y concebido en 2007 hemos ido conociendo los detalles de una historia de lo más sorprendente. Una que nos deja ante uno de los barcos más icónicos de cuantos podemos ver en cualquier puerto . \" Objeto indefinido de aluminio y cristal \", llegaron a definirlo. Venus, como la divinidad romana del amor Corría el tiempo del lanzamiento del iPhone original cuando Steve Jobs decidió que era el momento de tener su propio yate. Llevaba ya años dándole vueltas a la idea , entre otras porque había estado yendo de vacaciones al yate de su amigo Larry Ellison, fundador de Oracle, y pensaba que debía tener el suyo. Tras repasar ",
+    "published": "2026-11-10T17:01:50+00:00",
+    "image": "https://i.blogs.es/4c033f/steve-jobs-barco/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "Anthropic ha descubierto lo que mi madre ya sabía: la IA cuida mejor las cosas cuando cree que son suyas",
+    "link": "https://www.xataka.com/robotica-e-ia/anthropic-ha-descubierto-que-mi-madre-sabia-cuidas-mejor-cosas-cuando-crees-que-tuyas-a-su-ia-le-pasa-codigo",
+    "summary": "No es que tuviese demasiadas cosas cuando era pequeño, en mi familia nos apretábamos el cinturón. Por eso cuidaba cada juguete como si fuera un tesoro, porque realmente era tal que así: si rompía algo, me quedaba sin jugar. Esto es algo que siempre me recalcó mi madre: \"Cuídalo, que es tuyo\". Y es justo lo que Anthropic recomienda decirle a Fable 5.2 . La receta para mejorar el código . Todos los modelos de IA alucinan en mayor o menor medida, lo mejor es no fiarse por completo de cualquier cosa que creen. En el código también se aplica, incluso cuando quien está detrás son grandes modelos como el nuevo Fable 5.2. Y este tiene, además, una manía: si no sabe de quién es el código, añade al que ya existe aunque se repita. Y avisa de los problemas detectados en lugar de arreglarlos. Según ha explicado Anthropic en su guía para sacarle partido al modelo, Fable 5.2 se comporta de forma distinta según según de quién crea que es el código que está tocando. Un detalle que destacó Simon Willison . En Xataka Pulsar “Sí, y no vuelvas a preguntar” en Claude Code parecía inofensivo. Ha acabado filtrando miles de contraseñas en GitHub En palabras de la propia Anthropic: \"Cuando el prompt dice qu",
+    "published": "2026-11-10T16:31:47+00:00",
+    "image": "https://i.blogs.es/5c350d/portada-ordenador-codigo/1024_2000.jpeg"
+  },
+  {
+    "source": "Hipertextual",
+    "title": "Google lanza Gemini 4 Carbon para todos: así es su modelo más potente",
+    "link": "https://hipertextual.com/tecnologia/gemini-4-carbon/",
+    "summary": "Google ha anunciado el lanzamiento de Gemini 4 Carbon, la nueva versión de su IA que ya está disponible para desarrolladores, empresas, científicos y... usuarios en general, por lo que si eres usuario de la IA de la compañía, ya puedes probarlo. Hasta ahora, solo estaba disponible a través del Programa Fairwind y limitado para […] Seguir leyendo: Google lanza Gemini 4 Carbon para todos: así es su modelo más potente",
+    "published": "2026-11-10T16:16:37+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/09/GEMINI-4.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "Xataka",
+    "title": "Renovar tu casa sale más barato gracias al Black Friday de Leroy Merlín y sus descuentos de hasta el 25%",
+    "link": "https://www.xataka.com/seleccion/renovar-tu-casa-sale-barato-gracias-al-black-friday-leroy-merlin-sus-descuentos-25",
+    "summary": "Hace ya tiempo que el mes de noviembre se ha convertido en el mes del Black Friday . Lo que comenzó siendo un día seleccionado para aprovechar algunas de las mejores ofertas del año, se ha convertido en cuatro semanas repletas de descuentos en prácticamente todo tipo de tiendas. Sin ir más lejos, Leroy Merlín ya ha empezado con su Black Friday , y ha traído con él descuentos muy interesantes. Revestimiento de pared de palillería efecto 3D MDF Artens Ravik roble de 260x30cm PVP en Leroy Merlin — 36,59 € El precio podría variar. Obtenemos comisión por estos enlaces Si echamos un ojo a las ofertas, podemos encontrar descuentos de hasta el 25% en todo tipo de productos para el hogar. Si necesitas renovar tu cocina, puedes encontrar grifos, encimeras e incluso cocinas completas. Pero, además, también podemos encontrar productos para el baño, los dormitorios o toda la casa en general. A continuación os dejamos una selección de las más interesantes: Revestimiento de pared MDF Artens Ravik por 36,49 euros , ideal para decorar cualquier estancia. Cocina en kit Eleki blanca por 279,00 euros , una opción muy interesante para pisos pequeños. Espejo de baño redondo Teide por 86,99 euros , perfe",
+    "published": "2026-11-10T16:15:49+00:00",
+    "image": "https://i.blogs.es/03ddd3/leroy-merlin-fachada/1024_2000.jpeg"
+  },
+  {
+    "source": "Hipertextual",
+    "title": "Roborock no quiere que limpies más: ofertas del Black Friday de hasta el 56%",
+    "link": "https://hipertextual.com/ofertas-descuentos/ofertas-roborock-black-friday/",
+    "summary": "Una vez que pruebas un robot aspirador, ya no puedes vivir sin él. Y es que uno se acostumbra de manera muy sencilla a programar la limpieza de su casa, irse a trabajar y al regresar, tener la casa limpia. Roborock es sin duda el gran referente en la limpieza del hogar, con algunos de […] Seguir leyendo: Roborock no quiere que limpies más: ofertas del Black Friday de hasta el 56%",
+    "published": "2026-11-10T16:05:12+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/Generica-BF.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "Applesfera",
+    "title": "\"Es imposible de detectar\": casi transfiere 1.468 euros a un estafador que se coló en su conversación de WhatsApp",
+    "link": "https://www.applesfera.com/seguridad/imposible-detectar-casi-transfiere-1-468-euros-a-estafador-que-se-colo-su-conversacion-whatsapp",
+    "summary": "Desconfiar de un mensaje que te pide dinero con prisas es algo que casi todos hemos aprendido a hacer, sobre todo si llega desde un número que no tenemos guardado. Por eso las estafas más peligrosas son las que llegan por donde esperas recibir noticias de los tuyos, como las que investiga la Guardia Civil de Cantabria , donde los delincuentes escriben a los contactos desde la cuenta real de la víctima. Ahora la influencer Teresa Bass ha comentado otra estafa en un reel que supera los 4 millones de visualizaciones. Según cuenta ella misma, una conversación por WhatsApp con una amiga de muchos años sobre un viaje acabó en una petición de transferencia de 1.468 euros . Y las frases de la estafa llegaron mezcladas con las de su amiga Susana. Teresa no llegó a transferir nada porque pidió un audio para comprobar que era ella. Y menos mal. Una amiga que nunca le había pedido ni un euro Todo empezó como una charla cualquiera. Susana, su amiga, estaba organizando un viaje y le contaba que tenía un problema con una cosa. Teresa le respondía con la naturalidad de quien lleva años hablando con ella. A continuación llegó la petición de ayuda. Una transferencia de 1.468 euros a una cuenta porqu",
+    "published": "2026-11-10T16:01:49+00:00",
+    "image": "https://i.blogs.es/4103fc/whatsapp/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "AEMET ha confirmado que Charles superará el umbral de ciclogénesis explosiva y el problema no es la lluvia: son las rachas de viento de hasta 140 km/h",
+    "link": "https://www.xataka.com/ecologia-y-naturaleza/aemet-ha-confirmado-que-charles-superara-umbral-ciclogenesis-explosiva-problema-no-lluvia-rachas-viento-140-km-h",
+    "summary": "A las 05:40 del 28 de enero de 2026, una estación meteorológica situada en un parque eólico al suroeste de Coimbra marcó una racha de 208,8 km/h . Es, hasta la fecha, la velocidad más alta que se ha registrado en el interior de la península Ibérica. Pues bien, si todo sale como dicen algunos modelos , ese récord podría estar a punto de romperse. Por si acaso, Portugal ya ha ordenado cerrar sus colegios este miércoles y muchas escuelas a este lado de la raya han seguido el mismo camino. El motivo no es Charles, como tampoco lo fue Kristin aquel 28 de enero: es un fenómeno conocido como 'chorro en aguijón'. El problema es que una ciclogénesis explosiva como la que tenemos encima es un terreno abonado para que se repita. Y, aunque no lo haga, rachas de 140 km/h en superficie sobre la Península es algo muy poco habitual (más allá de cabos y cumbres) . Y extremadamente peligroso. En Xataka Quedan 24 horas para prepararnos ante una ciclogénesis explosiva de récord y AEMET ya señala la sierra de Gredos Lo que está confirmado. AEMET explicaba este martes que la presión en el centro de Charles va a caer 19 hectopascales en 24 horas. A las latitudes por las que se mueve (entre 35 y 38° N) el",
+    "published": "2026-11-10T15:48:37+00:00",
+    "image": "https://i.blogs.es/f05d67/captura-de-pantalla-2026-11-09-a-las-17.27.33/1024_2000.png"
+  },
+  {
+    "source": "Xataka",
+    "title": "Un ingeniero camerunés ha creado un enfriador solar que puede reducir la temperatura de una habitación en más de 20 grados",
+    "link": "https://www.xataka.com/energia/ingeniero-camerunes-ha-creado-enfriador-solar-que-puede-reducir-temperatura-habitacion-20-grados",
+    "summary": "Un joven ingeniero de Camerún ha construido un enfriador solar de terracota capaz de bajar la temperatura de una habitación en más de 20 grados centígrados. Teniendo en cuenta el calor extremo del Sahel, podría ayudar a muchas personas a conseguir un entorno mucho más fresco en sus casas. Lo curioso es que el invento también carga móviles y cuenta con iluminación. Y su creador afirma que es lo suficientemente barato para cualquier hogar. Una solución ecológica . La refrigeración es una necesidad básica en el Sahel, pero el aire acondicionado convencional es caro de comprar y de utilizar, y la electricidad de la red es poco fiable en muchos lugares. Didier Dinamou, ingeniero energético y fundador de la startup D.Y. Innovation, sostiene que la respuesta tampoco implica tecnología avanzada de climatización. En una entrevista en vídeo con Brut Afrique en 2025, afirmaba que su sistema utiliza materiales locales de gran abundancia, lo que mantiene bajos los costes de producción. Para Dinamou es una solución accesible y ecológica para África. Cómo funciona. El sistema se basa en la refrigeración evaporativa, con paneles solares que alimentan toda la unidad. Según Dinamou, el agua llena un",
+    "published": "2026-11-10T15:45:48+00:00",
+    "image": "https://i.blogs.es/7a3988/10944632_upscayl_2x_realesrgan-x4plus/1024_2000.png"
+  },
+  {
+    "source": "Xataka",
+    "title": "El Google Pixel 11 se adelanta al Black Friday con el mejor precio que ha tenido hasta ahora",
+    "link": "https://www.xataka.com/seleccion/hace-falta-esperar-al-black-friday-google-pixel-11-no-se-espera-baja-precio-todo-alto",
+    "summary": "Las tiendas ya no esperan al Viernes Negro para celebrar sus campañas por el Black Friday. Desde principios de noviembre han ido adelantando ofertas bastante atractivas, y ahora ha llegado la mejor: MediaMarkt ha bajado el Google Pixel 11 hasta los 668,22 euros . Para conseguir este precio hay que aprovechar los dos descuentos disponibles: Descuento directo al comprar desde la app. Descuento adicional utilizando el cupón PIXEL111MM . Si lo prefieres, hay otros modelos de la misma generación que han bajado de precio con los mismos descuentos: Google Pixel 11 por 668,22 euros . Google Pixel 11 Pro por 824,22 euros . Google Pixel 11 Pro XL por 980,22 euros . Google Pixel 11 (256 GB) PVP en MediaMarkt (desde app) — 668,22 € El Corte Inglés — 799,90 € Amazon — 999,00 € El precio podría variar. Obtenemos comisión por estos enlaces Un móvil pequeño y con buen apartado fotográfico En lo que se refiere al Google Pixel 11 , que es el modelo de su generación que se queda con mejor precio, hablamos de un smartphone que es ideal para aquellas personas que busquen un teléfono compacto. Incorpora una pantalla de 6,3 pulgadas que ofrece una muy buena experiencia consumiendo contenido multimedia, p",
+    "published": "2026-11-10T15:15:47+00:00",
+    "image": "https://i.blogs.es/62f026/google-pixel-11/1024_2000.jpeg"
+  },
+  {
+    "source": "Applesfera",
+    "title": "Sabíamos que iba a llegar: Apple ya cobra por usar más su IA",
+    "link": "https://www.applesfera.com/servicios-apple/sabiamos-que-iba-a-llegar-apple-cobra-usar-su-ia",
+    "summary": "Casi todos los servicios de inteligencia artificial funcionan igual. Te dejan probarlos gratis hasta un límite y, si quieres más, toca pasar por caja. Apple Intelligence era la excepción , porque todas sus funciones han sido gratuitas en los dispositivos de Apple, aunque la propia Apple había avisado de que no iba a ser así para siempre. De hecho, Tim Cook dijo en una presentación de resultados que habría gente que querría usar mucho la IA y que preparaban opciones de mejora , con iCloud+ como punto de partida. Pues ese primer plan de pago ha llegado. El primer plan de pago de Apple por uso de IA aparece en la app Logic Pro. El programa de composición musical para Mac ha estrenado nuevas funciones de inteligencia artificial. Entre ellas, una especie de IA agéntica que te permite pedir al programa mediante chat las cosas que quieres crear o hacer. Se trata de una compra única de 49,99 dólares que te daría mayor capacidad de IA durante doce meses. No es una suscripción como tal, sino una ampliación o contratación de más tokens. Algo que por ahora solo está ligado a las aplicaciones de Apple Creator Studio , la suite creativa de Apple. Y ha empezado por Logic Pro. Lo que sabemos de un",
+    "published": "2026-11-10T15:01:50+00:00",
+    "image": "https://i.blogs.es/365303/cobrar-apple-intelligence/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "La Séptima necesitaba un 1,5% para ser rentable: ayer con Pedro Sánchez consiguió un 14,2%",
+    "link": "https://www.xataka.com/cine-y-tv/entrevista-a-pedro-sanchez-septima-alcanza-su-quinto-dia-unas-cifras-audiencia-que-no-esperaba-2028",
+    "summary": "El plan de negocio de La Séptima situaba su meta en un 3% de cuota dentro de dos años. La cadena ya lo rebasó en su primer fin de semana y ahora, tras una entrevista en plató con Pedro Sánchez, deja atrás a laSexta. Parte de la explicación está en un número: el 101, íntimamente relacionado con la resintonización necesaria para acceder al canal. El dato. La entrevista de Javier Ruiz a Pedro Sánchez en 'La última hora' reunió el lunes 9 de noviembre a 2.160.000 espectadores y un 14,2% de cuota entre las 21:31 y las 22:39. Ese pico arrastró la media diaria de la cadena hasta el 5,8%, seis décimas por encima de laSexta. Lo más extraordinario es que estamos hablando de solo el quinto día de vida de la cadena. El fin de semana. Las mejores cifras del fin de semana las firmaron espacios menos ligados a la actualidad dura: el 'Fin de semana' de Luján Argüelles alcanzó el sábado un 5,7% en su franja y superó a 'El precio justo' de Telecinco, que se quedó en el 4,3%. Ese mismo día, 'La comedia nacional' de Héctor de Miguel sumó un 4,5% y 373.000 espectadores, mientras que las dos películas con las que La Séptima afrontó el prime time , 'Infiltrada' y 'Bangkok Dangerous', se quedaron en un 1,",
+    "published": "2026-11-10T15:01:49+00:00",
+    "image": "https://i.blogs.es/75b694/captura-de-pantalla-2026-11-10-a-las-12.19.42/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "Pulsar “Sí, y no vuelvas a preguntar” en Claude Code parecía inofensivo. Ha acabado filtrando miles de contraseñas en GitHub",
+    "link": "https://www.xataka.com/robotica-e-ia/pulsar-no-vuelvas-a-preguntar-claude-code-parecia-inofensivo-ha-acabado-filtrando-miles-contrasenas-github",
+    "summary": "Si en algo son característicos los modelos de IA generativa es en su persistencia preguntando. Porque no pueden terminar una intervención sin decirte: \"¿Quieres que haga algo más?\". Lo llevan en su ADN, los LLM son sistemas predictivos que necesitan seguir adelante. Las herramientas actuales permiten restringir ese comportamiento, aunque el resultado podría no ser el que se espera. El problema . Claude Code puede funcionar en modo automático, aunque siempre va a preguntarle al usuario cómo continuar si necesita tomar una decisión que sea trascendente. Para ser menos pesado, la aplicación incluye un selector de \"Sí, y no vuelvas a preguntar\", la típica opción que marcas cuando eliminas una carpeta y resulta que tiene demasiadas cosas dentro. \"Sí a todo\" y que pase lo que tenga que pasar. En el caso de Claude Code, marcar la casilla de no volver a preguntar implicaba que el comando aprobado se guardaba tal cual, con las contraseñas que llevase escritas, en un archivo que podía acabar en el código elaborado por la IA. Como descubrieron en Apiiro , así se filtraban contraseñas de bases de datos, el login de los servidores SSH del usuario, claves privadas y hasta tokens de GitHub y clav",
+    "published": "2026-11-10T14:31:51+00:00",
+    "image": "https://i.blogs.es/f4078b/claude-code-secretos-portada-2/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "ASUS presenta la gráfica externa, XG Core Radeon",
+    "link": "https://www.muycomputer.com/2026/11/10/asus-presenta-la-grafica-externa-xg-core-radeon/",
+    "summary": "ASUS ha presentado la XG Core Radeon RX 9060 XT LP de 16 GB GDDR6, una solución gráfica externa compacta que permite añadir la potencia de una gráfica dedicada en ordenadores portátiles, mini-PCs o máquinas de mano para juegos compatibles mediante una simple conexión por USB. ASUS ha ampliado este mes su catálogo de soluciones […] La entrada ASUS presenta la gráfica externa, XG Core Radeon se publicó primero en MuyComputer .",
+    "published": "2026-11-10T14:12:18+00:00",
     "image": ""
   },
   {
     "source": "Xataka",
-    "title": "El túnel de la A-5 de Madrid ya tiene fecha de fin: los coches circularán bajo la autovía a partir de diciembre",
-    "link": "https://www.xataka.com/movilidad/tunel-a-5-madrid-tiene-fecha-fin-coches-circularan-autovia-a-partir-diciembre",
-    "summary": "Tras más de dos años de obras, el túnel de la A-5 en Madrid está dando sus últimos coletazos. Y es que según el alcalde José Luis Martínez-Almeida, a partir del próximo 23 de diciembre los conductores podrán pasar por el propio túnel, dando por finalizada una gran parte del proyecto para renovar toda la zona. Lo curioso es que el calendario apuntaba a 2027 como fecha de finalización, pero el ritmo ha sido mucho mayor del esperado. Qué nos podemos encontrar . El túnel cubrirá aproximadamente tres kilómetros dentro de un tramo de 3,2 kilómetros entre la avenida de Portugal y la calle Padre Piquer, según cuentan desde Madrid Informa. Tendrá tres carriles en cada dirección, divididos en dos galerías independientes. Por otro lado, el medio El Economista informa que los carriles más cercanos a la mediana funcionarán como carriles bus-VAO, con señalización variable para que su uso pueda ajustarse a la demanda de tráfico. En qué punto están las obras. La excavación de ambos túneles finalizó en mayo y las obras civiles concluyeron a finales de agosto, tal y como comparten desde Madrid Informa. Las cuadrillas trabajan ahora en los revestimientos, la iluminación, la ventilación y los trabajos",
-    "published": "2026-11-03T17:15:27+00:00",
-    "image": "https://i.blogs.es/5e22e7/hwiezarwmaasb0m/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "Unos científicos italianos viajaron a Etiopía a estudiar monos y volvieron con una inverosímil historia de amor entre un burro y un toro",
-    "link": "https://www.xataka.com/ecologia-y-naturaleza/unos-cientificos-italianos-viajaron-a-etiopia-a-estudiar-monos-volvieron-inverosimil-historia-amor-burro-toro",
-    "summary": "En un pasto comunal de Debre Libanos, en las tierras altas de Etiopía, un burro llamado Patroclo busca a un toro llamado Achille en mitad del prado. Se le acerca y le toca con el hocico en el costado. Pasan cosas, aparecen terceros en discordia. Hay peleas, algún mordisco. Pero al final, juntos otra vez, el toro monta al asno y se queda lamiéndolo. Pero esa escena, grabada en vídeo con otras tantas, no era un hecho aislado. Lo que los investigadores italianos acaban de encontrar es una relación que desafía lo que sabemos sobre conducta animal : dos machos de familias distintas que, con vacas y burras a unos pocos metros, se buscaban una y otra vez. Lo que uno encuentra cuando va a estudiar monos. El equipo de Elisabetta Palagi, etóloga de la Universidad de Pisa , trabaja desde hace años en esa zona de Etiopía estudiando cómo resuelven sus conflictos los geladas, unos monos endémicos de la región. Un día, sin esperarlo, vieron la primera monta y, claro, les llamó la atención. A partir de ese momento, siguieron de cerca a la pareja: tenemos un registro minucioso de acercamientos, caricias, montas y peleas . Los pastores de la zona, curiosamente, se reían de los investigadores. Como e",
-    "published": "2026-11-03T17:10:19+00:00",
-    "image": "https://i.blogs.es/5ad54e/captura-de-pantalla-2026-11-03-a-las-17.47.15/1024_2000.png"
+    "title": "Google ya no quiere un solo chip de IA que haga de todo: lanza dos nuevas TPU especializadas para plantar cara a Nvidia",
+    "link": "https://www.xataka.com/componentes/google-no-quiere-solo-chip-ia-que-haga-todo-lanza-dos-nuevas-tpu-especializadas-para-plantar-cara-a-nvidia",
+    "summary": "Google está ampliando su familia de procesadores de IA de diseño propio con dos nuevas variantes, una diseñada para computación que requiera proteger datos sensibles y la otra para cargas de trabajo exigentes en memoria. La compañía quiere seguir ampliando su oferta de chips en un contexto en el que Nvidia ha estado dominando todos estos años. Y con estos chips ya van cuatro configuraciones de sus TPUs en un solo año, todo un hito para la compañía. Novedades. Los dos sistemas son el TPU 8tx y el TPU 8i Max. Se unen al TPU 8t, diseñado para el entrenamiento, y al TPU 8i, diseñado para el razonamiento, que la compañía presentó durante el Google Cloud Next de abril. Google afirma que el 8t ofrece un rendimiento de entrenamiento hasta 2,7 veces superior y el 8i una relación precio-rendimiento de inferencia hasta un 80% mejor en comparación con la generación anterior. Google no ha revelado los precios ni las fechas exactas de lanzamiento, aunque su responsable de chips, Amin Vahdat, declaraba a Bloomberg que las nuevas variantes estarán disponibles el año que viene. Por qué es importante. Tal y como comparten desde Bloomberg, Google ha estado lanzando nuevas TPUs una vez cada dos años. ",
+    "published": "2026-11-10T14:00:00+00:00",
+    "image": "https://i.blogs.es/9a38da/tpu_v5l_pod.max-2500x2500/1024_2000.png"
   },
   {
     "source": "Hipertextual",
-    "title": "No eres solo tú: un fallo está drenando la batería de los Pixel Watch (pero tiene solución)",
-    "link": "https://hipertextual.com/tecnologia/problema-bateria-pixel-watch-solucion/",
-    "summary": "Si tienes un Pixel Watch y has notado que últimamente la batería dura menos de lo habitual, no estás solo. Días atrás comenzaron a circular reportes de usuarios advirtiendo que la energía de su reloj inteligente se agotaba más rápido que de costumbre. Ahora, Google ha confirmado que esto se trata de un fallo y […] Seguir leyendo: No eres solo tú: un fallo está drenando la batería de los Pixel Watch (pero tiene solución)",
-    "published": "2026-11-03T17:05:05+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2025/10/Google-pixel-watch-4-1.jpg?fit=1024%2C629&quality=70&strip=all&ssl=1"
+    "title": "La amante de Jensen Huang habría ayudado a desviar 7.500 millones de dólares en chips de NVIDIA a China",
+    "link": "https://hipertextual.com/actualidad/alice-huang-amante-jensen-huang-desviar-7500-millones-dolares-hardware-nvidia-china/",
+    "summary": "La aventura extramatrimonial de Jensen Huang con la supuesta espía china Alice Huang no solo está ocupando titulares en todo el mundo, sino que ha disparado tanto una revisión interna de NVIDIA como una investigación del FBI. Y las implicaciones del escándalo amoroso son cada vez más notorias. Según reporta The Information, la relación entre […] Seguir leyendo: La amante de Jensen Huang habría ayudado a desviar 7.500 millones de dólares en chips de NVIDIA a China",
+    "published": "2026-11-10T13:45:54+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/Jensen-Huang.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
   },
   {
     "source": "Xataka",
-    "title": "Sofia Coppola, sobre su 'María Antonieta' de 2006: \"Le dedicamos mucho trabajo, pero no tuvo una acogida muy cálida\"",
-    "link": "https://www.xataka.com/cine-y-tv/sofia-coppola-su-maria-antonieta-2006-le-dedicamos-mucho-trabajo-no-tuvo-acogida-muy-calida",
-    "summary": "En 2006, 'María Antonieta' de Sofía Coppola fue abucheada en Cannes, y pasó por salas estadounidenses con una recaudación discreta. Ahora, en 2026, el palacio de Versalles, donde se ambienta su historia le dedica una exposición en el Petit Trianon. Es decir, fue en Francia donde se le dedicaron esos abucheos, pero si revisamos la taquilla de la época podemos ver que también allí fue donde recaudó casi la mitad de lo que hizo en Estados Unidos. Una decepción. Sofia Coppola todavía define así aquel estreno. \"Nos quedamos muy frustrados porque le habíamos dedicado muchísimo trabajo, pero la película no tuvo una acogida demasiado cálida\". Sin embargo, veinte años después, se ha convertido en una preciosista pieza de culto a reivindicar: aparte de la exposición en Versalles, se estrena el documental 'Making Marie Antoinette' , y la prestigiosa editora Criterion publica una edición del film en 4K aprobada por la directora. Pero... ¿hubo abucheos? La leyenda negra arranca en la Croisette en mayo de 2006. Coppola defiende que aquello se exageró y que los abucheos salieron de un pequeño grupo de periodistas ingleses. En 2006 Roger Ebert calculó que abuchearon cinco personas, quizá diez, mie",
-    "published": "2026-11-03T17:01:28+00:00",
-    "image": "https://i.blogs.es/4d8d4a/3504/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "La atención a los detalles de Steve Jobs era exquisita. Estas clases que tomó como universitario tienen mucho que ver",
-    "link": "https://www.applesfera.com/curiosidades/atencion-a-detalles-steve-jobs-era-exquisita-estas-clases-que-tomo-como-universitario-tienen-mucho-que-ver-1",
-    "summary": "San Francisco no es solo una de las grandes ciudades de California, sino que es también como se llama la tipografía que Apple lleva años usando en todos sus sistemas operativos . Antes de ella, habían pasado por Helvetica y algunas otras. Y parte de la atención que la compañía ha dedicado a las tipografías viene de la época de Steve Jobs en la universidad. Sabemos que el cofundador de Apple tuvo una educación bastante ecléctica . Una, eso sí, que le preparó para dirigir la que ahora es una de las mayores empresas del mundo y que le brindó herramientas para tomas las decisiones más apropiadas. Una de ellas, reconocido por él mismo, está en sus clases de caligrafía. La ciencia detrás de los pequeños detalles que marcan la diferencia Utilizar una fuente u otra comunica mucho más allá del mero texto en cualquier sistema o producto. Desde la Motter Tektura de uno de los primeros logos de Apple Computer, hasta el Gill Sans o la Myriad Pro de la palabra \"iPod\", pasando por la Apple Garamond del \"Think Different\", Apple ha usado muchas fuentes en su historia. Tipografías Chicago y Charcoal en Mac OS 8 En los sistemas operativos podemos hablar de la fuente Chicago o Charcoal, que apareció a",
-    "published": "2026-11-03T17:01:28+00:00",
-    "image": "https://i.blogs.es/1ce34b/apple-computer-steve-jobs/1024_2000.jpeg"
+    "title": "El ordenador para los que también necesiten comprar un monitor, teclado y ratón: un all-in-one de oferta antes del Black Friday",
+    "link": "https://www.xataka.com/seleccion/ordenador-tambien-necesiten-comprar-monitor-teclado-raton-all-in-one-oferta-antes-black-friday",
+    "summary": "Las tiendas han comenzado a lanzar sus primeras campañas relacionadas con el Black Friday , por lo que ya estamos viendo buenos descuentos en numerosos dispositivos. PcComponentes, bajo la etiqueta Top Black Friday, tiene ahora mismo un ordenador perfecto para quienes necesiten comprar también periféricos: el HP OmniStudio por 559 euros . HP OmniStudio PVP en PcComponentes — 559,00 € El precio podría variar. Obtenemos comisión por estos enlaces Un todo en uno ideal para estudiar Este ordenador All-In-One de HP tiene un precio recomendado en PcComponentes de 799 euros, pero con la oferta se queda con un descuento del 30% (240 euros al cambio) , un buen precio si buscamos un ordenador para estudiar, aunque hay que tener en cuenta que no incluye Windows 11 . En Xataka Mejores ratones en calidad precio. Cuál comprar en función del uso y ocho modelos recomendados En cualquier caso, hablamos de un ordenador que incorpora el procesador Ryzen 5 40 junto con una configuración de 16 GB de RAM (DDR5) junto con 512 GB de almacenamiento interno. También incorpora tres puertos USB-A, un par de puertos USB-C, un puerto HDMI, Ethernet RJ-45 y un puerto de auriculares. Además de lo que incluye el o",
+    "published": "2026-11-10T13:45:50+00:00",
+    "image": "https://i.blogs.es/61f56e/hp-omnistudio/1024_2000.jpeg"
   },
   {
     "source": "Xataka",
-    "title": "Groenlandia se convierte en la pieza clave del internet europeo: Bruselas planea un cable submarino que esquive a EEUU",
-    "link": "https://www.xataka.com/empresas-y-economia/groenlandia-se-convierte-pieza-clave-internet-europeo-bruselas-planea-cable-submarino-que-esquive-a-eeuu",
-    "summary": "Bruselas quiere tender un cable submarino de internet que conecte Groenlandia directamente con la Unión Europea. Y la cosa no acaba solo ahí, sino que también hay planes para ampliarlo a través de Canadá hasta Japón y Corea del Sur. El proyecto, llamado Cable Panártico y publicado por la Comisión Europea , es una de las ambiciones estratégicas de la UE en el Ártico, y una vía del continente para fortificarse en materia de seguridad. Por qué importa. Por los cables submarinos básicamente viaja más del 99 % del tráfico de internet en todo el mundo, desde transacciones financieras a servicios en la nube, comunicaciones y mucho más. Y ahora que la exposición de Europa está creciendo en varios frentes, la UE quiere tomar medidas. La mayor parte del tráfico entre Europa y Asia pasa por el mar Rojo, donde los ataques de los hutíes a la navegación han aumentado el riesgo de mantener los cables allí. El mar Báltico ha visto cómo los barcos arrastraban anclas y cortaban cables . Y la relación con Washington se ha vuelto más tensa, lo que hace que la dependencia de la infraestructura controlada por EEUU sea menos cómoda. En detalle. La estrategia respalda “una conexión de cable submarino sobe",
-    "published": "2026-11-03T16:45:27+00:00",
-    "image": "https://i.blogs.es/c2cbdb/groenlandia/1024_2000.png"
-  },
-  {
-    "source": "Hipertextual",
-    "title": "Apple aún no sabe cuándo tendrá suficientes iPhone Duo para todos sus compradores",
-    "link": "https://hipertextual.com/apple/iphone-duo-dudas-disponibilidad-john-ternus/",
-    "summary": "Con la demanda del iPhone Duo superando con amplitud la cantidad de unidades disponibles para la venta, Apple se está moviendo rápido para tratar de mitigar esa escasez. Sin embargo, aún no sabe cuándo tendrá la disponibilidad suficiente para enviar su primer móvil plegable a todos los compradores. John Ternus, CEO de Apple, le dijo […] Seguir leyendo: Apple aún no sabe cuándo tendrá suficientes iPhone Duo para todos sus compradores",
-    "published": "2026-11-03T16:12:23+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/09/iPhone-duo-4-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+    "title": "Quién es Alice Huang, la exdirectiva de Megaspeed que ha puesto contra las cuerdas a Jensen Huang y Nvidia",
+    "link": "https://www.xataka.com/empresas-y-economia/quien-alice-huang-exdirectiva-megaspeed-que-ha-puesto-cuerdas-a-jensen-huang-nvidia",
+    "summary": "Jensen Huang está en una posición extremadamente delicada. Ha reconocido públicamente en un mensaje dirigido a los empleados de Nvidia que ha sido infiel a su esposa. Aunque no ha identificado a la persona con la que ha estado, parece tratarse de Alice Huang, una exdirectiva de la compañía singapurense Megaspeed International. Para rizar aún más el rizo, los servicios de inteligencia estadounidenses siguen a esta empresaria desde hace al menos dos años porque sospechan que trabaja para los servicios de inteligencia de China. Parece el hilo argumental de una película de espionaje, pero es absolutamente real. Y está teniendo repercusiones muy profundas en Nvidia. Sus acciones han caído un 4,3% durante la sesión bursátil del 9 de noviembre, lo que ha provocado una reducción de la capitalización bursátil de la compañía de aproximadamente 190.000 millones de dólares . La confianza del mercado en Jensen Huang y Nvidia se está resintiendo, lo que ha desencadenado que un grupo de accionistas presente una demanda colectiva ante un tribunal federal de San José (California). En el centro de toda esta trama no está solo Jensen Huang; le acompaña Alice Huang, el detonante de este escándalo. Su ",
+    "published": "2026-11-10T13:45:50+00:00",
+    "image": "https://i.blogs.es/65a602/jensen-huang/1024_2000.jpeg"
   },
   {
     "source": "Xataka",
-    "title": "La carrera espacial privada tiene cada vez más “juguetes”: pronto tendrá también un telescopio en el espacio",
-    "link": "https://www.xataka.com/espacio/carrera-espacial-privada-tiene-cada-vez-juguetes-pronto-tendra-tambien-telescopio-espacio",
-    "summary": "La carrera espacial ya no es solo cosa de las grandes agencias públicas, como la NASA o la ESA. Las compañías privadas están teniendo un papel cada vez más relevante, especialmente en lo que respecta al desarrollo de cohetes y satélites. Hasta ahora, uno de los pocos terrenos inexplorados para el sector privado era el de los telescopios espaciales. Sin embargo, si todo va bien, eso cambiará muy pronto con el lanzamiento de Lazuli, el telescopio desarrollado por Schmidt Sciences para estudiar los exoplanetas que otros no han podido analizar en profundidad. 23 colores. Lazuli dispondrá de un espejo primario de 3 metros, por lo que es más grande que el del Hubble, y será capaz de observar el cielo en 23 colores , desde la luz visible hasta el infrarrojo cercano. También dispondrá de un espectrógrafo, que le permitirá discernir la composición de los objetos celestes gracias al análisis de la luz que estos emiten o reflejan. Su instrumento principal. Más allá de su amplio rango de colores y su análisis espectral, Lazuli destaca por un instrumento llamado ExtraSolar Coronagraph (ESC). Su objetivo es bloquear la luz de estrellas lejanas para que esta no interfiera con la luz que reflejan ",
-    "published": "2026-11-03T16:01:28+00:00",
-    "image": "https://i.blogs.es/b69c0e/lazuli/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "La segunda temporada de 'Pluribus' está ya grabándose. El problema está en cuándo podremos verla",
-    "link": "https://www.applesfera.com/apple-tv/segunda-temporada-pluribus-esta-grabandose-problema-esta-cuando-podremos-verla",
-    "summary": "Está confirmado que, desde el pasado 31 de octubre, se está rodando la nueva temporada de 'Pluribus' . Una que, a tenor de lo que comentó Vince Gilligan , su creador, podría no estar del todo escrita. Sea como fuere, la cuenta atrás para poder ver los nuevos capítulos comienza... aunque será muy larga. ¡¡¡225 días de rodaje!!! Karolina Wydra (Zosia) y Rhea Seehorn (Carol) en la primera temporada de 'Pluribus' | Imagen: Apple TV 12 de junio de 2027. Esta es la fecha en la que, de acuerdo a los planes de rodaje, se finalizará la grabación de la segunda temporada de 'Pluribus'. Si bien no es algo inédito en el sector, no es habitual que una serie tarde más de medio año en grabar nueve episodios. Eso sí, no quiere decir que todo el grueso del rodaje se vaya a alargar tanto. Tal como vimos en la primera temporada, y pese a tener en Albuquerque el mayor número de escenas, esta serie se graba en muchas localizaciones ( incluso rodaron en España ). Debido a ello, se requiere de un plan de grabación muy detallado y complejo. Hace falta coordinar distintas localizaciones, lo que conlleva también movilizar buena parte del equipo de producción y artístico, pese a que en este tipo de planes sue",
-    "published": "2026-11-03T16:01:28+00:00",
-    "image": "https://i.blogs.es/fe7b35/pluribus/1024_2000.jpeg"
+    "title": "China ha inventado un Frankenstein para sus cementerios de palas eólicas: una descarga de medio segundo para resucitarlas como grafeno",
+    "link": "https://www.xataka.com/energia/china-ha-inventado-frankenstein-para-sus-cementerios-palas-eolicas-descarga-medio-segundo-para-resucitarlas-como-grafeno",
+    "summary": "Con la energía eólica ocurre una cosa: tiene un problema del que se habla mucho menos que de sus beneficios. Nos referimos a qué hacer con sus gigantescas estructuras cuando dejan de funcionar, especialmente esas enormes palas aparentemente inútiles. China lleva tiempo buscando una respuesta, y un grupo de científicos acaba de demostrar que la solución podría ser tan brutal como sorprendente. El cementerio de los gigantes verdes. Qué duda cabe, los aerogeneradores son uno de los grandes símbolos de la transición energética, pero esconden una paradoja : sus enormes palas son extraordinariamente difíciles de reciclar. Fabricadas con fibras de vidrio y resinas termoestables, están diseñadas para resistir décadas de viento y esfuerzos mecánicos. El problema llega cuando terminan su vida útil, porque esas resinas no pueden fundirse y moldearse como los plásticos convencionales. Las alternativas pasan por enterrarlas, triturarlas o someterlas a tratamientos térmicos y químicos costosos que pueden deteriorar los materiales. Con millones de toneladas de residuos previstos para las próximas décadas, el sector necesita algo más que espacio para seguir acumulándolos. En Xataka El aerogenerado",
+    "published": "2026-11-10T13:31:51+00:00",
+    "image": "https://i.blogs.es/77a254/palas_eolicas_enfocadas_grande/1024_2000.jpeg"
   },
   {
     "source": "Xataka",
-    "title": "'GTA VI' ocupará hasta 212 GB y esto es un problema importante para algunas consolas",
-    "link": "https://www.xataka.com/videojuegos/gta-vi-ocupara-212-gb-esto-problema-para-algunas-consolas",
-    "summary": "Hace unos días saltó el rumor de que 'GTA VI' ocuparía la friolera de 210 GB en el almacenamiento de la consola. Como tantos rumores, resultó ser falso y la realidad es que ocupará 212 GB . Es el precio a pagar por un mapa que parece monstruoso , entre otras muchas cosas como assets y demás archivos. Más allá de hacer la asociación de \"qué bueno va a ser porque es de los juegos más grandes de la historia\" (algún 'Call of Duty' también pesa una burrada y... bueno), la pregunta incómoda que ha aparecido en mi mente es que un usuario de una consola como Series S va a tener que elegir. O el 'Duty' o el 'GTA VI' porque no hay sitio para más. 'GTA VI' está gordito Ha sido la propia Rockstar la que ha confirmado el tamaño de la instalación en su web oficial . En el comunicado, apuntan que ocupará \"hasta 210 GB\", algo importante que puede traducirse en una optimización para que entre bien en consolas como Xbox Series S. En Xataka PlayStation está empezando a escribir a los usuarios para que vendan sus PS5 a Back Market Una PS5 base con unos 700 GB útiles para el usuario puede encajar perfectamente 'GTA VI', al igual que el modelo de 1 TB o las Xbox Series X de 1 y 2 TB. Además, tanto en un",
-    "published": "2026-11-03T15:43:00+00:00",
-    "image": "https://i.blogs.es/790866/81e58e08369adca0d68a17dac9b12c3a63848fc3/1024_2000.jpeg"
+    "title": "Parece una oferta de Black Friday anticipado: Carrefour tiene esta tele MiniLED Samsung de 65 pulgadas por menos de 500 euros",
+    "link": "https://www.xataka.com/seleccion/carrefour-rebaja-esta-miniled-samsung-65-pulgadas-antes-black-friday-ideal-para-salones-luminosos",
+    "summary": "Si estás buscando dar el salto a una tele con la tecnología más avanzada para el salón sin pagar el sobreprecio habitual de la gama alta, Carrefour acaba de lanzar una de esas ofertas combinadas difíciles de dejar pasar. Esta tele Samsung TU65M73HAU se queda ahora rebajada a 499 euros y, además, te devuelven el importe equivalente al IVA en un cupón descuento para próximas compras. Smart TV MiniLED 65\" (165,1 cm) Samsung TU65M73HAU, 4K UHD PVP en Carrefour — 499,00 € El precio podría variar. Obtenemos comisión por estos enlaces Tecnología Neo QLED (MiniLED), 4K real y ecosistema de sonido envolvente Esta smart TV de Samsung destaca por montar un panel de 65 pulgadas respaldado por la tecnología de retroiluminación MiniLED . Al sustituir los LED tradicionales por diodos diminutos, el televisor consigue controlar la luz por zonas con máxima precisión , ofreciendo un nivel de negro muy cercano al de una pantalla OLED pero con un brillo pico superior, ideal para salones muy iluminados. En el apartado de imagen, el procesamiento de imagen 4K se realiza mediante IA. Esto significa que el procesador optimiza, en tiempo real, el contraste, la nitidez y el rango dinámico ( HDR10+ ) para que",
+    "published": "2026-11-10T13:30:00+00:00",
+    "image": "https://i.blogs.es/76fb43/teles-carrefour-25-/1024_2000.jpeg"
   },
   {
     "source": "Xataka",
-    "title": "Si acabas de empezar en el gimnasio, esta es la respuesta que buscas: cuánto tarda el músculo en crecer",
-    "link": "https://www.xataka.com/medicina-y-salud/trampa-primeras-semanas-gimnasio-megaestudio-revela-cuanto-tardamos-realmente-ganar-masa-muscular",
-    "summary": "Cuando comenzamos a ir al gimnasio, buscamos tener resultados cuanto antes, llegando al punto de que se han generado muchos memes alrededor de este fenómeno. Y para resolver este misterio, son varios los estudios que han ido surgiendo sobre cuánto tiempo tenemos que dedicar a nuestro entrenamiento para ver finalmente un poco más de músculo en los brazos o en las piernas. La ganancia inicial. En redes sociales es bastante frecuente ver cómo se promete que en las primeras semanas es cuando hay una gran ganancia muscular. Esto es algo que puede crear cualquiera, puesto que en el momento de acabar un ejercicio y en las horas posteriores es frecuente ver el músculo 'hinchado'. Es un espejismo. Aquí un estudio clásico publicado en 2016 analizó a 10 jóvenes no entrenados para entender qué ocurría en las primeras semanas de entrenamiento. Lo que vieron fue que en la semana 3, el área de sus cuádriceps había aumentado un 2,7% y a las 10 semanas un 10,4%. El problema es que este aumento tan prematuro estaba acompañado de edema inducido por el daño muscular, por lo que este cambio en el volumen no debe etiquetarse como hipertrofia pura sin descontar la inflamación. Esto mismo se vio también e",
-    "published": "2026-11-03T15:31:26+00:00",
-    "image": "https://i.blogs.es/d7fddb/gimnasio-musculo-/1024_2000.jpeg"
+    "title": "El Black Friday anticipado de Amazon tira el precio del POCO F9 Pro. Y en su configuración con 512 GB",
+    "link": "https://www.xataka.com/seleccion/black-friday-anticipado-amazon-tira-precio-poco-f9-pro-su-configuracion-512-gb",
+    "summary": "Ya no hay que esperar a finales de noviembre para aprovechar el Black Friday . Son muchas las tiendas que ya han sacado a pasear un montón de ofertas y una de ellas, como es habitual, es Amazon. Esta ha anunciado hoy mismo que el grueso de sus descuentos empieza el próximo 19 de noviembre , pero ha activado a la vez una serie de ofertas anticipadas muy interesantes. Este POCO F9 Pro tiene una de ellas : ha caído hasta los 649,90 euros en su versión de 512 GB. POCO F9 Pro, Smartphone 12+512, Negro, batería de 6330mAh, carga de 100 W | Snapdragon® 8 Elite Gen 5, serie V, VisionBoost D8, AMOLED 6,59\", cámara AI OIS de 200 MP Hoy en Amazon — 649,90 € Xiaomi — 649,99 € Powerplanet — 713,95 € Carrefour — 728,99 € MediaMarkt — 760,61 € El precio podría variar. Obtenemos comisión por estos enlaces Un POCO que busca medirse con los móviles de gama alta El dispositivo solo lleva un par de meses en tiendas, por lo que es su mejor descuento hasta la fecha . Tuvo una promo de lanzamiento que dejó el móvil a 629,99 euros, pero en su versión con 256 GB de almacenamiento. Eso hace que esta oferta de Amazon brille más, puesto que el doble de almacenamiento es algo que nos va a ayudar a estirar la v",
+    "published": "2026-11-10T13:15:49+00:00",
+    "image": "https://i.blogs.es/1a88c7/poco-f9-pro-portada-verde/1024_2000.jpeg"
   },
   {
     "source": "Xataka",
-    "title": "Anthropic ya ingresa 17.000 millones al trimestre. Su factura de computación es más de 50 veces mayor",
-    "link": "https://www.xataka.com/empresas-y-economia/anthropic-ingresa-17-000-millones-al-trimestre-su-factura-computacion-50-veces-mayor",
-    "summary": "Anthropic, la empresa de Claude , ha desvelado sus resultados del tercer trimestre a pocas semanas de salir a bolsa . Ha ingresado 17.000 millones de dólares y acumula compromisos de gasto por unos 895.400 millones, sobre todo en computación e infraestructura. Por qué es importante . Es el primer laboratorio top de IA que intenta cotizar, y lo hace con todo el sector bajo sospecha y de hecho tras un octubre negro para los valores de IA en bolsa . Oracle (-8,8%) o CoreWeave (-8,6%) también tuvieron caídas importantes el lunes. El Nasdaq 100 ha cerrado un 10,4% por debajo de su récord del 6 de octubre. Los inversores llevan semanas preguntándose si este gasto se pagará algún día y ahora Anthropic debe responderles con un documento registrado ante el regulador. Las cifras . Anthropic sigue creciendo muchísimo, aunque menos que hasta ahora, y ese crecimiento le cuesta más: Ingresos: 17.000 millones (1.400 millones hace un año). Crecimiento trimestral: 47%, tras un 144% en el trimestre anterior. Computación: se ha llevado el 58% de los ingresos , frente al 48% del trimestre anterior. Resultado operativo: 567 millones de pérdidas, tras ganar 974 millones. Pérdida neta: 23.300 millones, e",
-    "published": "2026-11-03T15:15:28+00:00",
-    "image": "https://i.blogs.es/64acc2/anthropic/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "Tener una tele de 98 pulgadas hoy es más asequible: esta TCL con altavoces Onkyo nunca había bajado tanto de precio",
-    "link": "https://www.xataka.com/seleccion/tener-tele-98-pulgadas-hoy-asequible-esta-tcl-altavoces-onkyo-nunca-habia-bajado-precio",
-    "summary": "Tener televisores exageradamente no siempre tiene por qué ser demasiado caro, y es que hay modelos que, cuando están de oferta, se pueden encontrar con precios bastante competitivos. Un buen ejmplo lo tenemos en Amazon con el TCL 98T8D , que ahora mismo se encuentra en Amazon por 1.399 euros en lugar de 1.749 euros. TCL 98T8D (98 pulgadas) Hoy en Amazon — 1.399,00 € El precio podría variar. Obtenemos comisión por estos enlaces Un televisor enorme de 98 pulgadas El TCL 98T8D es un televisor QD-MiniLED que incorpora un panel con diagonal de 98 pulgadas , por lo que es una tele bastante grande. La pantalla ofrece una tasa de refresco de hasta 144 Hz y es compatible tanto con Dolby Vision como con el formato de imagen HDR10+ . En Xataka Mejores televisores en calidad precio. Cuál comprar y siete smart TV 4K recomendados Destaca también el hecho de que sus altavoces están firmados por Onkyo y ofrecen una potencia total de 40W. Es compatible con Dolby Atmos y su sistema operativo es Google TV , lo que permite que podamos acceder a un gran catálogo de aplicaciones desde la tienda. Por otro lado, el televisor viene con conectividad inalámbrica Bluetooth y WiFi. También cuenta con AMD FreeS",
-    "published": "2026-11-03T15:01:28+00:00",
-    "image": "https://i.blogs.es/0c7d8f/tcl-98t8d/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "España necesita recuperar la confianza en sus trenes y cerrar dos años el AVE Madrid-Barcelona se postula como el primer paso",
-    "link": "https://www.xataka.com/movilidad/espana-necesita-recuperar-confianza-sus-trenes-cerrar-dos-anos-ave-madrid-barcelona-puede-ser-primer-paso",
-    "summary": "El pasado viernes 30 de octubre, en su última declaración ante los medios de comunicación, Óscar Puente apuntó a que la línea Madrid-Barcelona podría cerrar dos años para renovarse por completo. La idea se puso encima de la mesa tras las críticas que cuestionan cómo se ha gestionado la renovación en el corredor andaluz, marcado por dos gravísimos accidentes (Adamuz y Urda) en apenas nueve meses. ¿Qué ha pasado? \"Lo estamos valorando, pero no sólo por una cuestión de seguridad\". Estas fueron las palabras, recogidas por La Vanguardia , de Óscar Puente el pasado viernes 30 de octubre durante la rueda de prensa. Respondiendo ante los medios sobre el accidente del pasado día 28 de octubre en Urda (Toledo), el ministro de transportes confirmaba que la posibilidad de cerrar la línea Madrid-Barcelona estaba encima de la mesa. Hoy, 3 de noviembre, ha reiterado que no hay ninguna decisión tomada pero que optar por \"el sistema alemán\" (cerrar la línea por completo para realizar la renovación) es \"algo que se tendrá que valorar llegado el momento\". En Xataka Raquel Ayllón, controladora ferroviaria y portavoz de SCF: \"El CRC de Atocha tiene una cantidad de trabajo inhumana, no se podía ni ir al",
-    "published": "2026-11-03T14:30:00+00:00",
-    "image": "https://i.blogs.es/d34adb/ave_renfe_serie_100_en_mejorada_del_campo_-_52353892557/1024_2000.jpeg"
+    "title": "Oviedo se ha convertido en una ratonera para encontrar a un hombre que ha matado a un policía con una mochila bomba",
+    "link": "https://www.xataka.com/magnet/oviedo-cerrada-operacion-jaula-para-localizar-al-hombre-mochila-bomba-que-ha-matado-a-policia-mantiene-a-otro-gravedad-extrema",
+    "summary": "Lo que partía como un conflicto vecinal ha terminado como una de las mayores desgracias de la región. La Policía Nacional llegó al portal de Rafael Urrusti número 2, en el barrio de Villafría (Oviedo) por un aviso de disparos y se encontró con una mochila entreabierta cuya luz parpadeaba. Pocas horas antes, en ese edificio donde buena parte son viviendas sociales, alguien había disparado contra una joven de 17 años. Hacia las nueve, la mochila estalló. Claves. El presunto autor es un hombre de 64 años, calvo y con gafas según la descripción difundida para localizarlo. El Español publica sus iniciales, M. F. , y El Correo Gallego lo identifica como Manuel F. A., conocido como “El Ruso” , con varios antecedentes penales. Continúa en paradero desconocido, si bien algunos medios anunciaban erróneamente su detención . Quien sí ha sido puesta a disposición policial es su pareja. El tiroteo contra una joven de 17 años se produjo entre las 7:00 y las 7:30, y la mochila estalló hacia las 9:00. En dicha explosión ha fallecido el subinspector Juan José, de Guías Caninos; un agente del TEDAX está en estado crítico tras perder una pierna. Hemos podido confirmar que la joven está fuera de peligr",
+    "published": "2026-11-10T13:14:00+00:00",
+    "image": "https://i.blogs.es/055e6c/ex/1024_2000.jpeg"
   },
   {
     "source": "MuyComputer",
-    "title": "HomeView Ultra, el primer robot de Apple está en marcha",
-    "link": "https://www.muycomputer.com/2026/11/03/homeview-ultra-el-primer-robot-de-apple-esta-en-marcha/",
-    "summary": "HomeView Ultra será el nombre comercial del primer robot de Apple, asegura The Information en un artículo que adelanta lo que podemos esperar de un dispositivo con el que Apple quiere entrar en el mundo de la robótica. Sería anunciado en 2027 y comercializado en 2028 con un precio en los entornos de los 1.000 […] La entrada HomeView Ultra, el primer robot de Apple está en marcha se publicó primero en MuyComputer .",
-    "published": "2026-11-03T14:11:03+00:00",
+    "title": "Convulsión en NVIDIA: amoríos, espionaje y consecuencias",
+    "link": "https://www.muycomputer.com/2026/11/10/convulsion-en-nvidia-amorios-espionaje-y-consecuencias/",
+    "summary": "El consejo de administración de NVIDIA ha anunciado una investigación independiente después de que su CEO y fundador, Jensen Huang, reconociera ante sus empleados una infidelidad matrimonial con una mujer que las autoridades estadounidenses han clasificado como espía china. El caso va mucho más allá de una relación extramatrimonial y tiene repercusiones de todo tipo, […] La entrada Convulsión en NVIDIA: amoríos, espionaje y consecuencias se publicó primero en MuyComputer .",
+    "published": "2026-11-10T13:12:24+00:00",
+    "image": ""
+  },
+  {
+    "source": "Xataka",
+    "title": "\"El trabajador que se acoja a su derecho a huelga no cotizará el día para la jubilación\": el impacto del 11N en la Seguridad Social",
+    "link": "https://www.xataka.com/magnet/trabajador-que-se-acoja-a-su-derecho-a-huelga-no-cotizara-dia-para-jubilacion-impacto-11n-seguridad-social",
+    "summary": "España está a las puertas de una huelga general . No ocurría desde 2012 (ha habido otras , pero sin motivación laboral y con seguimiento variable), lo que bastaría ya de por sí para otorgar al 11N un lugar destacado en la crónica reciente del país. Hay más razones sin embargo por las que la jornada será especial: en un inicio la propuesta partió de los sindicatos de inquilinos por la crisis de acceso a la vivienda, aunque las grandes centrales (incluidas CCOO y UGT ), se sumaron para exigir “mejoras salariales” . Además el 11N llega en tiempo preelectoral. La convocatoria se registró el 19 de octubre , pero en las horas previas a la huelga han surgido algunas dudas sobre cómo sumarse o (sobre todo) qué impacto puede tener la convocatoria en nuestros salarios o a efectos de cotización. ¿Afecta a la cotización? Ese es el aviso que dejaba ayer en la COPE el periodista económico José María Camarero , quien advertía que cuando un trabajador se acoge al derecho de huelga (amparado por la Constitución ) debe asumir que ese día su cotización se verá alterada. Con lo que eso supone. “Se va a encontrar en una situación de alta en la Seguridad Social, no se le da de baja; pero eso no implica ",
+    "published": "2026-11-10T13:01:50+00:00",
+    "image": "https://i.blogs.es/8eb44e/8186831174_7661c254c3_k/1024_2000.jpeg"
+  },
+  {
+    "source": "Applesfera",
+    "title": "Apple ha hecho una concesión inédita con su IA en China: hacerla distinta a la del resto del mundo",
+    "link": "https://www.applesfera.com/apple-1/noticia-no-que-apple-intelligence-llegue-a-china-pronto-que-sera-totalmente-diferente-al-resto-mundo",
+    "summary": "Dos años y medio han pasado desde que se presentase Apple Intelligence . Se fue lanzando de forma paulatina a todo el mundo, salvo en China. Al gigante asiático no ha llegado todavía por una cuestión legal, pero está a punto de hacerlo y lo hará de una forma inédita a cómo se ha hecho en el resto del mundo. Cronología. Apple Intelligence, que es el conjunto de funcionas de IA de Apple (y no solo Siri AI ) lleva más de dos años existiendo, aunque no a nivel mundial. Junio de 2024: se presenta oficialmente en la WWDC24 . Octubre de 2024: se lanza por primera vez en inglés y para Estados Unidos con iOS 18.1 . Marzo de 2025: se lanza en más países, incluyendo España con iOS 18.4 . En Applesfera Toca actualizar el iPhone (incluso si es antiguo): Apple lanza iOS 27.2.1 para solucionar varios problemas de seguridad El requisito chino. Para que un servicio o conjunto de herramientas como Apple Intelligence pueda lanzarse de forma legal en China se requiere que haya participación de alguna empresa local. Apple estuvo muchos meses negociando con distintas entidades chinas, hasta que por fin ha encontrado una que cumple con los requisitos legales. Tal y como reportan en Reuters, será Alibaba ",
+    "published": "2026-11-10T13:00:00+00:00",
+    "image": "https://i.blogs.es/7ea0cf/apple-china/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "La freidora de aire más avanzada de Xiaomi ya está en España: combina vapor y aire caliente para cocinar perfecto",
+    "link": "https://www.xataka.com/seleccion/xiaomi-trae-a-espana-su-nueva-freidora-aire-que-cocina-al-vapor-secreto-para-evitar-que-alimentos-queden-secos",
+    "summary": "Las freidoras de aire se han ganado a pulso un hueco prioritario en nuestras encimeras gracias a su rapidez y a la posibilidad de reducir el uso de grasas al mínimo. Sin embargo, cualquier usuario habitual de este tipo de electrodomésticos conoce bien su principal talón de Aquiles: el flujo continuo de aire caliente a gran velocidad tiende a resecar ciertas carnes, pescados o masas. Para erradicar este problema de raíz, la firma china acaba de lanzar en España la Xiaomi Mijia Smart Steam Air Fryer 7L , una freidora de aire de nueva generación que combina la fritura sin aceite convencional con un sistema de inyección activa de vapor. Xiaomi Mijia Smart Steam Air Fryer 7L PVP en Amazon — 149,00 € Powerplanet — 149,99 € PcComponentes — 179,70 € Xiaomi — 179,99 € El precio podría variar. Obtenemos comisión por estos enlaces Tecnología de cocción híbrida: crujiente por fuera y jugoso por dentro Esta nueva propuesta de Xiaomi supone un salto cualitativo frente a las freidoras de aire tradicionales al incorporar un depósito de agua de 1,5 litros en la parte superior desde el que se inyecta microvapor sobrecalentado directamente a la cesta durante el proceso de horneado. El resultado es un",
+    "published": "2026-11-10T12:45:00+00:00",
+    "image": "https://i.blogs.es/fb3c94/xiaomi-mijia-steam-air-fryer-7l/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "Se busca a quien quiera vivir gratis en una casa de Málaga con piscina y jacuzzi. A cambio pide cinco horas de trabajo al día",
+    "link": "https://www.xataka.com/magnet/se-busca-a-quien-quiera-vivir-gratis-casa-malaga-piscina-jacuzzi-a-cambio-pide-cinco-horas-trabajo-al-dia",
+    "summary": "Un estudio independiente junto a la piscina. Un amplio jacuzzi. Vistas a 700 metros de altitud y a 15 minutos del centro. Y todo gratis. Parece un anuncio porque las condiciones son demasiado buenas. El precio: cinco horas de trabajo al día, cinco días a la semana . Tampoco es para tanto, según se mire. Jaqui y David, una pareja de Comares, en la Axarquía malagueña, buscan voluntarios a través de la aplicación Workaway. No hay mucha letra pequeña, pero sí algunos matices a tener en cuenta. Qué se ofrece. Alojamiento gratuito en un estudio “muy bonito y autónomo”, según los anfitriones. Está junto a la piscina de una casa unida a otras tres unidades independientes, en la parte más baja del pueblo. Ellos gestionan un alojamiento turístico y allí caben coches y autocaravanas, salvo las muy grandes, que deben quedarse a 30 minutos. Y aquí llega el primer pero: la piscina y el jacuzzi están a disposición de los voluntarios siempre y cuando no haya huéspedes. El que paga tiene prioridad. Qué piden. Cinco horas diarias, cinco días a la semana: 25 horas semanales (como máximo). Las extra, si hicieran falta, se compensan en otro día. Las tareas incluyen jardinería básica, mantenimiento, coc",
+    "published": "2026-11-10T12:31:48+00:00",
+    "image": "https://i.blogs.es/c89697/comares/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "10 portátiles en oferta de la campaña del Black Friday 2026",
+    "link": "https://www.muycomputer.com/2026/11/10/10-portatiles-en-oferta-de-la-campana-del-black-friday-2026/",
+    "summary": "Los portátiles en oferta son uno de los artículos más buscados en las grandes campañas promocionales como el Black Friday 2026 que ya está activa adelantándose a la fecha oficial como ha venido sucediendo los últimos años. Y hay buenas ofertas que conviene aprovechar, porque al igual que decíamos con las ofertas de PCs de […] La entrada 10 portátiles en oferta de la campaña del Black Friday 2026 se publicó primero en MuyComputer .",
+    "published": "2026-11-10T12:06:40+00:00",
     "image": ""
   },
   {
     "source": "Applesfera",
-    "title": "iPad mini OLED (A20 Pro), análisis: el iPad más pequeño de Apple recibe su mayor transformación en años",
-    "link": "https://www.applesfera.com/analisis/ipad-mini-a20-pro-analisis-caracteristicas-precio-especificaciones",
-    "summary": "Siempre he pensado que el iPad mini tiene una personalidad especial dentro del catálogo de Apple. Mientras sus hermanos mayores buscan acercarse al ordenador, ofrecer más superficie de trabajo y convertirse en herramientas cada vez más completas, el pequeño de la familia sigue defendiendo una idea bastante más sencilla: llevar un iPad siempre encima . Porque justo cuando encuentras el momento adecuado para utilizarlo, acaba teniendo mucho valor. El nuevo iPad mini con A20 Pro representa el cambio más importante que ha vivido este formato en años. Tenemos una pantalla OLED completamente nueva, un diseño todavía más ligero, una potencia que impresiona sobre el papel y algunas novedades inesperadas, como la resistencia al agua o un sistema de sonido que aprovecha la propia estructura del dispositivo. Pero lo que más me interesa de este iPad es entender qué papel puede ocupar en nuestro día a día. Tener más potencia no significa necesariamente necesitarla, y una pantalla espectacular tampoco convierte automáticamente una tableta en imprescindible. La clave sigue siendo utilizarlo , descubrir dónde encaja y qué podemos hacer con él que resulte más cómodo que con el iPhone o un iPad de m",
-    "published": "2026-11-03T14:01:27+00:00",
-    "image": "https://i.blogs.es/3dd869/ipad-mini-2026-analisis-18/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "En 2022, alguien decidió construir la mayor batería hidroeléctrica de Canarias. El único problema es que empezó la casa por el tejado",
-    "link": "https://www.xataka.com/ecologia-y-naturaleza/2022-alguien-decidio-construir-mayor-bateria-hidroelectrica-canarias-unico-problema-que-empezo-casa-tejado",
-    "summary": "El 30 de marzo de 2026, Antonio Morales, presidente del Cabildo de Gran Canaria , compareció con buenas noticias: tras las últimas borrascas, las reservas de agua de la isla se habían multiplicado por 17 , tenía 35 presas llenas y riego para cinco años. \" Podemos hablar también de una situación histórica \", llegó a decir. Y era verdad. Pero toda buena noticia esconde sus sombras. De las siete presas del Cabildo , solo seis estaban llenas. La séptima, Chira, se había quedado al 51 %. La cuestión es que eso ya era mucho. El Consejo Insular de Aguas necesitaba llegar al fondo del vaso y habían empezado la casa por el tejado. Una isla que tiene que guardar todo lo que puede. Gran Canaria tiene 172 presas en unos 1560 kilómetros cuadrados . Es decir, un embalse cada nueve. Es por eso que, durante años, se la ha denominado \"el lugar del mundo con mayor densidad de presas\". No es un capricho, claro: casi todas nacieron con la misma lógica: había que retener la poca agua que caía y dirigirla hacia donde era necesaria. En este caso, la agricultura. Chira es el mejor ejemplo de esto. Se empezó a construir en 1941 y se terminó en el 64 . Con 5,64 hm³ es el segundo embalse de la isla y, durant",
-    "published": "2026-11-03T13:31:29+00:00",
-    "image": "https://i.blogs.es/660c14/el-salto-de-chira-no-tiene-desague-de-fondo-1/1024_2000.jpeg"
+    "title": "La bisagra del iPhone Duo tiene sospechoso: un material defectuoso en una pieza de dos proveedores",
+    "link": "https://www.applesfera.com/iphone/pieza-mal-mal-diseno-filtrador-da-su-veredicto-pantallas-iphone-duo",
+    "summary": "El lanzamiento del iPhone Duo inundó las redes de imágenes de pantallas rotas. Y aunque parece que, tras esa primera oleada, el tema se ha calmado, la investigación sigue su curso . La respuesta de Apple no ha cambiado: reconoce un número reducido de unidades afectadas y pide a quien tenga el problema que contacte con AppleCare para gestionar un reemplazo. De la causa, de momento, nada confirmado. Lo nuevo viene de un filtrador chino citado por Ice Universe , que asegura que la bisagra parece estar en perfecto estado y que el diseño de Apple es bueno. Lo que habría fallado (según él) es el material de un componente de la bisagra que Apple obtiene de dos proveedores. Es la versión de un solo filtrador, el proveedor de la bisagra ya había negado ser el responsable y Apple no ha confirmado la causa. Pero vamos a analizar la nueva información que tenemos. Lo nuevo sobre la bisagra del iPhone Duo de un vistazo El rumor : el fallo de las pantallas vendría de un material defectuoso en un componente de la bisagra y no del diseño. Proveedores : el componente se obtiene de dos proveedores. Identificación : un número de serie permitiría localizar las unidades afectadas. Apple : reconoce un nú",
+    "published": "2026-11-10T12:00:00+00:00",
+    "image": "https://i.blogs.es/748792/iphone-duo/1024_2000.jpeg"
   },
   {
     "source": "Applesfera",
-    "title": "Apple tiene tres nuevos iPad en la rampa de salida... aunque no para este año",
-    "link": "https://www.applesfera.com/rumores/apple-tiene-tres-nuevos-ipad-rampa-salida-no-para-este-ano",
-    "summary": "El iPad mini OLED ha sido la guinda a las nuevas tablets de Apple este año. No se esperan más lanzamientos de la compañía ( de ningún producto ) en lo que queda de año. Sin embargo, ya hay filtraciones adelantando lo que veremos en la primavera de 2027 . Y habrá tres iPad como protagonistas. Ha sido el filtrador Mark Gurman quien, en su última newsletter , ha hablado de los tres modelos de iPad que la compañía está preparando para el primer trimestre del año. Además, advierte de que serán los únicos y que no habrá ninguno nuevo a finales del próximo año. Índice de Contenidos (5) Las novedades de los próximos iPad Pro Los iPad Air recibirán ya los paneles OLED iPad de entrada compatible con Apple Intelligence Precios, las grandes dudas En resumen Las novedades de los próximos iPad Pro Imagen: Applesfera Los próximos iPad Pro debutarían con un chip M7 . Y sí, has leído bien. Los últimos fueron los iPad Pro M5 y aunque en teoría deberíamos ver modelos con M6, Apple está cambiando su estrategia con los chips y el salto a los M7 sería muy rápido. De hecho, ya vimos algo similar con los iPad Pro M4 , que se saltaron la generación del M3. En Applesfera John Ternus, CEO de Apple, sobre la ",
-    "published": "2026-11-03T13:01:31+00:00",
-    "image": "https://i.blogs.es/1e2cb6/ipad-pro/1024_2000.jpeg"
+    "title": "El Apple Watch Series 11 baja de precio antes del Black Friday. Y no es en su configuración más básica",
+    "link": "https://www.applesfera.com/seleccion/apple-watch-series-11-baja-precio-antes-black-friday-no-su-configuracion-basica",
+    "summary": "Queda muy poco para que las tiendas celebren el Black Friday, pero ya han comenzado a calentar motores con ofertas en todo tipo de dispositivos. Una de las más interesantes en el ecosistema de Apple ha caído en el Apple Watch Series 11 en una buena configuración que se queda en PcComponentes por 489 euros . Apple Watch Series 11 (46 mm, GPS+ Cellular) PVP en PcComponentes — 489,00 € Reacondicionados Back Market — 375,00 € El precio podría variar. Obtenemos comisión por estos enlaces Un smartwatch muy completo, pero también con un precio muy ajustado El Apple Watch Series 11 que podemos encontrar ahora mismo en oferta es el que cuenta con una configuración de 46 mm, por lo que es bastante grande. Además, llega en una versión GPS + Cellular , lo que significa que ofrece la posibilidad de utilizarlo sin depender del móvil, algo que es muy práctico de cara a realizar deporte utilizando el GPS y reproducir música. En Applesfera Qué auriculares inalámbricos comprar si tienes un iPhone En lo que se refiere al propio smartwatch de Apple, el Series 11 viene con una muy buena pantalla que ofrece un nivel de brillo máximo de 2.000 nits , lo que permite que podamos verla bien tanto en interior",
+    "published": "2026-11-10T11:31:49+00:00",
+    "image": "https://i.blogs.es/50f9b2/apple-watch-series-11/1024_2000.jpeg"
   },
   {
     "source": "MuyComputer",
-    "title": "Windows 11 2026 ya está disponible para actualizaciones desde Windows 10",
-    "link": "https://www.muycomputer.com/2026/11/03/windows-11-2026-ya-esta-disponible-para-actualizaciones-desde-windows-10/",
-    "summary": "Microsoft ha completado el despliegue de Windows 11 2026 (26H2) y la versión, la única global de este año, ya está disponible para todos los dispositivos compatibles, incluidos aquellos que ejecutan las versiones 25H2 y 24H2. El proceso de actualización también es compatible con la última versión de Windows 10 incluida en el programa de soporte […] La entrada Windows 11 2026 ya está disponible para actualizaciones desde Windows 10 se publicó primero en MuyComputer .",
-    "published": "2026-11-03T12:32:33+00:00",
+    "title": "«Es la Siri que siempre hemos querido»: Apple cree que por fin ha arreglado su asistente",
+    "link": "https://www.muycomputer.com/2026/11/10/es-la-siri-que-siempre-hemos-querido-apple-cree-que-por-fin-ha-arreglado-su-asistente/",
+    "summary": "John Ternus ha elegido su primera llamada con analistas como consejero delegado de Apple para hacer una declaración que no esperaba nadie en una presentación de resultados: «Con Siri AI tenemos la Siri que siempre hemos querido», según la transcripción que ha publicado Six Colors. Leída con calma, la frase es casi una confesión (si […] La entrada «Es la Siri que siempre hemos querido»: Apple cree que por fin ha arreglado su asistente se publicó primero en MuyComputer .",
+    "published": "2026-11-10T10:51:18+00:00",
+    "image": ""
+  },
+  {
+    "source": "Hipertextual",
+    "title": "¿Qué pasará con las próximas películas y series del ‘Universo DC’ de James Gunn? Así queda el futuro de la saga tras su salida",
+    "link": "https://hipertextual.com/cine-television/que-pasara-con-las-proximas-peliculas-y-series-del-universo-dc-de-james-gunn-asi-queda-el-futuro-de-la-saga-tras-su-salida/",
+    "summary": "Contra todo pronóstico, la fusión de Paramount Skydance y Warner Bros. les ha costado el puesto de presidentes de DC Studios a James Gunn y Peter Safran. Ambos asumieron el trabajo hace 4 años con la firme intención de diseñar un nuevo universo cinematográfico y hacerle justicia a los personajes de la compañía. Pero ahora, […] Seguir leyendo: ¿Qué pasará con las próximas películas y series del ‘Universo DC’ de James Gunn? Así queda el futuro de la saga tras su salida",
+    "published": "2026-11-10T10:33:44+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/04/Universo-DC.jpg?fit=1024%2C614&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "¿Cederías tu PC para entrenar modelos de IA a cambio de dinero?",
+    "link": "https://www.muycomputer.com/2026/11/10/cederias-tu-pc-para-entrenar-modelos-de-ia-a-cambio-de-dinero/",
+    "summary": "Las computadoras personales podrían generar créditos o incluso dinero en efectivo para los propietarios que decidiesen ceder su excedente de potencia de computación para entrenar modelos de IA, al menos si una solicitud de patente de Microsoft recientemente publicada llega a materializarse. Titulada «Microentrenamiento oportunista en dispositivos periféricos mediante la utilización de GPU de reserva», […] La entrada ¿Cederías tu PC para entrenar modelos de IA a cambio de dinero? se publicó primero en MuyComputer .",
+    "published": "2026-11-10T10:01:44+00:00",
+    "image": ""
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Cómo conectar la IA con tus redes sociales: así funcionan los conectores MCP",
+    "link": "https://www.muycomputer.com/2026/11/10/conectar-ia-redes-sociales-conectores-mcp/",
+    "summary": "La inteligencia artificial ya forma parte del día a día de muchos social media managers, que la usan para escribir copys, buscar ideas o resumir informes. Pero hasta hace poco tenía una limitación importante: no veía tus cuentas. Si querías preguntarle qué había funcionado esta semana, primero tenías que exportar los datos, copiarlos y pegarlos […] La entrada Cómo conectar la IA con tus redes sociales: así funcionan los conectores MCP se publicó primero en MuyComputer .",
+    "published": "2026-11-10T10:00:44+00:00",
     "image": ""
   },
   {
     "source": "Applesfera",
-    "title": "Nace una alternativa al AirTag de la mano de Belkin: así son los SureFind, sus primeros localizadores compatibles con iPhone",
-    "link": "https://www.applesfera.com/seleccion/nace-alternativa-al-airtag-mano-belkin-asi-surefind-sus-primeros-localizadores-compatibles-iphone",
-    "summary": "Poco a poco vamos viendo más y más alternativas al AirTag . Aunque la experiencia no es tan completa por la forma de integrarse que tienen los localizadores de Apple, los precios suelen ser mucho más comedidos. Belkin, fabricante de un gran surtido de accesorios para iPhone, ahora ha lanzado sus primeros localizadores : Belkin SureFind Spot por 14,99 euros o 44,99 euros en pack de cuatro. Belkin SureFind Card por 24,99 euros o 44,99 euros en pack de dos. Belkin SureFind Spot Hoy en Amazon — 14,99 € El precio podría variar. Obtenemos comisión por estos enlaces Dos localizadores compatibles con iPhone El Belkin SureFind Spot es un localizador que está orientado a colgarse de un llavero, pero también resulta útil para colocarlo en espacios pequeños como bolsillos. Incluye un cordel con anilla, es resistente al agua y la pila es reemplazable y tiene una autonomía de hasta 12 meses. El Belkin SureFind Card es el localizador más diferente al tener formato de tarjeta de crédito, por lo que es útil para guardarlo en la cartera, en un pasaporte o en un bolsillo estrecho. También tiene un agujero para colocar un cordel, es resistente al agua y al polvo y su autonomía es de hasta tres años. E",
-    "published": "2026-11-03T11:31:32+00:00",
-    "image": "https://i.blogs.es/01ef1c/localizadores-ugreen/1024_2000.jpeg"
+    "title": "El jefe de Siri quiere irse de Apple justo cuando su asistente por fin parece funcionar",
+    "link": "https://www.applesfera.com/apple-1/hombre-que-saco-a-siri-bache-planea-dejar-apple",
+    "summary": "Arreglar Siri ha sido uno de los encargos más delicados que Apple ha tenido sobre la mesa en los últimos años. Mike Rockwell (el responsable de que el Vision Pro llegara a existir) se hizo cargo del proyecto en marzo de 2025 , cuando John Giannandrea dejó de liderarlo. Poco después empezó a sustituir a miembros del equipo por gente de su etapa en el Vision Pro. De ese trabajo salió la nueva Siri AI que Apple presentó en la WWDC de 2026 , que por cierto sigue sin estar disponible en España ni en la UE en iPhone, iPad y Apple Watch. En abril ya contamos que Mike Rockwell se planteaba echarse a un lado , y Mark Gurman vuelve a asegurar que sigue dándole vueltas, esta vez con la nueva Siri ya presentada. Seguiría valorando dejar su puesto como vicepresidente de ingeniería de Siri, algo que podría hacer durante 2027 o incluso marchándose de Apple. Mark Gurman describe esta posibilidad como un importante golpe para la compañía. Esta vez el informe añade algo que entonces no estaba: quién podría heredar el proyecto. El futuro del directivo de Siri de un vistazo El rumor: Mike Rockwell, vicepresidente de ingeniería de Siri, seguiría considerando seriamente dejar su puesto. Cuándo: durante ",
+    "published": "2026-11-10T10:00:00+00:00",
+    "image": "https://i.blogs.es/becd77/mike-rockwell/1024_2000.jpeg"
+  },
+  {
+    "source": "Applesfera",
+    "title": "Apple lanzará tres nuevos iPhone en cuatro meses y ya se han filtrado",
+    "link": "https://www.applesfera.com/rumores/apple-lanzara-tres-nuevos-iphone-cuatro-meses-se-han-filtrado",
+    "summary": "Apple ha cerrado ya su año en cuanto a lanzamientos de iPhone y, salvo sorpresa, también de otros dispositivos. Por eso las miradas apuntan ya a marzo de 2027 , mes en el que probablemente se presenten tres nuevos iPhone que llevan meses filtrándose y que supondrán completar la familia que se presentó este año. Y es que Apple aún tiene que completar la familia de los iPhone 18 Pro y 18 Pro Max con el modelo base que, por primera vez en la historia, no se ha presentado. También falta una versión 'e', que será la más económica, así como un iPhone Air 2 con mejoras como las que muchos pedían para el iPhone Air original. Índice de Contenidos (5) iPhone 18, el móvil fantasma iPhone 18e, el \"barato\" que ya no es tan barato iPhone Air 2 con lo que muchos queríamos para el primero Marzo apunta a ser de infarto One more thing... en septiembre iPhone 18, el móvil fantasma Render conceptual del iPhone 18 en distintos colores Hasta ahora, nunca antes había existido un iPhone de gama 'Pro' sin que estuviese también el hermano pequeño. El iPhone 18 , el modelo sin apellido, no existe oficialmente y es algo que en realidad ya se había filtrado hace un año y medio . De aquellas, y también ahora, l",
+    "published": "2026-11-10T09:01:08+00:00",
+    "image": "https://i.blogs.es/c22ed8/iphone/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "MSI MEG X, un monitor panorámico de alta gama para juegos",
+    "link": "https://www.muycomputer.com/2026/11/10/msi-meg-x-un-monitor-panoramico-de-alta-gama-para-juegos/",
+    "summary": "El MSI MEG X es el nuevo monitor para juegos de la firma taiwanesa y llega para animar la gama alta combinando una impresionante pantalla OLED; IA avanzada integrada para imagen, audio y juego; tecnología de visualización de última generación; iluminación envolvente y un distintivo diseño destinado a impresionar. El corazón de este monitor es […] La entrada MSI MEG X, un monitor panorámico de alta gama para juegos se publicó primero en MuyComputer .",
+    "published": "2026-11-10T08:34:27+00:00",
+    "image": ""
+  },
+  {
+    "source": "Applesfera",
+    "title": "Toca actualizar el iPhone (incluso si es antiguo): Apple lanza iOS 27.2.1 para solucionar varios problemas de seguridad",
+    "link": "https://www.applesfera.com/seguridad/toca-actualizar-iphone-incluso-antiguo-apple-lanza-ios-27-2-1-para-solucionar-varios-problemas-seguridad",
+    "summary": "Apple ha lanzado nuevas actualizaciones de software para sus dispositivos, siendo los iPhone y iOS 27.2.1 los más destacados. Es una de esas actualizaciones que viene sin novedades visibles, pero que pese a ello acaban resultando más importantes, ya que se corrigen hasta nueve vulnerabilidades detectadas en iOS 27.2 y versiones anteriores. El proceso para actualizar el iPhone es el de siempre: Ajustes > General > Actualización de software . Allí aparecerá iOS 27.2.1 listo para su descarga, para lo cual recomendamos tener conexión WiFi estable y al menos un 20% de batería. Todas las actualizaciones que Apple ha lanzado Apple esta semana Hasta los iPhone XS han recibido una actualización | Imagen: Xataka Incluso si tienes un dispositivo que ya no actualizase a versiones recientes, podrás encontrarte con una actualización del sistema, ya que todas comparten novedades en cuanto a correcciones de errores y vulnerabilidades. Actualizaciones de iPhone iOS 27.2.1 iOS 26.7.3 iOS 18.7.12 Actualizaciones de iPad iPadOS 27.2.1 iPadOS 26.7.3 iPadOS 18.7.12 Actualizaciones para Apple Watch watchOS 27.2.1 watchOS 26.6.1 Actualizaciones para Mac macOS 27.2.1 macOS 26.7.3 macOS 15.8.3 Qué novedades",
+    "published": "2026-11-10T07:28:27+00:00",
+    "image": "https://i.blogs.es/da66a2/ios-27.2.1/1024_2000.jpeg"
+  },
+  {
+    "source": "Hipertextual",
+    "title": "Samsung prepara una revolución en sus Galaxy más baratos: la pantalla se verá mejor que nunca",
+    "link": "https://hipertextual.com/mobile/samsung-oled-galaxy-baratos-fin-lcd/",
+    "summary": "Samsung podría llevar las pantallas OLED a sus Galaxy más baratos. Según ZDNet Korea, varios fabricantes de paneles están considerando desarrollar pantallas OLED con resolución HD para dispositivos de bajo coste. De confirmarse el rumor, este movimiento podría significar el principio del fin para el LCD, una tecnología que ha acompañado a estos dispositivos durante […] Seguir leyendo: Samsung prepara una revolución en sus Galaxy más baratos: la pantalla se verá mejor que nunca",
+    "published": "2026-11-10T00:21:27+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/06/samsung-galaxy-a55-005.jpg?fit=1024%2C723&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "Hipertextual",
+    "title": "Meta lanza Muse Ember: una IA ultrabarata para programar y automatizar tareas con agentes",
+    "link": "https://hipertextual.com/inteligencia-artificial/muse-ember-ia-programar-meta/",
+    "summary": "Meta ha presentado Muse Ember, su modelo de IA más pequeño y eficiente hasta ahora. El nuevo modelo está pensado para ejecutar procesos complejos como los que realizan los agentes en segundo plano. Ember se une a Spark, Glimmer, Wonder y otros integrantes de la familia Muse, desarrollada por el equipo de superinteligencia de Meta. […] Seguir leyendo: Meta lanza Muse Ember: una IA ultrabarata para programar y automatizar tareas con agentes",
+    "published": "2026-11-09T20:18:33+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/muse-ember-1.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "Hipertextual",
+    "title": "Adiós a James Gunn: DC despide al arquitecto de su nuevo universo y lo reemplaza con un veterano de Marvel",
+    "link": "https://hipertextual.com/cine-television/james-gunn-deja-dc-studios-quien-lo-reemplaza/",
+    "summary": "James Gunn y Peter Safran abandonarán la dirección de DC Studios y serán reemplazados por un veterano de Marvel Studios. Tras cuatro años al frente de la división, Gunn y Safran dejarán su cargo como copresidentes del estudio. La responsabilidad de DC estará en manos de Jeremy Latcham, productor de películas clave como Guardianes de […] Seguir leyendo: Adiós a James Gunn: DC despide al arquitecto de su nuevo universo y lo reemplaza con un veterano de Marvel",
+    "published": "2026-11-09T18:33:31+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2025/09/Universo-DC-James-Gunn.jpg?fit=1024%2C640&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Call of Duty bloquea Warzone Agent, la herramienta para buscar rivales más fáciles",
+    "link": "https://www.muycomputer.com/2026/11/09/call-of-duty-bloquea-warzone-agent-la-herramienta-para-buscar-rivales-mas-faciles/",
+    "summary": "Call of Duty lleva años librando una batalla contra las trampas, pero no todas las herramientas que proporcionan ventajas injustas utilizan apuntado automático o permiten ver enemigos a través de las paredes. Algunas recurren a métodos bastante menos evidentes, como Warzone Agent, un software de pago que permitía buscar partidas con rivales aparentemente más fáciles […] La entrada Call of Duty bloquea Warzone Agent, la herramienta para buscar rivales más fáciles se publicó primero en MuyComputer .",
+    "published": "2026-11-09T18:07:41+00:00",
+    "image": ""
+  },
+  {
+    "source": "MuyComputer",
+    "title": "AMD reconoce un fallo en sus drivers Radeon que puede acelerar el desgaste de los SSD",
+    "link": "https://www.muycomputer.com/2026/11/09/amd-reconoce-un-fallo-en-sus-drivers-radeon-que-puede-acelerar-el-desgaste-de-los-ssd/",
+    "summary": "AMD tiene un problema inesperado con sus controladores gráficos Radeon: en algunos ordenadores, un proceso mantiene una actividad de escritura constante sobre el SSD, incluso cuando el equipo está inactivo. No es una cuestión de rendimiento gráfico, sino de almacenamiento, y preocupa porque las unidades de estado sólido soportan un volumen finito de escrituras antes […] La entrada AMD reconoce un fallo en sus drivers Radeon que puede acelerar el desgaste de los SSD se publicó primero en MuyComputer .",
+    "published": "2026-11-09T17:35:48+00:00",
+    "image": ""
+  },
+  {
+    "source": "Hipertextual",
+    "title": "Disney tiene un plan para que tus películas favoritas se hagan más rápido gracias a la IA",
+    "link": "https://hipertextual.com/inteligencia-artificial/disney-adobe-alianza-herramientas-ia/",
+    "summary": "Disney ha firmado un acuerdo con Adobe para desarrollar herramientas de IA adaptadas a sus necesidades creativas. La alianza permitirá al estudio usar los modelos de Adobe en diversos proyectos que van desde la producción de contenido hasta el diseño de atracciones para sus parques temáticos. Esta sería la primera vez que Disney tiene un […] Seguir leyendo: Disney tiene un plan para que tus películas favoritas se hagan más rápido gracias a la IA",
+    "published": "2026-11-09T17:35:40+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2024/07/Disney3-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "NVIDIA muestra cómo Lyra 2.0 convierte una foto en un mundo 3D explorable",
+    "link": "https://www.muycomputer.com/2026/11/09/nvidia-muestra-como-lyra-2-0-convierte-una-foto-en-un-mundo-3d-explorable/",
+    "summary": "NVIDIA lleva años explorando cómo la inteligencia artificial puede transformar la creación de entornos virtuales, pero Lyra 2.0 propone algo especialmente llamativo: partir de una sola fotografía y convertirla en un mundo tridimensional que podemos recorrer. La compañía ha vuelto a mostrar el proyecto en nuevas demostraciones difundidas el 6 de noviembre, antes de su […] La entrada NVIDIA muestra cómo Lyra 2.0 convierte una foto en un mundo 3D explorable se publicó primero en MuyComputer .",
+    "published": "2026-11-09T16:49:23+00:00",
+    "image": ""
+  },
+  {
+    "source": "Applesfera",
+    "title": "Conectar dos pares de AirPods a un iPhone o Apple TV es más útil de lo que pensaba. Aunque no todos sirven",
+    "link": "https://www.applesfera.com/tutoriales/conectar-dos-pares-airpods-a-iphone-apple-tv-util-que-pensaba-no-todos-sirven",
+    "summary": "Lo que hace años exigía de muchos cables o alguna otra configuración enrevesada, es ahora más fácil. Podemos conectar hasta dos pares de AirPods (y otros muchos auriculares) pueden conectarse a nuestros iPhone, iPad, Mac o Apple TV. Y aunque quizás de primeras te parezca algo absurdo, tiene mucho sentido. Por ejemplo, puedes ver una película con otra persona sin tener que subir el volumen del televisor y molestar a los vecinos. También puedes escuchar un álbum con alguien en el transporte público sin tener que compartir los mismos auriculares. Y lo mejor es que cada uno puede controlar su propio volumen. Requisitos necesarios El único requisito es que tanto los dos pares de AirPods como el dispositivo al que quieras conectarlos tengan Bluetooth 5.0 . Ya te adelantamos que, salvo que sean muy antiguos, no tendrás problema porque hace ya más de un lustro (y hasta casi dos) que tenemos dispositivos de Apple con este estándar como mínimo. MODELOS COMPATIBLES AirPods AirPods 2 AirPods 3 AirPods 4 AirPods 5 AirPods Pro AirPods Pro 2 AirPods Pro 3 AirPods Max / AirPods Max (USB-C) AirPods Max 2 iPhone iPhone SE (2ª gen. - 2020) / SE (3ª gen. - 2022) iPhone 8 / 8 Plus iPhone X iPhone XS / ",
+    "published": "2026-11-09T16:31:08+00:00",
+    "image": "https://i.blogs.es/cbee55/pares-de-airpods/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Meta extiende a todo el mundo su IA para detectar menores que falsean su edad en Instagram",
+    "link": "https://www.muycomputer.com/2026/11/09/meta-extiende-a-todo-el-mundo-su-ia-para-detectar-menores-que-falsean-su-edad-en-instagram/",
+    "summary": "Meta quiere que falsear la fecha de nacimiento deje de ser una forma sencilla de esquivar las restricciones de Instagram. La compañía ha anunciado la expansión mundial de su tecnología de estimación de edad mediante inteligencia artificial, diseñada para detectar a adolescentes que se registran como adultos y aplicarles automáticamente las protecciones de las Cuentas […] La entrada Meta extiende a todo el mundo su IA para detectar menores que falsean su edad en Instagram se publicó primero en MuyComputer .",
+    "published": "2026-11-09T16:02:40+00:00",
+    "image": ""
+  },
+  {
+    "source": "Applesfera",
+    "title": "Que la manzana del nuevo MacBook Pro brille no era suficiente. Han creado su propia app",
+    "link": "https://www.applesfera.com/aplicaciones-os-x-1/que-manzana-nuevo-macbook-pro-brille-no-era-suficiente-han-creado-su-propia-app",
+    "summary": "La manzana iluminada de Apple está de vuelta. Y a quien lleve unos cuantos años con el Mac, seguro que le ha traído muy buenos recuerdos volver a verla . Era mítico entrar a una cafetería y ver esa manzana encendida al fondo. O encontrártela en una serie de los 90 o de los 2000, en la tapa de un portátil que alguien abría en mitad de una escena. Pero con el MacBook Pro de 2016 le dijimos adiós: la manzana seguía ahí, pero reflejando la luz de los demás en vez de brillar con luz propia. Ahora vuelve para presumir de un buen MacBook Pro , el último modelo con pantalla PROLED XDR . Y llega de una forma muy curiosa. Porque, al ser una pantalla OLED, no tiene retroiluminación que ilumine a la vez la manzana. Apple ha creado una iluminación propia solo para el logo. Sí, presumir por presumir. Y nos encanta. Tanto que un apasionado ya le ha sacado más utilidad que simplemente estar encendida. El diseñador Juan Buis ha creado la app Backglow . Una manera de controlar el brillo de la manzana por separado del de la pantalla, poder apagarla con un clic o hacerla bailar al ritmo de la música. Una luz hecha a medida que no engorda la tapa De serie, la manzana funciona de una forma que a los vet",
+    "published": "2026-11-09T15:01:08+00:00",
+    "image": "https://i.blogs.es/abe789/apple-manzana-macbook-pro/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Sony no necesita una PS6 a 1.000 dólares, necesita una PS5 a 300 dólares",
+    "link": "https://www.muycomputer.com/2026/11/09/sony-no-necesita-una-ps6-a-1-000-dolares-necesita-una-ps5-a-300-dolares/",
+    "summary": "PS6 está en el centro del huracán porque, según las últimas informaciones de confianza que tenemos, el precio de venta de esta consola podría alcanzar o incluso superar los 1.000 dólares-euros. El ex-jefe de PlayStation, Shawn Layden, ha comentado en una reciente entrevista cómo cree que debería ser esta nueva consola y dónde debería estar […] La entrada Sony no necesita una PS6 a 1.000 dólares, necesita una PS5 a 300 dólares se publicó primero en MuyComputer .",
+    "published": "2026-11-09T13:42:57+00:00",
+    "image": ""
+  },
+  {
+    "source": "Applesfera",
+    "title": "Apple te deja estrenar y arrepentirte con devoluciones hasta el año que viene",
+    "link": "https://www.applesfera.com/apple-1/para-regalar-probar-apple-alarga-plazo-devolucion-ano-que-viene",
+    "summary": "Si has pensado en regalar un iPhone, un iPad o un Mac estas Navidades, o en pedírselo a Papá Noel o a los Reyes Magos, ya puedes comprarlo sin esperar a última hora. Y si al abrir el paquete el color no convence o el modelo se queda corto, tendrás tiempo de sobra para cambiarlo si lo compras en Apple España. Lo mismo vale si la compra es para ti. A lo mejor te ha llamado la atención el MacBook Pro táctil , el iPad mini o el iPhone 18 Pro , y quieres probarlo con calma. Es el mejor momento. En vez de las dos semanas habituales, los pedidos que recibas entre el 6 de noviembre de 2026 y el 6 de enero de 2027 se podrán devolver hasta el 20 de enero de 2027. Las devoluciones por Navidad en España de un vistazo Pedidos recibidos entre el 6 de noviembre y el 6 de enero se pueden devolver hasta el 20 de enero de 2027. Compras financiadas por particulares: quedan fuera y siguen con el plazo estándar. Pedidos recibidos a partir del 6 de enero de 2027: plazo estándar de 14 días naturales desde la entrega. Los productos se pueden devolver abiertos , pero siempre en perfectas condiciones. Si lo recibes en noviembre, tienes casi dos meses para probarlo El plazo no depende del día de compra, sino",
+    "published": "2026-11-09T13:30:00+00:00",
+    "image": "https://i.blogs.es/b9993c/devolcuiones-apple/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Primera imagen real de la caja de GTA VI para PS5: requiere 230 GB",
+    "link": "https://www.muycomputer.com/2026/11/09/primera-imagen-real-de-la-caja-de-gta-vi-para-ps5-requiere-230-gb/",
+    "summary": "La filtración de imágenes reales de la caja de GTA VI en su versión para PS5 nos ha permitido descubrir el contenido de la edición estándar, y también nos deja un dato curioso sobre el espacio de almacenamiento que necesita este juego, y es que, a diferencia de lo que dijo Rockstar hace unos días, […] La entrada Primera imagen real de la caja de GTA VI para PS5: requiere 230 GB se publicó primero en MuyComputer .",
+    "published": "2026-11-09T12:31:41+00:00",
+    "image": ""
+  },
+  {
+    "source": "MuyComputer",
+    "title": "The Legend of Zelda: Ocarina of Time Remake llega a PC en un port no oficial para Linux y Windows",
+    "link": "https://www.muycomputer.com/2026/11/09/the-legend-of-zelda-ocarina-of-time-remake-llega-a-pc-en-un-port-no-oficial/",
+    "summary": "No hay duda de que The Legend of Zelda: Ocarina of Time Remake ha sido uno de los lanzamientos más importantes de Nintendo, y también ha sido uno de los juegos que menos tiempo ha tardado en ser portado de manera no oficial a PC. Sí, este juego ya tiene un port nativo para PC, […] La entrada The Legend of Zelda: Ocarina of Time Remake llega a PC en un port no oficial para Linux y Windows se publicó primero en MuyComputer .",
+    "published": "2026-11-09T11:11:17+00:00",
+    "image": ""
+  },
+  {
+    "source": "Applesfera",
+    "title": "El CEO de Apple y su jefe de software se encierran a hablar de Siri AI",
+    "link": "https://www.applesfera.com/ios/siri-ai-punto-mira-apple-reunion-a-puerta-cerrada",
+    "summary": "Siri ha sido durante años la asignatura pendiente de Apple. Mientras otros asistentes aprendían a conversar y a entender el contexto, el de Apple seguía tropezando con peticiones que cualquiera consideraría sencillas. Con Siri AI la historia ha cambiado, porque nada tiene que ver con la Siri antigua. Algo que desde España vemos desde fuera, porque Siri AI no está disponible en España ni en la UE en el iPhone, y el retraso de Europa sigue siendo una espina clavada. Aun así, Siri AI sigue estando por detrás de otras inteligencias artificiales. Y Apple parece saberlo. Según Mark Gurman , John Ternus (CEO de Apple) ha tenido una reunión cara a cara y a puerta cerrada con Craig Federighi (jefe de software). En ella, John le hizo saber que Apple necesita acelerar su hoja de ruta de software y avanzar rápido más allá de las mejoras necesarias de Siri. Lo que Apple busca, según le han contado a Mark Gurman, es una Siri más parecida a un agente. Capaz de perseguir un objetivo sin que tengamos que pedirle cada paso. Y él cree que podría llegar el año que viene. Lo que sabemos de un vistazo El rumor : John Ternus habría pedido a Craig Federighi acelerar el software de Apple en una reunión a p",
+    "published": "2026-11-09T10:30:00+00:00",
+    "image": "https://i.blogs.es/ad5d9f/siri-ai/1024_2000.jpeg"
   },
   {
     "source": "MuyComputer",
     "title": "Black Friday en PcComponentes: las mejores ofertas actualizadas a diario",
-    "link": "https://www.muycomputer.com/2026/11/03/black-friday-en-pccomponentes-las-mejores-ofertas-actualizadas-a-diario/",
+    "link": "https://www.muycomputer.com/2026/11/09/black-friday-en-pccomponentes-las-mejores-ofertas-actualizadas-a-diario/",
     "summary": "Arranca el Black Friday en PcComponentes, y lo hace con una enorme cantidad de ofertas en tecnología y electrónica de consumo, aunque esta semana en concreto buena parte de las ofertas se centran en dispositivos y productos Apple. Si estabas pensando en comprar un iPhone, un iPad u otro dispositivo de la manzana mordida estás […] La entrada Black Friday en PcComponentes: las mejores ofertas actualizadas a diario se publicó primero en MuyComputer .",
-    "published": "2026-11-03T11:11:23+00:00",
-    "image": ""
-  },
-  {
-    "source": "Hipertextual",
-    "title": "Call of Duty: Modern Warfare 4 es el mejor juego de la franquicia en años",
-    "link": "https://hipertextual.com/videojuegos/call-of-duty-modern-warfare-4-es-el-mejor-juego-de-la-franquicia-en-anos/",
-    "summary": "Tras un lanzamiento tremendamente polémico, por su campaña y por los cambios en el multijugador a lo largo de su ciclo de vida tras el lanzamiento de Black Ops 7, Call of Duty ha querido volver, en parte, a sus raíces, acercando de nuevo la franquicia Modern Warfare a un punto de partida totalmente alejado […] Seguir leyendo: Call of Duty: Modern Warfare 4 es el mejor juego de la franquicia en años",
-    "published": "2026-11-03T10:52:45+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/09/Modern-warfare-4.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Qué es un SoC y por qué es tan importante en tecnología",
-    "link": "https://www.muycomputer.com/2026/11/03/que-es-un-soc-y-por-que-es-tan-importante-en-la-industria-de-los-semiconductores/",
-    "summary": "Un SoC, traducido del inglés como sistema en chip, es un circuito integrado que unifica y controla todos los componentes principales de un sistema o dispositivo electrónico. Aunque han existido desde los mismos inicios de las tecnologías de consumo, hoy han alcanzado una gran importancia y son el diseño que por número de unidades lidera […] La entrada Qué es un SoC y por qué es tan importante en tecnología se publicó primero en MuyComputer .",
-    "published": "2026-11-03T10:46:49+00:00",
-    "image": ""
-  },
-  {
-    "source": "Hipertextual",
-    "title": "El calendario completo de ‘La edad dorada’ temporada 4: número de episodios y fechas de estreno",
-    "link": "https://hipertextual.com/cine-television/el-calendario-completo-de-la-edad-dorada-temporada-4-numero-de-episodios-y-fechas-de-estreno/",
-    "summary": "La edad dorada ha regresado por fin a HBO Max con el estreno de su primer episodio de la temporada 4. El querido drama de época vuelve a estar en emisión para que sus fans disfruten de una entrega que promete más que nunca. Porque, ambientada en el siglo XIX, es uno de los grandes […] Seguir leyendo: El calendario completo de ‘La edad dorada’ temporada 4: número de episodios y fechas de estreno",
-    "published": "2026-11-03T10:28:32+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/La-edad-dorada-calendario.jpg?fit=1024%2C614&quality=70&strip=all&ssl=1"
-  },
-  {
-    "source": "Applesfera",
-    "title": "John Ternus, CEO de Apple, sobre la escasez de iPhone Duo: \"no podemos predecir cuándo se equilibrará\"",
-    "link": "https://www.applesfera.com/iphone/john-ternus-ceo-apple-escasez-iphone-duo-no-podemos-predecir-cuando-se-equilibrara",
-    "summary": "Ni los 2.339 euros que cuesta de base el iPhone Duo han sido un obstáculo para que millones de compradores quisieran hacerse con uno. El problema es que no se habían fabricado tantas unidades y en apenas tres minutos \"volaron\" y las fechas de entrega se alargaron . Y pese a que a muchos se les está adelantando, sigue sin haber suficiente stock para toda la demanda. A ello se ha querido referir el CEO de Apple, John Ternus, en el último anuncio de ingresos de la compañía . El máximo ejecutivo de la compañía muestra la alegría por el gran recibimiento, aunque sigue sin esclarecer cuándo volverá a haber stock suficiente del plegable. Aumento de producción... ¿insuficiente? John Ternus durante la presentación del iPhone Duo | Imagen: Apple Como no podía ser menos, John Ternus se ha mostrado satisfecho con la respuesta del público al iPhone Duo. No en vano, opina que es \"el iPhone más disruptivo desde el original\", algo que pese a ser una frase muy marketiniana , no deja de ser verdad. El caso es que no es tan habitual ver semejantes tiempos de espera por conseguir uno, pero en Apple son conscientes y afirman estar \"trabajando duro\" para satisfacer esa alta demanda, algo que ya confirma",
-    "published": "2026-11-03T10:01:29+00:00",
-    "image": "https://i.blogs.es/a04abf/john-ternus-iphone-duo/1024_2000.jpeg"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "GOG quiere recuperar las copias físicas para los juegos PC",
-    "link": "https://www.muycomputer.com/2026/11/03/gog-quiere-recuperar-las-copias-fisicas-para-los-juegos-pc/",
-    "summary": "GOG es una de las grandes alternativas al Steam de Valve y destaca por su impulso a favor de los juegos sin restricciones digitales (DRM) y su labor en la preservación de videojuegos. Marcin Paczynski, gerente sénior de desarrollo de negocio y alianzas de la compañía, señaló en una entrevista reciente con GamesRadar su intención […] La entrada GOG quiere recuperar las copias físicas para los juegos PC se publicó primero en MuyComputer .",
-    "published": "2026-11-03T09:52:26+00:00",
+    "published": "2026-11-09T09:49:23+00:00",
     "image": ""
   },
   {
     "source": "Applesfera",
-    "title": "Apple sube precios, pero también bate récords. Su último anuncio de ingresos demuestra que está en otra liga",
-    "link": "https://www.applesfera.com/apple-1/plena-crisis-memorias-subidas-precios-apple-establece-nuevo-record-ingresos",
-    "summary": "Con 114.477 millones de dólares de ingresos en el último trimestre, Apple cierra su año fiscal como el mejor en toda su historia , algo que también ha destacado John Ternus, CEO de la compañía. Y eso que este trimestre se preveía amargo por la crisis de memorias y el hecho de que Apple lanzase \"solo\" tres modelos de iPhone y el más económico ronde los 1.500 euros. Porque no, subir precios no siempre es igual a obtener más ingresos , aunque en este caso, parece que Apple no ha tenido mayores complicaciones para seguir batiendo récords en numerosos territorios. Además, el beneficio neto fue de 132.175 millones, lo que supone un 18% más que en el mismo periodo del año pasado. El iPhone sigue siendo el rey, pero con sorpresa en los Mac Hay algo que queda bastante claro al mirar el reparto de ingresos por productos, y es que el iPhone sigue siendo el auténtico motor económico de Apple . Los 57.583 millones de dólares obtenidos entre julio y septiembre representan la mitad de la facturación total de la compañía. Si sumamos los servicios (31.573 millones), se eleva al 78%. Así que ocho de cada diez dólares que ingresa Apple vienen de estas divisiones. Q4 2026 (EN MILES DE MILLONES DE DÓLA",
-    "published": "2026-11-03T07:44:00+00:00",
-    "image": "https://i.blogs.es/c28053/apple-logo-dinero/1024_2000.jpeg"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Elon Musk predice un futuro sin necesidad de ahorrar, pero Grok no puede permitírselo",
-    "link": "https://www.muycomputer.com/2026/11/03/elon-musk-predice-un-futuro-sin-necesidad-de-ahorrar-pero-grok-no-puede-permitirselo/",
-    "summary": "Grok se ha convertido en el último recordatorio de que las predicciones económicas de Elon Musk no siempre encajan demasiado bien con la realidad de sus propias empresas. El 29 de octubre, el empresario aseguró que ahorrar dinero a largo plazo carecerá de sentido cuando la inteligencia artificial superinteligente traiga una era de abundancia. Solo […] La entrada Elon Musk predice un futuro sin necesidad de ahorrar, pero Grok no puede permitírselo se publicó primero en MuyComputer .",
-    "published": "2026-11-03T07:04:48+00:00",
-    "image": ""
-  },
-  {
-    "source": "Hipertextual",
-    "title": "Olvídate de usar Claude Code para clonar tus juegos favoritos: Anthropic cambia las reglas por la piratería",
-    "link": "https://hipertextual.com/inteligencia-artificial/olvidate-de-usar-claude-code-para-clonar-tus-juegos-favoritos/",
-    "summary": "Si pensabas pedirle a Claude Code que te ayude a crear tu propio GTA 6 sin saber programar y sin gastar miles de millones de dólares, ve pensando en una idea mejor. Anthropic ha cambiado las reglas del funcionamiento de su plataforma de programación con IA para impedir la piratería. A finales de la semana […] Seguir leyendo: Olvídate de usar Claude Code para clonar tus juegos favoritos: Anthropic cambia las reglas por la piratería",
-    "published": "2026-11-02T20:23:57+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/04/claude-code-app-portada.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "GTA VI podría exigir el último firmware de PlayStation 5 en plena batalla contra el jailbreak",
-    "link": "https://www.muycomputer.com/2026/11/02/gta-vi-podria-exigir-el-ultimo-firmware-de-playstation-5-en-plena-batalla-contra-el-jailbreak/",
-    "summary": "GTA VI se acerca a su estreno y Sony acaba de publicar una nueva actualización de seguridad para PlayStation 5 que podría estar directamente relacionada con el lanzamiento. El firmware 26.07-14.22.00, disponible desde el 2 de noviembre, incluye correcciones que la compañía no ha detallado. La novedad llega acompañada de una pista: según PlayStation Game […] La entrada GTA VI podría exigir el último firmware de PlayStation 5 en plena batalla contra el jailbreak se publicó primero en MuyComputer .",
-    "published": "2026-11-02T17:43:04+00:00",
-    "image": ""
-  },
-  {
-    "source": "Hipertextual",
-    "title": "El HomeView es solo el principio: filtrados los planes de Apple para una versión Ultra con brazo robótico",
-    "link": "https://hipertextual.com/apple/el-homeview-es-solo-el-principio-filtrados-los-planes-de-apple-para-una-version-ultra-con-brazo-robotico/",
-    "summary": "De la mano del HomeView, Apple recientemente ha dado el salto a una nueva de dispositivos para el hogar conectado. Pero este es solo el primer paso para ganarse un lugar en el segmento de las pantallas inteligentes. La compañía tiene planes todavía más ambiciosos de la mano de un HomeView Ultra, según un nuevo […] Seguir leyendo: El HomeView es solo el principio: filtrados los planes de Apple para una versión Ultra con brazo robótico",
-    "published": "2026-11-02T17:35:00+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/Apple-HomeView-lifestyle-living-room-261013-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Microsoft explica por qué no deja arrastrar la barra de tareas de Windows 11",
-    "link": "https://www.muycomputer.com/2026/11/02/microsoft-explica-por-que-no-deja-arrastrar-la-barra-de-tareas-de-windows-11/",
-    "summary": "La barra de tareas de Windows 11 puede volver a colocarse en los laterales o en la parte superior de la pantalla, pero Microsoft ha decidido que no podamos moverla arrastrándola con el ratón, como hacíamos en Windows 10. Es una diferencia deliberada, no una función que el equipo de desarrollo haya olvidado recuperar. Así […] La entrada Microsoft explica por qué no deja arrastrar la barra de tareas de Windows 11 se publicó primero en MuyComputer .",
-    "published": "2026-11-02T17:11:39+00:00",
-    "image": ""
-  },
-  {
-    "source": "Hipertextual",
-    "title": "ChatGPT copia a Claude con un cambio clave: su app de escritorio será mucho mejor",
-    "link": "https://hipertextual.com/inteligencia-artificial/chatgpt-fusionara-chat-y-work-apps-escritorio/",
-    "summary": "OpenAI ha comenzado a probar un cambio que simplificará y mejorará significativamente la app de escritorio de ChatGPT. Según reporta TechCrunch, la empresa va a fusionar las pestañas de Chat y Work, de un modo similar al que recientemente implementó Anthropic en Claude. De esta manera, los dos apartados de ChatGPT quedarán integrados en un […] Seguir leyendo: ChatGPT copia a Claude con un cambio clave: su app de escritorio será mucho mejor",
-    "published": "2026-11-02T16:05:00+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/07/chatgpt-work.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+    "title": "Apple ha cambiado la forma de crear iOS 28: más tiempo para soñar y menos para ajustar",
+    "link": "https://www.applesfera.com/ios/apple-ha-cambiado-forma-crear-ios-28-tiempo-para-sonar-para-ajustar",
+    "summary": "iOS 27 ya ha echado a andar. La actualización iOS 27.2 está lanzada y la 27.3 viene en camino . Y aunque todavía queda mucho trabajo por hacer con este sistema, en Apple ya están inmersos en el desarrollo de iOS 28 . Se presentará en junio y todo lo que se enseñe ese día antes hay que pensarlo y desarrollarlo, porque hay un momento en cualquier proyecto en el que las ideas dejan de ser ideas y pasan a ser tareas. Es precisamente ahí donde, según ha informado Mark Gurman , Apple ha introducido cambios en iOS 28 y macOS 28 . En la primera fase del trabajo, los ingenieros han tenido más tiempo para programar y explorar ideas, y menos para encajarlas en el sistema. Algo que a los empleados les ha gustado. Además, será el primer sistema operativo que pase por las manos de John Ternus. Lo que sabemos de iOS 28 en un vistazo Qué cambia : el reparto del tiempo en la primera etapa de desarrollo de iOS 28 y macOS 28. Antes : cuatro semanas de programación y cuatro de convergencia. Ahora : seis semanas de programación y dos de convergencia. Para qué : dar más tiempo a los ingenieros para explorar ideas antes de cerrarlas. Funciones : todavía no se conoce ninguna. Nombres internos : Bell para ",
+    "published": "2026-11-09T08:33:24+00:00",
+    "image": "https://i.blogs.es/bcfb9c/ios-28/1024_2000.jpeg"
   },
   {
     "source": "Applesfera",
-    "title": "Apple lleva cuatro años bloqueando a Rusia, pero los iPhone siguen llegando. Hay letra pequeña (y precios altos)",
-    "link": "https://www.applesfera.com/apple-1/apple-lleva-cuatro-anos-bloqueando-a-rusia-iphone-siguen-llegando-hay-letra-pequena-precios-altos",
-    "summary": "Desde que se inició la invasión de Rusia a Ucrania en 2022, Apple ha ido desapareciendo oficialmente del país soviético . Cortó de inmediato la venta de productos y poco a poco ha ido reduciendo la presencia de su marca. Sí, sigue habiendo iPhone, Mac y otros dispositivos en el país. Algunos incluso de última generación. Sin embargo, no es Apple quien los lleva hasta allí. Cuatro años y medio después, comprar un \"simple\" iPhone en Rusia puede ser una odisea . Tanto en lo económico, como en lo logístico. La situación de la compañía es cuando menos especial y repasamos aquí todo lo sucedido desde aquel ya lejano marzo de 2022 en el que empezó todo. Apple dejó de vender sus productos de inmediato Así luce a día de hoy la web de Apple en Rusia El 1 de marzo de 2022, Apple confirmaba que suspendía las ventas de sus productos en Rusia como respuesta a la invasión de Ucrania. La compañía ya venía de haber interrumpido los envíos a canales comerciales rusos en la semana previa, afectando así a todos los dispositivos que vendía en aquel momento. Rusia no había tenido nunca una red de Apple Store como tenemos en España o en otros países, aunque sí disponía de distribuidores autorizados para ",
-    "published": "2026-11-02T16:01:30+00:00",
-    "image": "https://i.blogs.es/63cb2c/apple-rusia/1024_2000.jpeg"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "AMD prepara RDNA 5+, una evolución gráfica que llegaría con Zen 7 en 2029",
-    "link": "https://www.muycomputer.com/2026/11/02/amd-prepara-rdna-5-una-evolucion-grafica-que-llegaria-con-zen-7-en-2029/",
-    "summary": "RDNA 5+ podría ser la siguiente evolución de la arquitectura gráfica de AMD, aunque RDNA 5 todavía no haya llegado al mercado. Una nueva filtración de Kepler_L2 sitúa su estreno en 2029, junto a los procesadores conocidos como Grimlock, que estarían basados en la futura arquitectura Zen 7. La información es escueta y AMD no […] La entrada AMD prepara RDNA 5+, una evolución gráfica que llegaría con Zen 7 en 2029 se publicó primero en MuyComputer .",
-    "published": "2026-11-02T14:12:36+00:00",
-    "image": ""
+    "title": "Steve Jobs tenía un equipo exclusivamente dedicado a abrir cajas durante todo el día. Estas eran sus razones",
+    "link": "https://www.applesfera.com/curiosidades/steve-jobs-tenia-equipo-exclusivamente-dedicado-a-abrir-cajas-durante-todo-dia-estas-eran-sus-razones-1",
+    "summary": "Apple es la mayor importadora de desodorantes del mundo . Y todo está relacionado con las Apple Store... pero también con las cajas de embalaje. Todas tienen un olor particular. Y se abren de una forma específica . Forman parte de una gran estrategia que llevó años de perfeccionamiento . De hecho, había un equipo dentro de Apple dedicado exclusivamente a abrir cajas. Puede parecer una excentricidad, pero Steve Jobs tenía sus motivos y razones para dedicar las horas y sueldos de estas personas a abrir paquetes . La clave reside en el tipo de cajas que abrían: las de los productos de Apple, claro. Cuando te compras un iPhone 18 Pro , hay una manera específica de abrirla, de despegar el precinto, de los elementos que te vas encontrando poco a poco. El unboxing es una parte esencial. Y está pensado al milímetro. Apple solo tiene una oportunidad para causar buena impresión La experiencia de recibir un nuevo producto de Apple, abrir su caja, tocarlo, notar su peso y hacérnoslo nuestro es todo un ritual. Una experiencia que, aunque pasemos por alto, es la primera impresión de un dispositivo. Y las primeras impresiones duran , lo que Steve Jobs tenía muy claro. En Applesfera La psicología ",
+    "published": "2026-11-08T17:01:08+00:00",
+    "image": "https://i.blogs.es/4580ed/steve-jobs-cajas/1024_2000.jpeg"
   },
   {
     "source": "Applesfera",
-    "title": "El accesorio perfecto para el MacBook Neo es de Satechi: un hub cinco en uno que admite carga rápida y se acopla al ordenador",
-    "link": "https://www.applesfera.com/seleccion/accesorio-perfecto-para-macbook-neo-satechi-hub-cinco-uno-que-admite-carga-rapida-compatible-magsafe",
-    "summary": "Si hay algo que echamos en falta en el MacBook Neo, y por pedir también en otros modelos, es el número de puertos. Afortunadamente, para solucionarlo hay muchos accesorios en las diferentes tiendas, como es el caso del Satechi OntheGo para el MacBook Neo . Satechi OntheGo 5 en 1 Hoy en Amazon — 45,41 € El precio podría variar. Obtenemos comisión por estos enlaces Un accesorio práctico y muy cómodo de utilizar El Satechi OntheGo es un hub para el MacBook Neo , aunque también es compatible con otros modelos de MacBook , así como con otros dispositivos de la marca Apple. La utilidad es que permite conectar aún más dispositivo por cable, ya sea por USB-C o con otros conectores. En Applesfera Mejores teclados para Mac (2026). Cuál comprar y cinco modelos recomendados Se trata de un hub cinco en uno, por lo que en este caso incluye cinco puertos : un puerto USB-A, un puerto HDMI, un lertor de tarjetas SD, un puerto USB-C y otro puerto USB-C compatible con Power Delivery (PD) para recargar el MacBook u otro dispositivo. Además, algo muy útil es que incluye un aro magnético que podemos colocar en la carcasa del MacBook Neo, lo que permite que podamos acoplar el accesorio de Satechi para qu",
-    "published": "2026-11-02T11:31:27+00:00",
-    "image": "https://i.blogs.es/7b0a6d/satechi-onthego/1024_2000.jpeg"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Zen 6: especificaciones, modelos, rendimiento y todo lo que sabemos",
-    "link": "https://www.muycomputer.com/2026/11/02/zen-6-especificaciones-modelos-rendimiento-y-todo-lo-que-sabemos/",
-    "summary": "Zen 6 es el nombre con el que conocemos a la próxima arquitectura de AMD para procesadores x86-64. Esta nueva arquitectura se va a utilizar tanto en las futuras CPUs y APUs Ryzen 10000 como en los nuevos procesadores EPYC para servidores y centros de datos, y también en la nueva generación de procesadores Threadripper. […] La entrada Zen 6: especificaciones, modelos, rendimiento y todo lo que sabemos se publicó primero en MuyComputer .",
-    "published": "2026-11-02T11:22:25+00:00",
-    "image": ""
+    "title": "Hay 11 películas clásicas y modernas que se pueden ver gratis con Apple TV en noviembre",
+    "link": "https://www.applesfera.com/apple-tv/hay-11-peliculas-clasicas-modernas-que-se-pueden-ver-gratis-apple-tv-noviembre",
+    "summary": "Aunque hay muy buenas películas en Apple TV , la plataforma también trae de regalo 11 películas cada mes para todos aquellos que estén suscritos. Y este noviembre no iba a ser menos. Son películas que, sin ser de la plataforma, sí suelen estar disponibles para alquilar o comprar, pero que hasta el 30 de noviembre se podrán ver como parte del catálogo. Índice de Contenidos (13) Las películas que llegan gratis en noviembre Mamma Mia! (2008) Come Reza Ama (2010) Mad Max (1979) Sunshine (2007) El resto de catálogo gratuito La Proposición (2009) Kramer contra Kramer (1979) Noche en el museo (2006) Ready Player One (2018) Spider-Man: Lejos de casa (2019) Sherlok Holmes (2010) El Contable (2016) Las películas que llegan gratis en noviembre Hay cuatro películas recién añadidas a la selección de Apple TV. Y avisamos de que hay un par de hitazos . Mamma Mia! (2008) Uno de los mejores musicales de la historia llevado a la gran pantalla y protagonizado, entre otros, por Amanda Seyfried y Meryl Streep. Todo parte con Sophie Sheridan (Seyfried), que está a punto de casarse y quiere que su padre la acompañe hasta el altar. El problema es que no sabe quién es, ya que su madre, Donna (Streep), nunc",
+    "published": "2026-11-08T16:01:06+00:00",
+    "image": "https://i.blogs.es/6bc3ba/apple-tv/1024_2000.jpeg"
   },
   {
     "source": "Applesfera",
-    "title": "Por fin el iPhone 18 Pro me deja usar el zoom que yo quiero. Eso sí, hay que saber dónde buscarlo",
-    "link": "https://www.applesfera.com/trucos/fin-iphone-18-pro-me-deja-usar-zoom-que-yo-quiero-eso-hay-que-saber-donde-buscarlo",
-    "summary": "Si tienes un iPhone Pro y alguna vez has hecho una foto con zoom en un interior, en un atardecer o ya de noche, conoces el resultado: una imagen pixelada, borrosa y directa a la papelera . La culpa la tenía el propio iPhone, que decidía por su cuenta que había poca luz para usar el teleobjetivo y te hacía la foto con la cámara principal, metiéndole un recorte digital tremendo que dejaba la imagen igual de inservible. La idea era que el usuario ni se enterase de que faltaba luz , pero quien compra un Pro para sacarle partido a la fotografía sí quiere enterarse y, sobre todo, quiere decidir. Desde que los iPhone tienen cámaras de 48 megapíxeles , el zoom x1 y el x2 salen del mismo sensor, el más luminoso que tiene Apple. El cambio llega cuando subes más, con un x3, un x4 o un x8, porque ahí entra el teleobjetivo . Con el iPhone 18 Pro y sus nuevos controles profesionales en la app Cámara , por fin se puede elegir con qué cámara haces la foto. En Applesfera ya os hemos contado cómo es el día a día con la apertura variable . Pero esta función es otra historia, porque yo la resolvía con aplicaciones de terceros y ahora viene de serie, aunque hay que saber dónde buscarla. Un eclipse y do",
-    "published": "2026-11-02T10:01:29+00:00",
-    "image": "https://i.blogs.es/bc5452/iphone-18-pro/1024_2000.jpeg"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "El nuevo Rufus corrige un error de NTFS que afectaba a millones de PCs",
-    "link": "https://www.muycomputer.com/2026/11/02/el-nuevo-rufus-corrige-un-error-de-ntfs-que-afectaba-a-millones-de-pcs/",
-    "summary": "Rufus es una herramienta que se ha convertido por derecho propio en el mejor creador de medios de arranque para instalaciones de Windows. Si bien puedes usar otras alternativas, incluyendo las que permiten crear medios con múltiples sistemas operativos, para una instalación simple de Windows en nuestra opinión es simplemente imbatible por capacidad y fiabilidad. […] La entrada El nuevo Rufus corrige un error de NTFS que afectaba a millones de PCs se publicó primero en MuyComputer .",
-    "published": "2026-11-02T07:21:54+00:00",
-    "image": ""
-  },
-  {
-    "source": "MuyComputer",
-    "title": "FromSoftware cumple 40 años: de crear software empresarial a revolucionar los videojuegos",
-    "link": "https://www.muycomputer.com/2026/11/01/fromsoftware-cumple-40-anos-de-crear-software-empresarial-a-revolucionar-los-videojuegos/",
-    "summary": "FromSoftware cumple hoy, 1 de noviembre, 40 años, aunque su historia empezó muy lejos de los videojuegos que la han convertido en una referencia mundial. Fundada en Japón en 1986 para desarrollar aplicaciones empresariales, tardó ocho años en dar el salto al ocio electrónico. Lo hizo con King’s Field, un RPG en primera persona publicado […] La entrada FromSoftware cumple 40 años: de crear software empresarial a revolucionar los videojuegos se publicó primero en MuyComputer .",
-    "published": "2026-11-01T20:02:21+00:00",
-    "image": ""
-  },
-  {
-    "source": "MuyComputer",
-    "title": "GTA VI podría complicar los speedruns con nuevos requisitos para avanzar en la historia",
-    "link": "https://www.muycomputer.com/2026/11/01/gta-vi-podria-complicar-los-speedruns-con-nuevos-requisitos-para-avanzar-en-la-historia/",
-    "summary": "GTA VI podría cambiar las reglas para quienes disfrutan terminando los videojuegos en el menor tiempo posible. Los llamados speedruns, basados en optimizar rutas, aprovechar atajos y encadenar misiones sin perder un segundo, tendrán que adaptarse a un sistema de progresión diferente al de entregas anteriores. Según un reportaje de la revista Edge, elaborado tras […] La entrada GTA VI podría complicar los speedruns con nuevos requisitos para avanzar en la historia se publicó primero en MuyComputer .",
-    "published": "2026-11-01T19:14:59+00:00",
-    "image": ""
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Google facilita por fin el uso de tiendas alternativas en Android",
-    "link": "https://www.muycomputer.com/2026/11/01/google-facilita-por-fin-el-uso-de-tiendas-alternativas-en-android/",
-    "summary": "Android lleva años permitiendo instalar aplicaciones fuera de Google Play, pero las tiendas alternativas siguen encontrando más obstáculos que la plataforma oficial. Google acaba de dar un paso para reducir esa diferencia con Registered App Stores, un programa anunciado en marzo que ahora abre su proceso de inscripción. Su propósito es que las tiendas de […] La entrada Google facilita por fin el uso de tiendas alternativas en Android se publicó primero en MuyComputer .",
-    "published": "2026-11-01T18:34:04+00:00",
-    "image": ""
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Steam Deck se acerca a Xbox: Game Pass sin nube y una interfaz de Series",
-    "link": "https://www.muycomputer.com/2026/11/01/steam-deck-se-acerca-a-xbox-game-pass-sin-nube-y-una-interfaz-de-series/",
-    "summary": "Steam Deck sigue ampliando sus posibilidades gracias a la comunidad, y ahora dos proyectos independientes permiten acercarla a la experiencia de Xbox sin abandonar SteamOS. El más interesante es Xodus Nexus, una herramienta que abre la puerta a descargar y ejecutar localmente determinados juegos de PC Game Pass y Microsoft Store en Linux. La diferencia […] La entrada Steam Deck se acerca a Xbox: Game Pass sin nube y una interfaz de Series se publicó primero en MuyComputer .",
-    "published": "2026-11-01T17:02:17+00:00",
-    "image": ""
-  },
-  {
-    "source": "Applesfera",
-    "title": "Freeform es app desconocida de Apple. Yo la uso en el iPad para organizarme la cabeza",
-    "link": "https://www.applesfera.com/aplicaciones-ipados/freeform-app-desconocida-apple-yo-uso-ipad-para-organizarme-cabeza",
-    "summary": "Notas la conoce todo el mundo, pero Freeform es de esas apps de Apple que caen en el cajón del olvido . O peor, directamente se desinstala. Es una pena, porque es un lienzo sin límites en el que puedes juntar fotos, dibujos, enlaces y archivos, escribir a mano o con texto y mover todo a tu gusto. Sin preocuparte por el tamaño de una página. Además, lo que haces en el iPad lo tienes después en el iPhone y en el Mac gracias a iCloud. Yo la uso a diario en el iPad con el Apple Pencil . Me ayuda muchísimo a organizar mis semanas. En este artículo quiero ir a lo más sencillo: para qué la utilizo y por qué, si tienes un iPad, creo que merece que le des una oportunidad. Una pizarra de rotulador que cabe en el iPad Freeform es esa pizarra que teníamos de niños, aquella blanca que pintabas con rotulador y que luego se borraba. Freeform sigue el mismo espíritu: puedes escribir y plasmar todas tus ideas sin el límite que te encuentras en Notas. Además, tienes cuadros y formas para montar esquemas, textos e imágenes, de modo que todo se acaba pareciendo a una pizarra. La app incluye también notas adhesivas, herramientas de dibujo con las que ajustar grosor, transparencia o color y la posibilid",
-    "published": "2026-11-01T16:01:28+00:00",
-    "image": "https://i.blogs.es/bc747f/freeform/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "Tras la última subida de precios, este iPad Air M2 reacondicionado es una alternativa para presupuestos más ajustados",
-    "link": "https://www.applesfera.com/seleccion/ultima-subida-precios-este-ipad-air-m2-reacondicionado-alternativa-para-presupuestos-ajustados",
-    "summary": "Cuando se trata de comprar un nuevo dispositivo, buscar uno que no sea de la generación actual puede hacernos ahorrar bastante. Sí, además, hacemos la búsqueda en reacondicionados, el ahorro puede ser mayor . Esas dos cosas se alinean en este iPad Air con chip M2 de Back Market: está disponible por 599 euros en estado 'Prémium', el mejor de los que dispone esta tienda. iPad Air 6 (2024, M2 series) Reacondicionados PVP en Back Market — 599,00 € El precio podría variar. Obtenemos comisión por estos enlaces Una iPad Air más barato que el nuevo modelo Varias cosas a tener en cuenta aquí. El precio de esta versión del dispositivo (que tiene 128 GB de almacenamiento y conectividad WiFi) está lejos de los casi 800 euros que cuesta el nuevo iPad Air con chip M4 . Supone un gran ahorro y, además, está en estado 'Prémium', que implica que no tiene marcas de uso y su salud de batería es elevada. Además, cuenta con dos años de garantía y un período de prueba de 30 días . En Applesfera Qué iPad comprar (2026). Todas las tabletas del catálogo de Apple, sus prestaciones y consejos ¿Qué ofrece este iPad Air? Es un dispositivo que cuenta con una pantalla de 11 pulgadas con buena resolución, tecnolo",
-    "published": "2026-11-01T11:31:28+00:00",
-    "image": "https://i.blogs.es/96bd54/ipad-air-m2-portada-applesfera/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "Los seis estrenos que ya tiene Apple TV preparados para noviembre (se vienen curvas)",
-    "link": "https://www.applesfera.com/apple-tv/seis-estrenos-que-tiene-apple-tv-preparados-para-noviembre-se-vienen-curvas",
-    "summary": "Arrancamos noviembre como uno de los meses marcados en rojo en el calendario de estrenos de Apple TV . La plataforma tiene ya confirmado el estreno de dos películas, una docuserie, una serie y una serie que estrena nueva temporada . Y la 'chicha' empezará el próximo miércoles. Índice de Contenidos (6) Nueva temporada de 'Sticks' 'Awkwafina' y el reto de recuperar su restaurante '12, 12, 12', pero no se estrena el 12 del 12 'Siendo Heumann' para honrar a una gran activista 'Snoopy' se prepara para la Navidad El aprendizaje se vive en 'El camino del pequeño guerrero' Nueva temporada de 'Sticks' '' El mes arrancará el 4 de noviembre con el estreno de la segunda temporada de 'Sticks: cracks del golf'. Nuevamente se volverá a poner el foco en el mundo del golf con dos nuevos episodios a los que se irán sucediendo uno nuevo cada semana hasta llegar al 30 de diciembre (tendrá un total de diez). En esta nueva temporada volveremos a tener una buena dosis de comedia con las historias de Pryce y Santi, aunque tendrán que enfrentarse a nuevos retos. Y es que, mientras que el joven golfista empieza a dar sus primeros pasos como profesional, Pryce intentará regresar y demostrar que aún tiene muc",
-    "published": "2026-11-01T10:01:32+00:00",
-    "image": "https://i.blogs.es/65b72a/apple-tv/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "Las cosas que todavía no hemos imaginado",
-    "link": "https://www.applesfera.com/apple-1/cosas-que-todavia-no-hemos-imaginado",
-    "summary": "Si pudiéramos escuchar todas las conversaciones que tuvimos hace quince años, probablemente nos sorprendería la seguridad con la que hablábamos del futuro. Defendíamos ideas, hacíamos planes, elegíamos caminos con la convicción de quien cree conocer el mapa. Y seguramente, si alguien nos hubiera enseñado entonces una fotografía de nuestra vida actual, habríamos tardado unos segundos en reconocernos. El mundo ha cambiado demasiado deprisa. Nosotros hemos cambiado con él, aunque apenas hayamos tenido tiempo de darnos cuenta. Me pregunto qué pensaría Steve Jobs si pudiera entrar hoy en una Apple Store, recorrer sus mesas y descubrir algunas de las máquinas que llevan su apellido invisible. Imagino que reconocería muchas cosas. El cuidado de los materiales, la obsesión por los detalles, esa forma tan particular de intentar que la tecnología desaparezca cuando empezamos a utilizarla. También encontraría decisiones que él mismo descartó en su momento . Y sospecho que lo interesante sería escuchar sus preguntas, mucho más que recuperar sus respuestas. Esta semana, el MacBook Pro con pantalla táctil ha vuelto a poner sobre la mesa aquellas palabras de Jobs de lo incómodo que resultaba util",
-    "published": "2026-11-01T08:00:00+00:00",
-    "image": "https://i.blogs.es/13233c/macbook-tactil-iphone-duo-steve-jobs-john-ternus-4/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "El ordenador más arriesgado de la historia de Steve Jobs fue un fracaso comercial. Aun así, salvó a Apple y creó Internet tal como la conocemos",
-    "link": "https://www.applesfera.com/curiosidades/ordenador-arriesgado-historia-steve-jobs-fue-fracaso-comercial-asi-salvo-a-apple-creo-internet-tal-como-conocemos-1",
-    "summary": "En 1985, Steve Jobs salió de Apple por la puerta de atrás, pero no tardó mucho en buscar su venganza personal. Fundó NeXT con doce millones de su dinero , fichó a sus mejores excompañeros del Macintosh y del Lisa, y puso como objetivo reinventar el ordenador para el mundo universitario y científico. El ambiente era tan tenso que Apple acabó demandando a Jobs, acusándolo de haberse llevado secretos. Él respondía, fiel a su estilo desafiante, que era absurdo temer a seis personas en vaqueros con un laboratorio improvisado. El cubo negro: diseño radical y obsesión Jobs no estaba para medias tintas. Quería que NeXT destacara en todo. El primer ordenador, presentado en 1988, fue un cubo negro minimalista de magnesio y diseño industrial, cuidado hasta el último tornillo. En el interior llevaba un Motorola 68030 a 25 MHz, hasta 64 megas de RAM, pantalla de alta resolución, unidad magneto-óptica futurista, Ethernet de serie y sonido digital. Costaba 6.500 dólares de la época . El propio logo le salió por 100.000 dólares, y Jobs justificaba el precio diciendo que era la única máquina verdaderamente adelantada a su tiempo. NeXT Cube Sin embargo, la verdadera revolución estaba en el sistema o",
-    "published": "2026-10-31T17:01:28+00:00",
-    "image": "https://i.blogs.es/3991a4/steve-jobs-next/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "Me voy de vacaciones y el roaming vuela: el ajuste del iPhone que me salva la factura",
-    "link": "https://www.applesfera.com/trucos/me-voy-vacaciones-roaming-vuela-ajuste-iphone-que-me-salva-factura",
-    "summary": "Hay tarifas con tantos gigas de datos móviles que dejamos de mirar cuántos gastamos . En el iPhone descargamos lo que haga falta, las fotos se suben solas y cada app se actualiza cuando quiere. Pero al cruzar la frontera, la cosa cambia. Sí, el roaming de la Unión Europea nos deja usar nuestro móvil como si estuviésemos en casa. Pero los datos móviles que tenemos disponibles son muchos menos que cuando estamos en suelo español. El iPhone tiene muchos procesos en segundo plano que gastan datos sin que nos demos cuenta. De vacaciones se juntan las fotos que se suben a iCloud, la música descargada antes de subirnos al avión y la película que dejamos bajando en el aeropuerto. Por suerte, hay un ajuste de datos móviles que lo deja todo a punto con un solo toque. Gigas ilimitados en casa, pero ¿y en roaming? Me voy de vacaciones a Alemania y tengo la suerte de contar con el roaming de la Unión Europea. Aun así, las condiciones en roaming son diferentes a las de nuestra tarifa. En España mi tarifa tiene gigas ilimitados. Pero en roaming incluye 31 GB de consumo en el extranjero. Sí, más que de sobra, pero no todas las compañías de teléfono incluyen lo mismo. Hay tarifas con 8 GB en roamin",
-    "published": "2026-10-31T16:01:30+00:00",
-    "image": "https://i.blogs.es/398aeb/datos-moviles-roaming/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "Una powerbank con refrigeración líquida y MagSafe a precio mínimo: es de Ugreen y tiene 10.000 mAh",
-    "link": "https://www.applesfera.com/seleccion/powerbank-refrigeracion-liquida-magsafe-a-precio-minimo-ugreen-tiene-10-000-mah",
-    "summary": "Si eres de los que sufre para llegar al final del día con batería en el iPhone, una powerbank te puede venir genial para ganar un extra de autonomía. Hay muchos tipos de estas para elegir, aunque es muy difícil encontrar una con lo que tiene esta MagFlow Pro de Ugreen: un sistema de refrigeración líquida . Y además la tenemos rebajada hasta los 94,99 euros . UGREEN MagFlow Pro Power Bank Magnético 10000mAh 25W | USB C 45W Batería Externa MagSafe Portatil Pantalla Digital Compatible con iPhone 18 Pro Max 17 16 15 14 13 12 Hoy en Amazon — 105,99 € El precio podría variar. Obtenemos comisión por estos enlaces Una powerbank con MagSafe y refrigeración líquida Este descuento que tiene actualmente en Amazon deja la powerbank de Ugreen en el que es su nuevo precio mínimo histórico . Se trata de una batería con una capacidad de 10.000 mAh, pero, como ya hemos adelantado más arriba, lo que más destaca de la misma es su sistema de refrigeración líquida. Cuando utilizamos una powerbank, estas desprenden calor y, si este es demasiado elevado, puede ser negativo para la salud de la batería. En Applesfera Los cinco mejores accesorios MagSafe para estrenar con tu iPhone 17e: hay fundas, carteras,",
-    "published": "2026-10-31T11:31:27+00:00",
-    "image": "https://i.blogs.es/2cc7f5/ugreen-magflow-portada/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "El problema de la carga optimizada en el iPhone: una urgencia a medianoche",
-    "link": "https://www.applesfera.com/iphone/problema-carga-optimizada-iphone-urgencia-a-medianoche",
-    "summary": "Nadie lo quiere, pero una llamada nocturna inesperada puede llegar. Un familiar que ha tenido un accidente, el edificio que se está quemando... El caso es que hay circunstancias que nos empujan a salir de la cama, agarrar el iPhone y salir de casa. Y que este no esté cargado por completo puede ser un problema ante la incertidumbre de no saber cuándo volveremos. Es justo lo que puede ocurrir con el ajuste de carga optimizada que de serie suelen traer activados los iPhone. Esta configuración es muy útil y de forma general siempre recomiendo tenerla activa, pero hay que tener en cuenta situaciones como las que describía. Para qué sirve la carga optimizada Es en Ajustes > Batería > Carga donde aparece este ajuste que, al estar activado, ralentiza la carga del 80% al 100% . No es que sea una limitación aleatoria, sino que tiene sentido tenerla por cómo funcionan las baterías de litio como las que montan los iPhone. Este tipo de baterías tienden a degradarse más cuando permanece mucho tiempo con un nivel de carga elevado o muy bajo. De hecho, hay estudios que demuestran que la mejor forma de alargar la vida útil de estas baterías es tenerlas siempre entre un 20% y un 80%. Evidentemente, ",
-    "published": "2026-10-31T10:01:28+00:00",
-    "image": "https://i.blogs.es/8dbcb5/carga-optimizada-iphone/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "Para no ofender a las 🍆 pequeñas, el iPad mini se ve obligado a cambiar de imagen",
-    "link": "https://www.applesfera.com/curiosidades/para-no-ofender-a-pequenas-ipad-mini-se-ve-obligado-a-cambiar-imagen",
-    "summary": "Apple trabaja el marketing y las imágenes como nadie. Son sencillas y minimalistas, pero dicen mucho. Un buen ejemplo es cómo enseña el nuevo iPad mini o el iPhone Air . Podría ponerlos flotando sin más, pero si añade una mano que los sujeta con los dedos en forma de pinza ya tiene la referencia para que pienses: \"Wow, qué delgado\". Y esa es la imagen que se ve en casi todo el mundo. Casi. La excepción está en Corea del Sur , donde si entras en la web de Apple del iPad mini ni hay dedos ni hay pinza. La razón es de lo más curiosa, aunque para ellos de curioso tiene poco y se parece más a una ofensa. Porque lo que ha pasado con el iPad mini es lo mismo que ya pasó con el iPhone Air . Un iPad mini sin dedos en Corea del Sur En la web de Apple de España y en la de la mayoría de países, el iPad mini aparece sujeto entre dos dedos en pinza, con la mano entrando en la imagen para dar una idea inmediata de su tamaño. E n la web de Corea del Sur, el iPad mini aparece solo. Sin mano y sin dedos . El resto de la página sigue el mismo diseño que las demás. Diferencia de la web del iPad mini en Corea del sur y España Un gesto con historia en Corea Para entender el porqué hay que irse a 2015 , ",
-    "published": "2026-10-30T18:01:29+00:00",
-    "image": "https://i.blogs.es/5cd73f/ipad-mini/1024_2000.jpeg"
+    "title": "Hemos encontrado este iPhone 17 en el outlet de MediaMarkt: está nuevo a estrenar y sale más barato que su nuevo PVP",
+    "link": "https://www.applesfera.com/seleccion/hemos-encontrado-este-iphone-17-outlet-mediamarkt-esta-nuevo-a-estrenar-sale-barato-que-su-nuevo-pvp",
+    "summary": "Apple ha subido los precios de varios de sus dispositivos en las últimas semanas, incluyendo varios iPhone (incluso de generaciones anteriores). Eso hace que sea complicado encontrar un iPhone 17 por debajo de los 1.000 euros, puesto que no suelen protagonizar ninguna oferta potente. Sin embargo, hoy hemos encontrado uno en el outlet de MediaMarkt que rompe esa barrera: sale por 926,10 euros . Y está nuevo a estrenar . Apple iPhone 17, Azul neblina, 256 GB, 5G, 6.3\" OLED Super Retina XDR, Chip A19, Hoy en Fnac — 807,99 € Outlet de MediaMarkt — 926,10 € PcComponentes — 939,00 € MediaMarkt — 1.059,00 € El Corte Inglés — 1.069,00 € Reacondicionados Back Market — 756,00 € El precio podría variar. Obtenemos comisión por estos enlaces Uno de los mejores móviles compactos que hay Si tenemos en cuenta el nuevo PVP del iPhone 17 (que es de 1.109 euros), lo cierto es que tenemos una muy buena oportunidad para renovar nuestro viejo móvil. En este caso, además, no es un artículo que haya expuesto en una tienda de MediaMarkt, sino que está completamente nuevo. Además, como otros artículos del outlet de MediaMarkt, tiene su correspondiente garantía legal y un período para devoluciones de 30 días",
+    "published": "2026-11-08T11:31:07+00:00",
+    "image": "https://i.blogs.es/09d9b8/iphone-17-portada/1024_2000.jpeg"
   }
 ]
