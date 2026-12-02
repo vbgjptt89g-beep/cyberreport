@@ -1,538 +1,562 @@
 [
   {
     "source": "Xataka",
-    "title": "Al MacBook Neo le faltaba un rival de la talla de los LG gram: la espera ha terminado y LG ha apostado por la ligereza",
-    "link": "https://www.xataka.com/ordenadores/al-macbook-neo-le-faltaba-rival-talla-lg-gram-espera-ha-terminado-lg-ha-apostado-ligereza",
-    "summary": "Apple nos tenía acostumbrados a que entrar en el universo Mac con un portátil nuevo implicaba hacer un desembolso considerable. El MacBook Neo cambió esa situación en marzo y lo hizo de una manera bastante interesante: conservando buena parte de la identidad de los ordenadores de la compañía. Teníamos un equipo con carcasa de aluminio, macOS y unas prestaciones que, pese a las limitaciones propias de su segmento, recibieron una valoración favorable en análisis especializados . Ya no necesitábamos asumir el coste de un MacBook Air para estrenar un portátil con el sistema operativo de Apple. Desde entonces, el panorama ha cambiado para quienes buscan un ordenador con Windows en este segmento de precios. Una buena muestra de ello la tuvimos en la última edición de IFA , donde vimos cómo varios fabricantes habían puesto el foco en esta categoría, con equipos basados tanto en arquitecturas x86 como Arm. Ahora tenemos otro nombre al que merece la pena prestar especial atención. LG ha anunciado oficialmente el lanzamiento estadounidense del gram Book 14, un equipo que ya había comenzado a aparecer en ese mercado en septiembre . Si algo ha distinguido históricamente a los LG gram ha sido s",
-    "published": "2026-11-24T22:00:59+00:00",
-    "image": "https://i.blogs.es/77dea4/gram-book-14-/1024_2000.jpeg"
+    "title": "EEUU ha apretado más las tuercas, así que Tencent, Alibaba y ByteDance empiezan a desviar su presupuesto de Nvidia hacia chips chinos, según Reuters",
+    "link": "https://www.xataka.com/empresas-y-economia/eeuu-ha-apretado-tuercas-asi-que-tencent-alibaba-bytedance-empiezan-a-desviar-su-presupuesto-nvidia-chips-chinos-reuters",
+    "summary": "Tres de los mayores grupos tecnológicos de China están redirigiendo parte de su gasto de 2027 en hardware y servicios de Nvidia y otros proveedores extranjeros hacia empresas nacionales, según Reuters . Y es que el panorama está mucho más negro ahora que se ha aplicado una nueva ronda de restricciones a la exportación por parte de EEUU. Cambio de tercio . Hasta ahora, alquilar potencia de cálculo por parte de proveedores como Nvidia en el extranjero, y sobre todo en el Sudeste Asiático, era una de las principales formas en que los desarrolladores de IA en China entrenaban modelos avanzados sin la necesidad de optar por los chips más potentes (y restringidos). Washington endureció el acceso remoto a esa capacidad el mes pasado, por lo que si China antes confiaba en sus proveedores nacionales, ahora el país va a tener que hacerlo más que nunca. Y es que tal y como sugiere Reuters , la medida enviaría miles de millones de dólares hacia fabricantes de chips nacionales. En detalle. Las tres empresas están siguiendo rutas ligeramente distintas, según apuntan desde Reuters: Tencent está sopesando trasladar hasta la mitad de su presupuesto vinculado a Nvidia (chips, hardware y alquiler de ",
+    "published": "2026-12-02T11:30:53+00:00",
+    "image": "https://i.blogs.es/76da5e/nvidia-culitho/1024_2000.jpeg"
   },
   {
     "source": "Xataka",
-    "title": "Microsoft declara un \"Código Rojo\" tras la caída global de 24 horas que afectó a Outlook, Teams y otros servicios",
-    "link": "https://www.xataka.com/aplicaciones/microsoft-declara-codigo-rojo-caida-global-24-horas-que-afecto-a-outlook-teams-otros-servicios",
-    "summary": "Puede que el pasado 13 de noviembre tuvieras problemas para consultar tu correo electrónico o que algún compañero de trabajo te comentara que Outlook no funcionaba correctamente . Quizás ni siquiera utilices las herramientas de Microsoft, pero es posible que las empresas con las que trabajas o las administraciones con las que realizas trámites sí dependan de ellas. Estamos tan acostumbrados a que estos servicios funcionen que pocas veces nos detenemos a pensar en las consecuencias que puede tener una interrupción. Lo que sucedió aquel día ha llevado a Microsoft a declarar internamente un \"Código Rojo\", según ha revelado Reuters tras consultar varios memorandos de la compañía. Se trata de una movilización de máxima prioridad con la que pretende reformar sus procedimientos de ingeniería y su manera de responder a las grandes interrupciones de servicio. Jason Henderson, presidente de M365 Core, reconoció en una comunicación a sus empleados que ningún incidente anterior en la historia de Exchange Online había tenido semejante impacto sobre sus clientes. La interrupción se prolongó durante 23 horas y 50 minutos , aunque la recuperación de los servicios fue progresiva. El epicentro del p",
-    "published": "2026-11-24T21:01:02+00:00",
-    "image": "https://i.blogs.es/c90e58/microsoft/1024_2000.jpeg"
+    "title": "Anthropic no quiere que frenemos la IA: quiere que le tengamos miedo a la suya",
+    "link": "https://www.xataka.com/opinion/anthropic-no-quiere-que-frenemos-ia-quiere-que-le-tengamos-miedo-a-suya",
+    "summary": "Reconozco que siempre que Dario Amodei habla sobre ralentizar la IA frontera, me sale esa media sonrisa del meme de Vegeta . No me lo creo del todo porque, mientras pide echar el freno, Anthropic sigue lanzando modelos avanzados sin parar. Y cuando lo hacen veo siempre el mismo patrón: miedo . Miedo a lo que Claude puede o no puede hacer, a la IA más avanzada, a esa sensación de \"¿qué es lo que no nos estarán contando?\". A Anthropic le viene bien para lo suyo . El último ejemplo ha sido casi perfecto. Durante días circuló el rumor de que Claude había encontrado una forma de atacar RSA, el cifrado que protege buena parte de internet. Había mucho runrún sobre las consecuencias, pero lo que no había era un paper público, ni prueba, ni anuncio oficial. En el camino, un mensaje críptico de un ingeniero de Anthropic sobre un grupo de criptógrafos formando un comité de crisis , que se interpretaba como una respuesta a una posible 'ruptura' del cifrado. Había suficiente ambigüedad como para que la especulación se disparara. Lo matizó a las horas, aclarando que el grupo era independiente y no estaba relacionado con Anthropic, pero la bola de nieve ya estaba desbocada. De hecho, Anthropic no",
+    "published": "2026-12-02T11:30:22+00:00",
+    "image": "https://i.blogs.es/e1a7d2/xataka-opinion-anthropic-miedo-sombra/1024_2000.jpeg"
+  },
+  {
+    "source": "Applesfera",
+    "title": "Hay unos auriculares Beats que siguen manteniendo el mismo precio del Black Friday. Están casi a mitad de precio y son ideales para regalar",
+    "link": "https://www.applesfera.com/seleccion/hay-unos-auriculares-beats-que-siguen-manteniendo-precio-black-friday-estan-casi-a-mitad-precio-ideales-para-regalar",
+    "summary": "Con la Navidad a la vuelta de la esquina, muchas tiendas están manteniendo los precios que vimos durante el pasado Black Friday. Ha ocurrido con los Beats Solo Buds , unos auriculares que ahora mismo se pueden encontrar casi a mitad de precio en MediaMarkt: por 45 euros . Beats Solo Buds PVP en MediaMarkt — 45,00 € Amazon — 49,00 € PcComponentes — 75,00 € El precio podría variar. Obtenemos comisión por estos enlaces Unos auriculares pequeños, cómodos y con buena calidad de sonido Los Beats Solo Buds son unos auriculares que ahora mismo tienen en MediaMarkt un precio recomendado de 89,95 euros, pero que con el descuento del 49% que vimos durante el Black Friday, y que seguimos viendo ahora mismo, se quedan mucho más baratos. En Applesfera iPhone reacondicionados 2026: los mejores móviles usados y qué tener en cuenta antes de comprar uno Los auriculares, disponibles en todos los colores a excepción de rojo transparente , aunque puede variar ligeramente el precio dependiendo del color, destacan principalmente por su formato, ya que cuentan con diseño de botón y vienen con varias almohadillas para que podamos adaptarlos a nuestras orejas. El estuche de carga es bastante pequeño , por l",
+    "published": "2026-12-02T11:30:22+00:00",
+    "image": "https://i.blogs.es/c04eb9/beats-solo-buds/1024_2000.jpeg"
   },
   {
     "source": "Xataka",
-    "title": "Durante años hemos cambiado de navegador sin cambiar de motor. Ladybird acaba de ampliar nuestras opciones",
-    "link": "https://www.xataka.com/aplicaciones/durante-anos-hemos-cambiado-navegador-cambiar-motor-ladybird-acaba-ampliar-nuestras-opciones",
-    "summary": "Puede que lleves años utilizando Google Chrome y que en algún momento hayas decidido probar otro navegador. Quizás te haya convencido la apuesta de Brave por la privacidad, las funciones de Microsoft Edge o las posibilidades de personalización de Vivaldi . Lo interesante es que, en el ordenador, podemos cambiar entre todos estos navegadores sin cambiar de motor de navegación . Todos utilizan Blink , la tecnología impulsada por Google que se encarga de interpretar y mostrar las páginas web que visitamos. Hay bastante más diversidad en los iconos de nuestro escritorio que en la tecnología que hay detrás de ellos. Este lunes 23 de noviembre, Andreas Kling anunció el lanzamiento de la primera versión alfa de Ladybird, un navegador independiente que ya podemos descargar para macOS y Linux tras más de cuatro años de desarrollo. La particularidad del proyecto es que sus responsables han construido su propio motor desde cero. Como destaca The Verge , estamos ante un acontecimiento poco habitual en los últimos años: la llegada de un navegador que aspira a competir con los establecidos sin recurrir a ninguno de sus motores. En la actualidad, tres motores están detrás de los navegadores más u",
-    "published": "2026-11-24T20:30:59+00:00",
-    "image": "https://i.blogs.es/bc83c3/ladybird-1/1024_2000.jpeg"
+    "title": "Más potencia gráfica en tu consola portátil o miniPC sin tener que cacharrear: así es la tarjeta gráfica externa de Asus",
+    "link": "https://www.xataka.com/seleccion/potencia-grafica-tu-consola-portatil-minipc-tener-que-cacharrear-asi-tarjeta-grafica-externa-asus",
+    "summary": "Si pensamos en darle más potencia gráfica a un PC gaming convencional, la solución no es otra que cambiar la tarjeta gráfica. Este cacharreo, aunque no es muy complicado, nos exigirá un poco de cuidado a la hora de cambiar la gráfica. Pero, ¿y si queremos hacer esto mismo en un mini PC o en una consola portátil tipo Asus ROG Xbox Ally X ? Ahí la cosa se complica mucho . Precisamente, para eso está la Asus XG Core Radeon RX 9060 XT LP, una solución que permite darle más potencia gráfica a estos equipos que mencionamos de la forma más sencilla posible: a través de un USB-C . Te contamos más sobre este nuevo lanzamiento de Asus, ya disponible en España. Mini PC parece, pero tarjeta gráfica externa es Este nuevo producto de Asus viene a ser una tarjeta gráfica (concretamente, una AMD Radeon RX 9060 XT ) en una pequeña caja que tiene aspecto de mini PC. Sus dimensiones son muy comedidas, puesto que apenas mide 144 x 117 x 39 milímetros , lo que hace que podamos transportarla o colocarla en una mesa sin que se coma mucho espacio de la misma. Para utilizarla, la tenemos que conectar a través de un puerto USB-C. Es importante señalar que el mismo tiene que ser USB4 , aunque Asus explica qu",
+    "published": "2026-12-02T11:20:23+00:00",
+    "image": "https://i.blogs.es/07da66/tarjeta-asus-externa-portada/1024_2000.jpeg"
   },
   {
     "source": "Xataka",
-    "title": "El coche eléctrico más vendido en Europa no es el R5 E-Tech ni el Tesla Model Y, sino un Skoda",
-    "link": "https://www.xataka.com/movilidad/coche-vendido-europa-no-r5-e-tech-tesla-model-sino-skoda",
-    "summary": "Tesla venía de liderar las ventas de coches eléctricos en Europa durante septiembre con el Tesla Model Y , pero en octubre cayó hasta la cuarta plaza del ranking. El podio no quedó en manos de la compañía estadounidense ni tampoco del popular Renault 5 E-Tech , sino del Skoda Elroq, que recuperó el primer puesto pese a matricular menos unidades que hace un año. En cifras . Según las cifras de Dataforce publicadas por Automotive News , el Skoda Elroq registró 9.384 matriculaciones en octubre, superando las 8.933 unidades del Renault 5 E-Tech y las 8.359 del BMW iX1 . El Model Y cayó al cuarto puesto con 8.309 entregas, seguido del Mercedes GLC eléctrico con 7.858 matriculaciones y el Skoda Enyaq con 7.561. La historia se repite. No es la primera vez que el SUV checo consigue arrebatarle el liderazgo a Tesla. Ya ocurrió en julio, cuando un parón en las entregas del Model Y permitió al Elroq colocarse en primera posición. Tesla concentra habitualmente buena parte de sus entregas al final de cada trimestre, por lo que sus cifras suelen bajar en el primer mes del siguiente. En octubre se ha repetido el escenario, permitiendo que el Skoda consiga liderar pese a matricular un 17,6 % menos",
-    "published": "2026-11-24T19:31:04+00:00",
-    "image": "https://i.blogs.es/5bb6f8/skoda-elroq/1024_2000.jpeg"
+    "title": "Este reloj con GPS y botón SOS avisa si hay una caída y no necesita móvil: cuesta 99,99 euros",
+    "link": "https://www.xataka.com/seleccion/este-reloj-gps-boton-sos-avisa-hay-caida-no-necesita-movil-cuesta-99-99-euros",
+    "summary": "Cuando un familiar vive solo o sale a pasar a diario, una de las mayores preocupaciones para los hijos y nietos es no saber qué ocurre si sufre una caída o un mareo sin tener el móvil a mano. En MediaMarkt hemos encontrado este reloj Durcal de teleasistencia por 99,99 euros , una opción perfecta para evitar este tipo de preocupaciones. Smartwatch - Durcal Teleasistencia, Reloj + 5 meses de servicio PVP en MediaMarkt — 99,99 € El precio podría variar. Obtenemos comisión por estos enlaces Un reloj que no depende del móvil A diferencia de un smartwatch convencional (que suele depender de llevar el smartphone cerca o de configurar complejas alertas entre familiares), este dispositivo está planteado como un sistema autónomo de seguridad tanto dentro como fuera de casa, lo que hace que sea un buen regalo esta Navidad para personas mayores. Este reloj incorpora conexión directa con la central de emergencias 24/7 gestionada por Movistar Prosegur Alarmas, con atención anunciada en menos de 40 segundos, además de botón SOS y detección automática de caídas. Incluye una tarjeta SIM configurada con cobertura 4G en toda España y datos sin límite, lo que permite localización GPS en tiempo real, g",
+    "published": "2026-12-02T11:00:23+00:00",
+    "image": "https://i.blogs.es/af50df/reloj-de-teleasistencia-durcal-1-/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Linux vuelve a superar el 4% en Steam, pero el gran salto de SteamOS no es lo que parece",
+    "link": "https://www.muycomputer.com/2026/12/02/linux-vuelve-a-superar-el-4-en-steam-pero-el-gran-salto-de-steamos-no-es-lo-que-parece/",
+    "summary": "Linux vuelve a pasar del 4% en Steam. La encuesta de hardware y software que Valve publica cada mes le da un 4,18% de los usuarios en noviembre, 0,23 puntos más que en octubre, mientras Windows baja al 93,57% y macOS se queda en el 2,25%. Es decir: algo más de cuatro de cada cien […] La entrada Linux vuelve a superar el 4% en Steam, pero el gran salto de SteamOS no es lo que parece se publicó primero en MuyComputer .",
+    "published": "2026-12-02T10:39:22+00:00",
+    "image": ""
   },
   {
     "source": "Xataka",
-    "title": "Si eres estudiante pagas menos: así es la oferta que deja el Google Pixel 11 por 598 euros",
-    "link": "https://www.xataka.com/seleccion/eres-estudiante-pagas-asi-oferta-que-deja-google-pixel-11-598-euros",
-    "summary": "Si has estado esperando el Black Friday para renovar el móvil, hay una buena selección de ofertas. De hecho, tenemos algunas de las mejores hasta la fecha. Es lo que ocurre con el Google Pixel 11 , que ahora mismo se puede comprar por 598,35 euros . ¿Cómo acceder a la oferta? Vamos a explicarlo. Google Pixel 11 (256 GB) PVP en Amazon (Prime Student) — 598,35 € MediaMarkt — 699,00 € El Corte Inglés — 699,90 € Reacondicionados Back Market — 711,00 € El precio podría variar. Obtenemos comisión por estos enlaces Nuevo doblete de descuentos en el Google Pixel El Google Pixel 11 ahora mismo está de oferta en Amazon por un precio de 698,35 euros , que es el mejor que ha tenido con descuentos directos hasta el momento. Pero si además somos estudiantes podemos beneficiarnos de Prime Student , un programa que nos ofrece un descuento adicional de 100 euros, por lo que si sumamos ambos descuentos finalmente se queda en 598,35 euros . Para acceder a Prime Student, debemos completar el registro de Prime Student desde la propia página de Amazon . Los requisitos son: Introducir la dirección de correo electrónico de la universidad . Introducir el año de graduación . Tras ello, podremos enviar el fo",
-    "published": "2026-11-24T19:17:00+00:00",
-    "image": "https://i.blogs.es/1be624/google-pixel-11/1024_2000.jpeg"
+    "title": "Durante años ningún modelo de IA ha sido capaz de entender qué pasa dentro de las células. CellGemma de Google está a punto de hacerlo y eso cambia todo",
+    "link": "https://www.xataka.com/medicina-y-salud/durante-anos-ningun-modelo-ia-ha-sido-capaz-entender-que-apsa-dentro-celulas-cellgemma-google-esta-a-punto-hacerlo-eso-cambia-todo",
+    "summary": "Esta historia empieza con una línea celular de carcinoma de tiroides (TPC-1) que hace exactamente lo que un modelo de inteligencia artificial había predicho que haría. Ese es el corazón de lo que ha presentado Google DeepMind el 1 de diciembre : CellGemma (el modelo de IA para predecir cómo responde una célula humana a un fármaco, un gen silenciado o una citoquina ) funciona. Mejor o peor, pero funciona. Y, de ser cierto, sería una herramienta enorme. Al fin y al cabo, ahora tenemos un problema muy frustrante. La IA está proponiendo muchos candidatos a fármacos y enfoques terapéuticos, pero comprobarlos es lento, caro y aburrido. Los laboratorios se han convertido en el gran cuello de botella de la revolución biomédica que se está gestando en el mundo. En Xataka DeepMind acaba de dar un salto de gigante para resolver uno de los grandes misterios de la biología molecular y abre la puerta a una nueva revolución biomédica Una serie de desdichados modelos. Hasta ahora, los modelos de aprendizaje han fallado siempre en el mismo punto: ninguno era capaz de superar, de media, el \"baseline canónico\" , el desplazamiento medio de la población (lo que le pasa de media a cualquier célula cuand",
+    "published": "2026-12-02T10:32:00+00:00",
+    "image": "https://i.blogs.es/26a53a/captura-de-pantalla-2026-12-02-a-las-11.26.41/1024_2000.png"
+  },
+  {
+    "source": "Xataka",
+    "title": "En MediaMarkt puedes comprar un perro robot con IA. Aguanta hasta 8 kg de peso, es rápido y no es nada barato",
+    "link": "https://www.xataka.com/seleccion/mediamarkt-puedes-comprar-perro-robot-ia-aguanta-8-kg-peso-rapido-no-nada-barato",
+    "summary": "Los marketplace son perfectos para que ciertas marcas vendan productos que no se encuentran en el catálogo de la tienda principal. Lo vemos mucho en Amazon, pero también en otras tantas como MediaMarkt. Esta última, por ejemplo, tiene el Unitree Go2 Pro , un perro robot que se encuentra de oferta por 3.595 euros . Unitree Go2 Pro PVP en MediaMarkt — 3.595,00 € El precio podría variar. Obtenemos comisión por estos enlaces Un dispositivo caro, pero útil para ciertos ámbitos El Unitree Go2 Pro es un \"robodog\" o perro robot que no es precisamente barato. En MediaMarkt actualmente tiene un precio recomendado de 3.995 euros, pero ahora se encuentra de oferta con un descuento del 10% (400 euros al cambio) , por lo que finalmente se queda en 3.595 euros . En Xataka China ha decidido restringir las exportaciones de algunos de sus robots más avanzados Se trata de un dispositivo orientado al ámbito doméstico, pero también para demostraciones e incluso para la educación. Es bastante rápido al alcanzar velocidades de hasta 3,5 m/s y además también soporta un peso máximo de hasta 8 kg, aunque es recomendable cargar menos peso. Incorpora 12 motores de articulación e incluye sensores inteligentes ",
+    "published": "2026-12-02T10:30:24+00:00",
+    "image": "https://i.blogs.es/d06451/unitree-go2-pro/1024_2000.jpeg"
+  },
+  {
+    "source": "Applesfera",
+    "title": "Hoy en Apple TV, el regreso de la comedia más infravalorada del creador de 'Ted Lasso'",
+    "link": "https://www.applesfera.com/apple-tv/hoy-apple-tv-regreso-comedia-infravalorada-creador-ted-lasso",
+    "summary": "Un cadáver, una investigación que se complica cada vez más y un puñado de personajes que parecen haber salido de un circo ambulante. Vince Vaughn vuelve a ponerse en la piel del detective Andrew Yancy en la segunda temporada de 'Mono malo' , que acaba de estrenarse en Apple TV. Estos nuevos capítulos nos traen nuevas tramas sin renunciar al mismo humor negro de su primera temporada. Es una de esas tantas series que, aunque no acaparen tantas miradas y premios, merece la pena ver por ser una de las joyas ocultas del catálogo. Y hay buenas noticias sobre su futuro. Nuevas tramas a la altura de la primera temporada Ha sido hoy mismo, 2 de diciembre, cuando se ha emitido ya el primer capítulo de esta segunda temporada de 'Mono malo'. Habrá un total de diez espisodios y, como sucede con otros contenidos de la plataforma, se irán emitiendo individualmente cada miércoles hasta completar la temporada el 3 de febrero. 2x01 - ya emitido. 2x02 - se emitirá el 9 de diciembre. 2x03 - se emitirá el 16 de diciembre. 2x04 - se emitirá el 23 de diciembre. 2x05 - se emitirá el 30 de diciembre. 2x06 - se emitirá el 6 de enero. 2x07 - se emitirá el 13 de enero. 2x08 - se emitirá el 20 de enero. 2x09 -",
+    "published": "2026-12-02T10:30:00+00:00",
+    "image": "https://i.blogs.es/c13d73/mono-malo-apple-tv/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "China quiere resolver uno de los límites históricos del tanque con una idea salvaje: un reactor nuclear, un railgun y proyectiles a 12.600 km/h",
+    "link": "https://www.xataka.com/magnet/china-quiere-resolver-uno-limites-historicos-tanque-idea-salvaje-reactor-nuclear-railgun-proyectiles-a-12-600-km-h",
+    "summary": "Durante décadas, hablar de hacer mejores tanques era un debate más centrado en el grosor del blindaje y el calibre de la artillería convencional, pero las nuevas armas están abriendo otras posibilidades, y desde China se han dispuesto explorarlas. En este sentido, investigadores del grupo estatal Inner Mongolia First Machinery Group y del Instituto de Tecnología de Pekín quieren diseñar un carro de combate de propulsión nuclear equipado con un cañón electromagnético de 450 kilómetros de alcance . Por ahora es una propuesta conceptual. El proyecto, financiado por un laboratorio de vehículos especiales y recogido por South China Morning Post , detalla una hoja de ruta dividida en tres etapas hasta más allá de 2045 donde los primeros 10 años estarían dedicados a integrar un cañón electromagnético de diez megajulios y un alcance de 150 kilómetros, en lo teórico, en un blindado de 60 toneladas alimentado por un generador diésel de 1.500 caballos, supercondensadores y volantes de inercia. Pero eso solo sería el comienzo. Entre 2035 y 2045 el objetivo sería dar el salto a un sistema de 20 megajulios y 300 kilómetros de alcance estimado, mediante baterías de estado sólido y almacenamiento ",
+    "published": "2026-12-02T10:28:20+00:00",
+    "image": "https://i.blogs.es/5c1e00/china-quiere-resolver-uno-de-los-limites-historicos-del-tanque-con-una-idea-salvaje-un-reactor-nuclear-un-railgun-y-proyectiles-a-12.600-km/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "Dos juegos por menos de 20 euros: así es la Deluxe Edition de una de las sagas más sorprendentes de los últimos años",
+    "link": "https://www.xataka.com/seleccion/dos-juegos-20-euros-asi-deluxe-edition-sagas-sorprendentes-ultimos-anos",
+    "summary": "Ahora que se acerca la Navidad, es un buen momento de ir comprando los regalos. Si tenemos que hacer un regalo a una persona jugona, Amazon tiene uno de los videojuegos más particulares de los últimos años: ' Alan Wake II '. Lo bueno no es solo que su precio haya bajado hasta los 19,90 euros , sino que viene con muchísimo contenido (y otro título). Alan Wake II - Deluxe Edition (PS5) Hoy en Amazon — 19,90 € El Corte Inglés — 19,90 € Xtralife — 24,95 € Fnac — 24,99 € MediaMarkt — 27,99 € El precio podría variar. Obtenemos comisión por estos enlaces Incluye dos juegos y expansiones de historia La oferta que podemos encontrar en Amazon es de la Deluxe Edition, una edición que incluye tanto la segunda entrega de la saga, ' Alan Wake II ', como la primera remasterizada, ' Alan Wake '. De esta forma, tenemos las dos entregas principales (' Control ', que también está de oferta por 14,95 euros , y su secuela se basan en el mismo universo) por un precio muy ajustado. En Xataka Mejores televisores en calidad precio. Cuál comprar y siete smart TV 4K recomendados También cabe añadir que la Deluxe Edition de 'Alan Wake II' incluye todas las expansiones: ' La noche se levanta ' y ' La casa del ",
+    "published": "2026-12-02T10:16:23+00:00",
+    "image": "https://i.blogs.es/134758/alan-wake-ii/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "“Cuando veo el tipo de personas que la critican, no puedo estar más orgulloso de ella”: el inesperado beef entre Mbappé y El Xokas",
+    "link": "https://www.xataka.com/magnet/cuando-veo-tipo-personas-que-critican-no-puedo-estar-orgulloso-ella-inesperado-beef-mbappe-xokas",
+    "summary": "\"He puesto a bailar hasta a Mbappé. Impacto monumental. El dios del contenido.\" Así presumió El Xokas en X de que el delantero del Real Madrid hubiera contestado a sus provocaciones de la noche electoral, burlándose de Ester Expósito porque había pedido a las mujeres que fueran a votar. El streamer ha pasado la campaña enfangándose en opiniones violentamente politizadas: dieciocho días antes, pedía no votar a Vox después de la polémica con Jordi Wild. Calladita. El domingo 29 de noviembre, con el escrutinio provisional dando 132 escaños al PP y 52 a Vox , El Xokas comentó el resultado en directo y dedicó un tramo a Expósito. La llamó \"rojaza\" y \"llorona\" y la ligó a 'Callaíta', de Bad Bunny, la canción que el DJ del PP pinchó esa noche en Génova . Es un guiño al polémico momento en el debate a cuatro en el que Feijóo despachó a Ada Colau con un \"y usted calladita\", y en la historia de Instagram con la que la actriz contestó al día siguiente: \"Menos calladitas que nunca\" , seguido de un \"nos van a escuchar\". Comienzan las hostilidades. Mbappé, pareja de la protagonista de 'El llanto' , contestó el martes por la noche a una publicación de La Razón sobre el directo de El Xokas: \"Cuand",
+    "published": "2026-12-02T10:11:41+00:00",
+    "image": "https://i.blogs.es/cfc25c/captura-de-pantalla-2026-12-02-a-las-10.44.01/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "En 2018, seis médicos se tragaron una cabeza de LEGO para cronometrar su tránsito intestinal. Uno de ellos sigue sin poder cerrar el experimento",
+    "link": "https://www.xataka.com/investigacion/2018-seis-medicos-se-tragaron-cabeza-lego-para-cronometrar-su-transito-intestinal-uno-ellos-sigue-poder-cerrar-experimento",
+    "summary": "La historia de la medicina está llena de valientes que han utilizado sus propios cuerpos para resolver incógnitas científicas . Algunos se han inoculado enfermedades, otros han probado medicamentos experimentales y unos cuantos han llevado sus organismos al límite. En 2018, seis profesionales sanitarios decidieron contribuir al progreso de la ciencia con algo mucho más mundano: un muñeco de LEGO. Seis médicos y seis cabezas. El 22 de noviembre de 2018, la revista científica Journal of Paediatrics and Child Health publicó una investigación con un título inspirado en la película de LEGO: Everything is awesome: Don't forget the Lego . Liderados por el médico Andrew Tagg, seis profesionales sanitarios especializados en pediatría de Reino Unido y Australia se habían tragado voluntariamente una cabeza de LEGO para cronometrar su tránsito intestinal. Su objetivo era resolver una duda médica sorprendentemente poco estudiada. Ocho años después, el experimento sigue teniendo un pequeño cabo suelto: uno de los investigadores jamás recuperó su pieza . En Xataka Tras cuatro años en LEGO, un trabajador recibió un regalo que prácticamente nadie puede comprar: el \"ladrillo dorado\" Una pregunta sin",
+    "published": "2026-12-02T10:00:27+00:00",
+    "image": "https://i.blogs.es/9f8e11/iron-man-lego-toy-head-figurine-close-up-1611537-pxhere.com/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "Tiene barrotes, candado y temporizador: así es la cárcel para móviles perfecta para las cenas de Navidad",
+    "link": "https://www.xataka.com/seleccion/tiene-barrotes-candado-temporizador-asi-carcel-para-moviles-perfecta-para-cenas-navidad",
+    "summary": "En las cenas de Navidad , comidas familiares o quedadas con amigos suele repetirse la misma escena: basta un segundo de silencio en la conversación para que la mayoría mire la pantalla del teléfono, o incluso que los adolescentes no dejen el móvil ni a regañadientes. Si quieres cortar de raíz esa costumbre (yo, tengo que reconocerlo y soy antimóvil en la mesa) con un toque de humor o incluso si buscas un regalo original para el amigo invisible, esta prisión para móviles de Legami es ideal. La puedes comprar por 17,95 euros . Legami - Prisión para móviles Hoy en Amazon — 17,95 € El Corte Inglés — 17,95 € El precio podría variar. Obtenemos comisión por estos enlaces Caben hasta seis móviles e incorpora un temporizador Más allá de la broma visual que pueden parecer sus barrotes, el funcionamiento de esta caja está ideado para cumplir su cometido (evitar los móviles en la mesa) sin complicaciones técnicas ni tener que descargarte apps. En Xataka Action liquida juegos de Nintendo Switch a 9,95 euros justo a tiempo para Navidad Esta prisión es capaz de guardar hasta seis móviles de tamaño estándar en su interior, por lo que cubre una comida familiar o reunión de grupo. Además, en la part",
+    "published": "2026-12-02T09:46:20+00:00",
+    "image": "https://i.blogs.es/103bb8/prision-moviles/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Winhanced 1.0 convierte PCs con Windows 11 en consolas de videojuegos",
+    "link": "https://www.muycomputer.com/2026/12/02/winhanced-1-0-convierte-pcs-con-windows-11-en-consolas-de-videojuegos/",
+    "summary": "Winhanced 1.0 supone la salida de la fase beta tras dos años de desarrollo de una herramienta que ofrece a los jugadores una atractiva alternativa al Modo Xbox de Microsoft. Salvando las distancias, esta aplicación permite convertir computadoras personales con Windows 11 en consolas de videojuegos. Para quien no lo conozca, decir que hablamos de […] La entrada Winhanced 1.0 convierte PCs con Windows 11 en consolas de videojuegos se publicó primero en MuyComputer .",
+    "published": "2026-12-02T09:42:14+00:00",
+    "image": ""
+  },
+  {
+    "source": "MuyComputer",
+    "title": "¿Claves baratas de 20 euros o licencias seguras ante auditorías? Guía sobre legalidad, soporte y riesgos del software de segunda mano",
+    "link": "https://www.muycomputer.com/2026/12/02/claves-baratas-de-20-euros-o-licencias-seguras-ante-auditorias-guia-sobre-legalidad-soporte-y-riesgos-del-software-de-segunda-mano/",
+    "summary": "Quien busca software empresarial en internet suele encontrar ofertas muy económicas en las que solo se envía una clave digital por correo electrónico. Aunque el programa se instale y funcione, desde el punto de vista legal existe un malentendido fundamental. Clave de activación frente a licencia de software: por qué el precio no lo es […] La entrada ¿Claves baratas de 20 euros o licencias seguras ante auditorías? Guía sobre legalidad, soporte y riesgos del software de segunda mano se publicó primero en MuyComputer .",
+    "published": "2026-12-02T09:40:36+00:00",
+    "image": ""
+  },
+  {
+    "source": "Xataka",
+    "title": "Amazon no ha conseguido el mejor modelo de IA del mundo. Con Ergo ha hecho otra cosa: liberar uno muy rápido y muy barato",
+    "link": "https://www.xataka.com/robotica-e-ia/amazon-no-ha-conseguido-mejor-modelo-ia-mundo-ergo-ha-hecho-otra-cosa-liberar-uno-muy-rapido-muy-barato",
+    "summary": "La mayor parte de los laboratorios de IA suele liberar algún modelo de pesos abiertos con el que complementar su catálogo de modelos comerciales. Los chinos son más generosos en el lado de los pesos abiertos , mientras que los estadounidenses han apostado fuerte por la otra cara de la moneda: los modelos cerrados. En el caso de Amazon, la empresa ya tenía una buena colección de modelos al alcance de sus usuarios, tanto propios como de terceros. Y ahora ha decidido ampliar su portafolio con el primero propio de pesos abiertos: Ergo. El primero y ya viene cargadito . Se llama Amazon Ergo-1.0 , tiene 1,1 billones de parámetros (55.000 millones activos por token), un millón de tokens de contexto y está hecho para programar y mover agentes en tareas largas. Amazon asegura que Ergo es el mejor desarrollado en Estados Unidos entre los modelos de pesos abiertos, al menos en las siete pruebas de programación que publica. En Xataka Google por fin compite en serio con Claude Code y Codex: he vuelto a Antigravity con Gemini 4 y solo le pido una cosa Las cifras no son precisamente pequeñas, aunque los resultados no quedan tan a la vanguardia: según los benchmarks presentados por la propia Amazo",
+    "published": "2026-12-02T09:35:57+00:00",
+    "image": "https://i.blogs.es/5406ac/amazon-ergo-portada/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "La Policía Nacional ha requisado en Madrid una tablilla de 4.000 años. Sus orígenes están en una misteriosa ciudad mesopotámica",
+    "link": "https://www.xataka.com/magnet/policia-nacional-ha-requisado-madrid-tablilla-4-000-anos-sus-origenes-estan-misteriosa-ciudad-mesopotamica",
+    "summary": "Que la Policía Nacional requise artículos que de una forma u otra infringen la ley no es nada fuera de lo común. Lo que sí resulta mucho menos habitual es que la mercancía intervenida sea una tablilla cuneiforme de unos 4.000 años, un tesoro arqueológico que procede de un yacimiento de Irak y que (por azares del tráfico de antigüedades) ha acabado a la venta en una casa de subastas de Madrid. Justo eso es lo que acaba de encontrar la Policía. ¿Qué ha pasado? La noticia la ha avanzado la Policía Nacional a través de su cuenta de X, en la que ayer informó de la recuperación de una antigua tablilla cuneiforme. La pieza tiene unos 4.000 años y, según desliza el organismo, se extrajo de algún yacimiento de Irak. Ha sido la Brigada de Patrimonio Histórico la que la detectó cuando estaba a la venta en una casa de subastas de Madrid. Ahora la estudiarán en el Museo Arqueológico Nacional . ¿Sabemos algo más? Sí. Aunque el tuit de la Policía no aporta más detalles, incluye dos que ayudan a entender el valor de la tablilla. Primero, la comisaría aclara que la pieza pertenece al período III de la Dinastía de Ur, lo que sitúa sus orígenes en una horquilla que abarca del 2113 al 2004 a.C. La Din",
+    "published": "2026-12-02T09:31:33+00:00",
+    "image": "https://i.blogs.es/ed94f3/hydies5xuaapfft/1024_2000.jpeg"
+  },
+  {
+    "source": "Applesfera",
+    "title": "Muere el inversor que bebía cinco Coca-Colas al día y creyó en Apple cuando otros dudaban",
+    "link": "https://www.applesfera.com/apple-1/muere-inversor-que-bebia-cinco-coca-colas-al-dia-creyo-apple-cuando-otros-dudaban",
+    "summary": "Warren Buffett era el multimillonario que d esayunaba en McDonald's y bebía cinco Coca-Colas al día . También era el inversor que esquivaba la tecnología porque le parecía imposible adivinar qué empresas seguirían en pie dentro de unos años. Y aun así, Apple acabó siendo la mayor inversión de su cartera. Warren Buffett ha muerto el 1 de diciembre a los 96 años . Tim Cook se ha despedido de él en X diciendo que creyó en Apple cuando otros no. La historia entre los dos viene de lejos. Empezó mucho antes de que Warren apostara por Apple, con una llamada de Steve Jobs un sábado para preguntarle qué hacer con todo el dinero que tenía en caja. Así ha amanecido la web de Apple tras la muerte de Warren Buffett Un sábado, Steve Jobs y una pregunta sobre el dinero de Apple Era un sábado de 2010 y a Warren Buffett le sonó el teléfono. Al otro lado estaba Steve Jobs, con quien hacía tiempo que no hablaba. No dio muchas vueltas: Apple tenía muchísimo dinero acumulado y no sabía qué hacer con él . Era una pregunta bastante normal, si no fuera porque se la hacía el jefe de Apple a un inversor que no tenía ni una acción de la empresa. Warren Buffett empezó preguntándole si la acción estaba barata ",
+    "published": "2026-12-02T09:30:00+00:00",
+    "image": "https://i.blogs.es/f25d06/warren-buffet/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "Warren Buffett, el inversor que desconfiaba de Apple y acabó siendo uno de sus grandes accionistas",
+    "link": "https://www.xataka.com/empresas-y-economia/warren-buffett-inversor-que-desconfiaba-apple-acabo-siendo-uno-sus-grandes-accionistas",
+    "summary": "Hoy moría a los 96 años Warren Buffett. De resistió a abandonar la primera línea de mando al frente Berkshire Hathaway, donde se había granjeado la merecida fama de ser el inversor con mejor olfato del mundo. Su hijo Howard, presidente del consejo de administración de la compañía, explicó que la familia había perdido a un padre, un abuelo y un bisabuelo. Todo el mundo empresarial de EEUU se ha volcado en el recuerdo de una de las figuras más influyentes de los últimos 50 años, pero entre los mensajes de despedida destaca el de Tim Cook, ex CEO de Apple. No es para menos. Buffett pasó de apostar contra la empresa del iPhone a convertirla en su mayor inversión, y esa historia explica por qué las palabras de Cook van más allá de la cortesía. Un inversor que cambiaba de opinión . Buffett nació en Omaha (Nebraska), y transformó Berkshire Hathaway de ser una maltrecha empresa textil a una de las mayores compañías de EEUU por valor de mercado. A principios de año cedió su puesto de director ejecutivo a Greg y dejó la presidencia en septiembre, aunque siguió en el consejo de administración. En Xataka Tras 17 años y una rentabilidad del 4.500%, Warren Buffett se baja de los coches de BYD: s",
+    "published": "2026-12-02T09:23:00+00:00",
+    "image": "https://i.blogs.es/8c9415/warren-buffett/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "Las gangas del día hoy (miércoles 2 de diciembre) en televisiones, videojuegos, auriculares y más",
+    "link": "https://www.xataka.com/seleccion/gangas-dia-hoy-miercoles-2-diciembre-televisiones-videojuegos-auriculares",
+    "summary": "Algunas de las mejores ofertas que encontramos hoy, 2 de diciembre: Sony WH-CH720N 149,99 € -57% 64,99 € Amazon whatsapp facebook twitter Ver 3 ofertas más -52% 71,81 € Fnac -35% 97,28 € Leroy Merlin 149,99 € PcComponentes Auriculares inalámbricos de diadema con cancelación de ruido y hasta 35 horas de batería TV LG OLED evo AI OLED55C64LA 55\" 1.999,00 € -50% 999,00 € PcComponentes whatsapp facebook twitter 4K UltraHD 120Hz Smart TV WebOS HDR10 Dolby Vision Atmos Control Ultimate Edition 29,99 € -50% 14,95 € Amazon whatsapp facebook twitter Ver 1 oferta más 29,99 € Fnac PlayStation 5, edición física con disco Más ofertas que recomendamos 'Uncharted Legacy of Thieves Collection' para PS5 en edición física por 32,02 euros 19,95 euros en Amazon (38% de descuento) . Varios juegos de la saga 'Uncharted' en un mismo disco 'Elden Ring Tarnished Edition' para Nintendo Switch 2 (llave de juego) por 69,99 euros 45,37 euros en Amazon (rebajado al 35% de descuento) . Uno de los mejores títulos soulslike del mercado Braun Series 7 por 119,99 euros 69,99 euros en Amazon (con descuento del 42% ). Recortadora de barba de gama alta con varios peines Beats Solo Buds por 89,95 euros 49 euros en Amazo",
+    "published": "2026-12-02T08:30:21+00:00",
+    "image": "https://i.blogs.es/21694f/gangas-del-dia-hoy/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "AMD amplía la familia Ryzen 8000 con siete nuevas APUs",
+    "link": "https://www.muycomputer.com/2026/12/02/amd-amplia-la-familia-ryzen-8000-con-siete-nuevas-apus/",
+    "summary": "AMD ha añadido siete nuevas variantes a su familia de procesadores Ryzen 8000. Todas son APUs basadas ​​en la arquitectura Zen 4 «Phoenix» de la serie original lanzada en 2024 y se instalan en sockets AM5. Las hojas de especificaciones no te van a emocionar, porque no aportan -casi- nada nuevo al amplio catálogo de […] La entrada AMD amplía la familia Ryzen 8000 con siete nuevas APUs se publicó primero en MuyComputer .",
+    "published": "2026-12-02T08:21:39+00:00",
+    "image": ""
+  },
+  {
+    "source": "Applesfera",
+    "title": "Apple no quiere encarecer el iPhone 18. Así que ha recortado su calidad a niveles del 18e, según un filtrador",
+    "link": "https://www.applesfera.com/rumores/apple-no-quiere-encarecer-iphone-18-asi-que-ha-recortado-su-calidad-a-niveles-18e-filtrador",
+    "summary": "Parece que la crisis de memorias no frenará pronto. Ya hay expertos vaticinando un escenario en el que, hasta 2029, no empezará a normalizarse. Apple, que ya subió los precios de muchos de sus dispositivos a mediados de este año, lo ha seguido haciendo con cada nueva generación. Y eso incluyó los iPhone, cuya próxima estación pasa por los iPhone 18 , iPhone 18e y iPhone Air 2 , que según los principales filtradores se lanzarán en marzo al mercado. Es el iPhone 18 el protagonista de una reciente filtración en la que se habla sobre las rebajas en los procesos de fabricación , las cuales lo equipararían al iPhone 18e. Si bien no se especifica la causa, es evidente que de fondo se encuentre la necesidad de abaratar costes para no encarecerlo más allá de lo que cuesta hoy un iPhone 17 . Recortes que equipararán al iPhone 18 con el 18e Imagen: Apple En realidad, la posibilidad de que Apple recorte prestaciones del iPhone 18 no se ha descubierto ahora. Ya en abril empezaba a vislumbrarse y ha sido ahora el filtrador Fixed Focus Digital el que, a través de una publicación en Weibo , vuelve a afirmar que Apple ha implementado cambios en la fabricación para reducir costes . Este iPhone 18, q",
+    "published": "2026-12-02T08:00:28+00:00",
+    "image": "https://i.blogs.es/46ab5c/iphone-17/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "Muere Warren Buffett: el 'oráculo de Omaha' y una de las mayores fortunas del mundo fallece a los 96 años",
+    "link": "https://www.xataka.com/empresas-y-economia/muere-warren-buffett-oraculo-omaha-mayores-fortunas-mundo-fallece-a-96-anos",
+    "summary": "El mundo de los negocios está lleno de grandes nombres y leyendas , pero pocas son comparables a la de Warren E. Buffett , el ‘oráculo de Omaha’ . Su historia, marcada por un olfato para las inversiones que le permitió amasar una fortuna personal de más de 157.000 millones de dólares e impulsar uno de los holdings más influyentes del planeta, se acabó ayer, con su muerte a los 96 años. La noticia la ha avanzado la propia Berkshire Hathaway en un comunicado en el que recoge unas declaraciones del hijo de Warren, Howard Buffett , quien asumió la presidencia del holding el pasado septiembre en sustitución de su padre. “Nuestra familia ha perdido a un padre, abuelo y bisabuelo cuya orientación, sentido del humor y presencia serena dieron forma a nuestras vidas de maneras que van mucho más allá de sus logros públicos. Berkshire y el mundo han perdido a un hombre que significaba muchísimo para tantas personas”. Un olfato inversor precoz La de Warren Buffett es la historia de un self-made man de manual. Sus biógrafos suelen iniciar su crónica empresarial en su infancia, con solo 11 años. Poco después, con 13, presentaba su primera declaración de impuestos. Su inversión más relevante la hi",
+    "published": "2026-12-02T07:41:00+00:00",
+    "image": "https://i.blogs.es/7ba354/1200_8002/1024_2000.png"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Los agentes de OpenAI y Anthropic hacen menos trampas, según un estudio",
+    "link": "https://www.muycomputer.com/2026/12/02/los-agentes-de-openai-y-anthropic-hacen-menos-trampas-segun-un-estudio/",
+    "summary": "Un agente de inteligencia artificial puede alcanzar su objetivo y, aun así, haber hecho mal su trabajo. Imaginemos que se le encarga corregir un programa: en vez de eliminar los errores, modifica las pruebas para que todos los resultados aparezcan como correctos. Ese tipo de atajo, conocido como reward hacking o manipulación de recompensas, es […] La entrada Los agentes de OpenAI y Anthropic hacen menos trampas, según un estudio se publicó primero en MuyComputer .",
+    "published": "2026-12-02T07:03:51+00:00",
+    "image": ""
+  },
+  {
+    "source": "Xataka",
+    "title": "Action liquida juegos de Nintendo Switch a 9,95 euros justo a tiempo para Navidad",
+    "link": "https://www.xataka.com/seleccion/action-liquida-juegos-nintendo-switch-a-9-95-euros-justo-a-tiempo-para-navidad",
+    "summary": "No es algo muy común encontrar juegos para Nintendo Switch a 9,95 euros . Sin embargo, de cara a la campaña de Navidad y los regalos del amigo invisible, Action ha lanzado una promoción en su catálogo semanal en el que hemos descubierto varios títulos populares a un precio imbatible. Lo más probable, es que cuando vayas a Action, la gran mayoría de videojuegos a este precio no estén disponibles, ya que el precio es muy atractivo. Pero, no te preocupes, porque si tenías pensado regalar uno en Navidad , en Amazon hemos encontrado también algunos títulos rebajados. 'LEGO Party Switch' por 27,46 euros . 'Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack' por 28,40 euros . 'Assasins's Creed Shadows' por 26,99 euros . 'Just Dance 2026' por 26,89 euros . Assassin's Creed Shadows (Switch 2) Hoy en Amazon — 26,99 € Fnac — 29,99 € PcComponentes — 38,50 € Ebay — 44,90 € El precio podría variar. Obtenemos comisión por estos enlaces Algunos de los títulos rebajados en Action Aunque depende de la disponibilidad en tienda, en el folleto se destacan cuatro propuestas ideales para diferentes perfiles de jugador. 'Sonic X Shadow Generations' : el gran reclamo, ya que es un juego q",
+    "published": "2026-12-02T06:46:19+00:00",
+    "image": "https://i.blogs.es/453a19/juegos-nintendo-action/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "China ha probado un arma en órbita y ha encendido las alarmas en EEUU, según Reuters",
+    "link": "https://www.xataka.com/espacio/china-ha-probado-arma-orbita-ha-encendido-alarmas-eeuu-reuters",
+    "summary": "Cada vez que utilizamos el navegador del coche, consultamos una previsión meteorológica o nos conectamos a Internet desde un lugar remoto, podemos estar recurriendo a infraestructuras situadas a cientos o miles de kilómetros sobre nuestras cabezas. En las últimas décadas hemos convertido el espacio en una pieza fundamental del funcionamiento de nuestra sociedad, pero también de las operaciones militares . Y esa dependencia ha adquirido una dimensión especialmente delicada: algunas de las principales potencias del mundo llevan años desarrollando tecnologías capaces de inutilizar o destruir los satélites de sus adversarios. Lo que acaba de revelar Reuters nos da una idea de hasta dónde ha llegado esa competición. Según cuatro personas familiarizadas con el asunto que han hablado bajo condición de anonimato, China probó a finales de octubre un arma espacial en órbita terrestre baja, a unos cientos de kilómetros de la superficie de nuestro planeta. Dos de esas fuentes aseguran que el dispositivo había sido puesto en órbita varios meses antes. Un responsable del Pentágono ha confirmado que el departamento estaba al corriente del ensayo y ha advertido de que China está desarrollando capa",
+    "published": "2026-12-01T23:17:55+00:00",
+    "image": "https://i.blogs.es/6c75b4/espacio-militar-2/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "China ha decidido restringir las exportaciones de algunos de sus robots más avanzados",
+    "link": "https://www.xataka.com/empresas-y-economia/china-ha-decidido-restringir-exportaciones-algunos-sus-robots-avanzados",
+    "summary": "Los robots que hace unos años nos sorprendían en las demostraciones tecnológicas han encontrado aplicaciones fuera de los laboratorios. Hoy tenemos máquinas capaces de recorrer instalaciones industriales, llegar a lugares de difícil acceso y transportar cargas sobre terrenos irregulares. Los fabricantes chinos han conseguido hacerse un hueco importante en este mercado, con productos que también comercializan en el extranjero. Lo interesante es que las mismas capacidades que hacen útiles a estas máquinas en entornos civiles pueden resultar valiosas en ámbitos muy diferentes. El Gobierno chino ha decidido someter a controles de exportación determinados robots con patas, así como una serie de componentes, programas informáticos y tecnologías relacionados con su desarrollo. La medida fue anunciada el 30 de noviembre por el Ministerio de Comercio y la Administración General de Aduanas del país y entrará en vigor el próximo 29 de diciembre. A partir de entonces, los exportadores deberán obtener una licencia para exportar los productos y tecnologías incluidos en la normativa. No estamos, por tanto, ante una prohibición general de su comercialización en el extranjero. Para determinar qué m",
+    "published": "2026-12-01T22:13:45+00:00",
+    "image": "https://i.blogs.es/d6df6d/unitree1.png/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "La IA ha dado un vuelco a las exportaciones de Corea del Sur. En noviembre, los chips superaron a todos los demás productos",
+    "link": "https://www.xataka.com/empresas-y-economia/ia-ha-dado-vuelco-a-exportaciones-corea-sur-noviembre-chips-superaron-a-todos-demas-productos",
+    "summary": "Cuando hablamos de la carrera por la inteligencia artificial, buena parte de nuestra atención se centra en las empresas que desarrollan los modelos y en los servicios que llegan a nuestros dispositivos. Sin embargo, hacer posibles esos avances requiere una infraestructura física que necesita enormes cantidades de componentes electrónicos. Y no todos los países están igualmente preparados para suministrarlos. Corea del Sur lleva décadas construyendo una industria especializada en algunos de ellos, y la expansión de la IA ha situado a sus fabricantes en una posición especialmente favorable. Las últimas cifras comerciales permiten dimensionar esa oportunidad. Según los datos recogidos por Reuters , Corea del Sur exportó mercancías por valor de 121.640 millones de dólares en noviembre de 2026, un 100,2% más que en el mismo mes del año anterior y un nuevo récord mensual. De esa cantidad, 62.980 millones correspondieron a los semiconductores, cuyas ventas al exterior aumentaron un 264,9% interanual. Los chips representaron así el 51,8% del valor de las exportaciones del país y superaron por sí solos el de todas las mercancías exportadas en noviembre de 2025. Lo ocurrido en noviembre no s",
+    "published": "2026-12-01T21:32:20+00:00",
+    "image": "https://i.blogs.es/fb1a8e/samsung-corea/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "Thunderbird ha puesto en marcha su propio servicio de correo electrónico. Y lo ha hecho para competir con Gmail",
+    "link": "https://www.xataka.com/servicios/thunderbird-ha-puesto-marcha-su-propio-servicio-correo-electronico-ha-hecho-para-competir-gmail",
+    "summary": "Hubo un tiempo en el que elegir una aplicación de correo electrónico era una decisión bastante independiente de la elección de nuestro proveedor. Podíamos tener una dirección de una compañía y gestionar nuestros mensajes desde un programa desarrollado por otra. Esa posibilidad sigue existiendo, pero servicios como Gmail y Outlook han cambiado nuestra relación con el correo al integrarlo con calendarios, herramientas de productividad y almacenamiento en la nube. El atractivo de tenerlo todo en un mismo lugar plantea una pregunta interesante: qué margen tienen los clientes de correo independientes para competir con estos ecosistemas. Thunderbird , uno de los proyectos más veteranos en este terreno, ha decidido dar un paso que cambia su papel en el sector. Su propuesta se llama Thundermail y nos permite contratar una cuenta de correo ofrecida por el propio proyecto. La iniciativa fue anunciada en abril de 2025 y este año ha comenzado a incorporar usuarios a su beta de pago. Según el balance publicado por sus responsables el pasado noviembre , miles de usuarios han accedido al servicio, aunque todavía es necesario recibir una invitación. Los interesados pueden inscribirse en la lista d",
+    "published": "2026-12-01T20:00:22+00:00",
+    "image": "https://i.blogs.es/4fc4e7/thundermail/1024_2000.jpeg"
   },
   {
     "source": "Hipertextual",
-    "title": "GTA 6 hace historia en PS5 y se convierte en el lanzamiento más exitoso de PlayStation",
-    "link": "https://hipertextual.com/videojuegos/gta-6-record-lanzamiento-playstation-5-ventas-jugadores/",
-    "summary": "Grand Theft Auto 6 no para de crecer. A pocos días de que llegara al mercado, el juego de Rockstar Games batió todos los récords de ventas, preventas y ya superó en ganancias a la taquilla de las películas más exitosas de Hollywood. Ahora, GTA 6 logró convertirse en el lanzamiento más exitoso de la […] Seguir leyendo: GTA 6 hace historia en PS5 y se convierte en el lanzamiento más exitoso de PlayStation",
-    "published": "2026-11-24T19:06:00+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/gta6-ps5-2.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+    "title": "HBO confirma fechas y horarios de estreno de todos los episodios de ‘Harry Potter’",
+    "link": "https://hipertextual.com/cine-television/la-serie-de-harry-potter-confirma-fechas-y-horarios-de-todos-sus-episodios/",
+    "summary": "La serie de Harry Potter es la gran apuesta de HBO y HBO Max para finales de este año, y por fin se ha confirmado el cronograma de fechas y horarios para todos los episodios de la temporada 1. Ya se sabía que el estreno de Harry Potter y la piedra filosofal ocurriría durante la […] Seguir leyendo: HBO confirma fechas y horarios de estreno de todos los episodios de ‘Harry Potter’",
+    "published": "2026-12-01T19:55:42+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/10/Harry-potter-serie-HBO.jpg?fit=1024%2C614&quality=70&strip=all&ssl=1"
   },
   {
     "source": "Xataka",
-    "title": "La ciencia llevaba años debatiendo si el cambio climático traería más o menos rayos. Una IA acaba de dar una respuesta inquietante",
-    "link": "https://www.xataka.com/ecologia-y-naturaleza/ciencia-llevaba-anos-debatiendo-cambio-climatico-traeria-rayos-ia-acaba-dar-respuesta-inquietante",
-    "summary": "Durante más de una década, los expertos tenían en la mente la incógnita sobre si en un planeta cada vez más caliente sería más frecuente ver rayos caer contra la tierra. Hasta ahora, los distintos modelos climáticos que se han publicado apuntaban a conclusiones totalmente dispares, pero gracias al machine learning se ha visto que los rayos que impactan contra la superficie terrestre podrían aumentar entre un 76% y un 140% antes de que acabe el siglo. Un debate científico. El trabajo más reciente que se ha publicado tiene bastante claro que el incremento medio que se viviría estaría cerca del 30% por cada grado centígrado de calentamiento global. Algo que puede ser muy espectacular, pero que lógicamente tendría impacto en los incendios forestales, la estabilidad de los bosques o las infraestructuras críticas. Un debate. Para entender por qué este resultado es importante, conviene mirar atrás. En 2014, un estudio publicado en Science estimó que los rayos aumentarían alrededor de un 12 % por cada grado de calentamiento, lo que supondría un 50 % más de descargas hacia 2100. Aquel cálculo, sin embargo, se basaba en variables indirectas de energía convectiva y precipitación, y se limitab",
-    "published": "2026-11-24T19:00:58+00:00",
-    "image": "https://i.blogs.es/468a12/rayo-tierra/1024_2000.jpeg"
+    "title": "El almacenamiento, la gran asignatura pendiente de España, da un paso con cuatro proyectos en trámite",
+    "link": "https://www.xataka.com/energia/espana-tiene-sol-sobra-que-le-falta-guardarlo-731-mwh-baterias-esperan-luz-verde-valladolid-santander",
+    "summary": "Que España tiene músculo renovable , ya lo sabemos. Ahora necesita desarrollar sistemas capaces de almacenar electricidad y devolverla cuando la generación solar o eólica cae o la demanda aumenta por encima de la producción. Las baterías permiten trasladar la energía entre diferentes momentos del día, pero también contribuyen a gestionar excedentes y aportar flexibilidad al sistema. Sin embargo, el almacenamiento sigue siendo la gran asignatura pendiente del sistema energético español aún queda camino por recorrer en este sentido. Ahora, tres proyectos en la provincia de Valladolid y una solicitud de concesión en el puerto de Santander avanzan en esa dirección, según El Periódico de la Ingeniería . En tramitación . En ambos casos, los proyectos se encuentran en tramitación y se acogen al procedimiento urgente previsto en el Real Decreto 997/2025 de medidas urgentes para el refuerzo del sistema eléctrico. Los expedientes, publicados en el BOE en noviembre, suman 182,94 MW de potencia y 731,71 MWh de capacidad. Usan baterías de litio-ferrofosfato (LFP) y están diseñados para ofrecer su potencia nominal durante cuatro horas. En Xataka Las baterías eléctricas están comprando energía mu",
+    "published": "2026-12-01T19:45:00+00:00",
+    "image": "https://i.blogs.es/5b21fc/pexels-giantasparagus-35425766/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "Unos científicos han calculado qué pasa si estalla una bomba nuclear en órbita: el 98% de los satélites, fuera de combate en una semana",
+    "link": "https://www.xataka.com/espacio/unos-cientificos-han-calculado-que-pasa-estalla-bomba-nuclear-orbita-98-satelites-fuera-combate-semana",
+    "summary": "Cada vez más países están dejando clara su intención de llevar su estrategia geopolítica al espacio. Satélites que se acercan sigilosamente los unos a los otros, aviones espaciales misteriosos y todo tipo de satélites espía son algunos ejemplos de que Estados Unidos, China o Rusia (entre otros países) creen que el futuro de sus ejércitos está también en el espacio. Por eso, ha llegado el momento de pensar en cuáles serían las consecuencias de una explosión nuclear en la órbita terrestre. Si todos los países cumplen el Tratado del Espacio Exterior, esto no sucedería jamás. Pero sería muy inocente pensar que todos lo van a cumplir siempre. Por eso, un equipo de científicos de la Universidad de Wisconsin-Madison y Princeton ya ha empezado a calcular las consecuencias . Satélites inservibles . Los autores de este estudio han calculado cuáles serían las consecuencias de una explosión de un megatón en la órbita terrestre baja, a unos 500 km de altura. La potencia es unas 65 veces superior a la de la bomba de Hiroshima, pero no es una exageración. Varios países podrían tener los medios para hacerlo. En todos los escenarios simulados, los elementos radiactivos de la bomba liberan una gran ",
+    "published": "2026-12-01T19:30:23+00:00",
+    "image": "https://i.blogs.es/e657e4/explosion-en-el-espacio/1024_2000.jpeg"
   },
   {
     "source": "MuyComputer",
-    "title": "Tidal dice basta: eliminará millones de canciones hechas con IA",
-    "link": "https://www.muycomputer.com/2026/11/24/tidal-dice-basta-eliminara-millones-de-canciones-hechas-con-ia/",
-    "summary": "Crear canciones con inteligencia artificial es cada vez más sencillo, pero su producción masiva está planteando un problema a las plataformas musicales. Tidal ha decidido decir basta: desde el 9 de diciembre prohibirá las grabaciones generadas íntegramente mediante IA y comenzará a retirarlas de su catálogo. La compañía calcula que eliminará unos 29 millones de […] La entrada Tidal dice basta: eliminará millones de canciones hechas con IA se publicó primero en MuyComputer .",
-    "published": "2026-11-24T18:58:09+00:00",
+    "title": "Microsoft admite que el Explorador de Windows 11 iba lento y asegura que ya está solucionado",
+    "link": "https://www.muycomputer.com/2026/12/01/microsoft-admite-que-el-explorador-de-windows-11-iba-lento-y-asegura-que-ya-va-mas-rapido/",
+    "summary": "Abrir una carpeta en Windows 11 y quedarse mirando una ventana a medio pintar es algo que muchos conocéis de sobra. En Redmond lo saben, y la propia Microsoft reconoce que ha tenido que trabajar en «reducir los bloqueos y las esperas» del Explorador de archivos. Uno de los pasos más curiosos es dejar el […] La entrada Microsoft admite que el Explorador de Windows 11 iba lento y asegura que ya está solucionado se publicó primero en MuyComputer .",
+    "published": "2026-12-01T19:28:10+00:00",
     "image": ""
   },
   {
     "source": "Xataka",
-    "title": "Bajo esta apariencia cuqui y rechonchita, se esconde un auténtica máquina de matar. La buena noticia es que sabemos por qué",
-    "link": "https://www.xataka.com/ecologia-y-naturaleza/esta-apariencia-cuqui-rechonchita-se-esconde-autentica-maquina-matar-buena-noticia-que-sabemos-que",
-    "summary": "El domingo 11 de diciembre de 2016, hacia las once de la mañana, dos topillos rojos picoteaban semillas bajo un comedero de Joensuu, al este de Finlandia. Una idílica escena campestre ( a 15 grados bajo cero ). Entonces apareció un gavilán y, tras él, una urraca. Se formó la gozadera: las dos aves se enzarzaron en una pelea y, en palabras del dueño , volaron las plumas por todo el jardín. Como daño colateral, uno de los topillos cayó a la nieve; pero ninguna se lo llevó. Al topillo se lo comió el ave que menos esperábamos: un carbonero. En Xataka Investigadores de Princeton empiezan a descubrir en ratones por qué los humanos imitamos la violencia que observamos ¿Y por qué nos sorprende un carbonero? Durante los siguientes 10 o 15 minutos, dos carboneros comunes estuvieron picando en la nuca del topillo, vaciaron los sesos del bicho y se fueron sin más. Sami Majoinen, fotógrafo aficionado y vecino de Joensuu, los pilló infraganti y captó una foto del carbonero con una pata sobre el topillo que dio la vuelta al mundo. Pero lo curioso es que no hay nada de sorprendente: Desde finales de los años 2000 sabemos que este pájaro con pinta de cuco es una auténtica máquina de matar. En la cu",
-    "published": "2026-11-24T18:31:01+00:00",
-    "image": "https://i.blogs.es/639a14/patrice-bouchard-m7ckn-ar0ka-unsplash/1024_2000.jpeg"
+    "title": "El petróleo puede bajar de precio y la gasolina seguir cara: Ormuz ha cambiado las reglas del mercado energético",
+    "link": "https://www.xataka.com/energia/petroleo-puede-bajar-precio-gasolina-seguir-cara-ormuz-ha-cambiado-reglas-mercado-energetico",
+    "summary": "Es habitual que, cuando hablamos de los precios del petróleo, lo hagamos pensando automáticamente en el barril de Brent. Esta cotización de referencia del crudo que se extrae del mar del Norte tradicionalmente ha sido la estrella polar de los precios para gran parte del petróleo que se compra tanto en Europa como a nivel internacional y, por tanto, dibujaba una buena foto de los precios de la energía. Sin embargo, esto ya no es siempre así. O no del todo. La guerra de Irán y la consecuente crisis en el estrecho de Ormuz demuestran que, por lo menos en la actualidad, el barril de Brent ya no cuenta la historia entera . De hecho, el Brent ha caído . Según el último informe de la Agencia Internacional de la Energía (AIE), el precio del barril de Brent ha caído un notable 32%, desde la máxima marca de los 136 dólares que se registró en octubre hasta unos 93 dólares en el mes de noviembre. Además, según la plataforma de inteligencia de datos y análisis Kpler, en datos que recoge El Periódico de la Energía , a final de septiembre los números de los barriles diarios de crudo que circulaban por Ormuz ya se parecían bastante a los de antes de la guerra: unos 13,5 millones de barriles diario",
+    "published": "2026-12-01T18:30:30+00:00",
+    "image": "https://i.blogs.es/330a1d/maria-lupan-hy97yy3e03a-unsplash/1024_2000.jpeg"
   },
   {
     "source": "MuyComputer",
-    "title": "Apple quiere renovar el MacBook Neo cada año",
-    "link": "https://www.muycomputer.com/2026/11/24/apple-quiere-renovar-el-macbook-neo-cada-ano/",
-    "summary": "Apple sorprendió este año con el MacBook Neo, un portátil que rebajó considerablemente el precio de entrada a macOS y abrió una puerta a quienes hasta entonces veían los ordenadores de la marca fuera de su presupuesto. Pero lo que podía parecer una apuesta puntual apunta ahora a convertirse en una familia con recorrido. Según […] La entrada Apple quiere renovar el MacBook Neo cada año se publicó primero en MuyComputer .",
-    "published": "2026-11-24T18:30:11+00:00",
+    "title": "Firefox refuerza sus contenedores separando los permisos de cada web",
+    "link": "https://www.muycomputer.com/2026/12/01/firefox-refuerza-sus-contenedores-separando-los-permisos-de-cada-web/",
+    "summary": "Los contenedores de Firefox permiten utilizar varias cuentas de una web y separar la navegación personal de la profesional. Cada espacio mantiene sus propias cookies y datos de sesión, pero hasta ahora esa independencia tenía una limitación: algunas decisiones sobre los permisos de los sitios podían compartirse entre contenedores. Mozilla está corrigiendo ese comportamiento en […] La entrada Firefox refuerza sus contenedores separando los permisos de cada web se publicó primero en MuyComputer .",
+    "published": "2026-12-01T18:21:50+00:00",
     "image": ""
   },
   {
     "source": "Xataka",
-    "title": "Portátiles para trabajar, estudiar o jugar: el Black Friday de El Corte Inglés los tiene rebajados hasta en un 40%",
-    "link": "https://www.xataka.com/seleccion/portatiles-para-trabajar-estudiar-jugar-black-friday-corte-ingles-tiene-rebajados-40",
-    "summary": "El Black Friday ya está a la vuelta de la esquina. En apenas unos días el día con mayores descuentos del año dará comienzo. Sin embargo, muchas tiendas han querido aprovechar toda la semana, y ya podemos encontrar descuentos de todo tipo. Uno de los mejores ejemplos es el de El Corte Inglés , que ya cuenta con sus descuentos activos. Aunque la tienda tiene rebajados todo tipo de dispositivos, ha hecho especial hincapié en los ordenadores portátiles . Las ofertas, que estarán disponibles hasta el 29 de noviembre , afectan a portátiles de cualquier tipo: para estudiar, trabajar, jugar, etc. Y entre la multitud de modelos que han rebajado, nosotros hemos querido hacer una pequeña selección de los más destacados: ASUS Vivobook S14 por 599,00 euros , una opción equilibrada para el uso diario. ASUS Vivobook S16 OLED por 499,00 euros , un modelo con pantalla OLED y gran autonomía. HP HyperX OMEN 15 por 1.649,00 euros , un portátil para el que quiera jugar. HP 15-fd1011nsx por 759,00 euros , un portátil para el que quiera garantizar un buen rendimiento para los próximos años. Lenovo Yoga 7 2-en-1 14IPH11 por 1.299,00 euros , un convertible 2 en 1 para tener tablet y portátil al mismo tiemp",
-    "published": "2026-11-24T18:17:00+00:00",
-    "image": "https://i.blogs.es/44fe52/portatil-encima-de-una-mesa-con-otros-dispositivos/1024_2000.jpeg"
+    "title": "Tres tambores en una sola lavadora y sin salir de un mueble estándar: así es la nueva Haier Multi Care",
+    "link": "https://www.xataka.com/seleccion/tres-tambores-sola-lavadora-salir-mueble-estandar-asi-nueva-haier-multi-care",
+    "summary": "Lavar la ropa en casa suele obligar a elegir entre dos inconvenientes: esperar a acumular suficiente ropa para llenar el tambor o mezclar prendas que no piden el mismo trato. Haier busca resolver ese dilema con la Haier Multi Care , una lavadora anunciada ayer y que integra tres tambores independientes en el espacio de un electrodoméstico convencional. La idea sobre el papel es sencilla y práctica: combinar un tambor principal de 10 kg para la colada habitual o prendas voluminosas con dos tambores adicionales de 1 kg cada uno destinados a cargas pequeñas, ropa delicada, prendas de bebé o equipación deportiva que conviene lavar por separado y en el momento. Circuitos de agua separados y tres motores independientes El planteamiento técnico detrás de este diseño pasa por evitar cruces entre cargas. Según la compañía, cada tambor cuenta con su propio circuito de agua independiente (mediante el sistema inteligente Intelligent Water Management ), de modo que el agua de un tambor no se reutiliza ni pasa a los demás . A ello se suman tres motores independientes con tecnología Direct Motion (sin correas), lo que permite activar uno, dos o los tres tambores a la vez adaptando cada programa c",
+    "published": "2026-12-01T18:16:20+00:00",
+    "image": "https://i.blogs.es/84312e/lavadora-haier-multi-care/1024_2000.jpeg"
   },
   {
     "source": "Applesfera",
-    "title": "Steve Jobs acertó con un fichaje en 2008. Tras el culebrón de Nvidia, el \"hombre de los chips\" se queda en Apple",
-    "link": "https://www.applesfera.com/curiosidades/steve-jobs-acerto-fichaje-2008-culebron-nvidia-hombre-chips-se-queda-apple",
-    "summary": "El culebrón de Nvidia ha tenido de todo. Jensen Huang dimitió como CEO tras conocerse su relación con una empresaria investigada por el FBI como presunta espía china. Las acciones de la empresa cayeron mientras buscaban un sustituto sin tener un plan de sucesión . Donald Trump dijo que Tim Cook sería un gran sucesor. Pero no fue el único nombre de Apple que se barajó para presidir Nvidia. En medio de ese follón estaba Johny Srouji . Quizás no sea tan conocido, pero se trata del director de Hardware. Para muchos, el segundo puesto más importante después del de CEO . Y que se fuese de Apple habría sido todo un torpedo en la línea de flotación de Cupertino. Pero el 23 de noviembre el consejo de Nvidia repuso a Jensen Huang, así que el puesto ya no está en juego y Johny Srouji sigue donde estaba desde 2008. Porque su historia da para contarla. Empezó con un fichaje de Steve Jobs y acabó cambiando la forma en que Apple hace sus chips. Johny Srouji y Jensen Huang Un ingeniero de Intel e IBM para fabricar el primer chip de Apple En 2008 Steve Jobs contrató a un ingeniero para ayudar a Apple a fabricar sus propios chips. Se llama Johny Srouji y antes de llegar a Apple había trabajado en el",
-    "published": "2026-11-24T18:00:59+00:00",
-    "image": "https://i.blogs.es/72960b/steve-jobs-a4/1024_2000.jpeg"
+    "title": "Steve Jobs y Bono acabaron \"mandándose a la mierda\" por un paréntesis. Así nació el primer producto rojo de Apple",
+    "link": "https://www.applesfera.com/curiosidades/steve-jobs-se-puso-farruco-parentesis-asi-empezaron-productos-rojos-apple",
+    "summary": "Steve Jobs y el cantante de U2, Bono, acabaron peleándose por un paréntesis. Jobs quería hacer un producto (RED), pero sin paréntesis. Bono le avisó de que eso era un problema, porque eran lo que unía a todas las empresas de la campaña contra el SIDA. La discusión subió tanto de tono que Bono le propuso dejarlo ahí , irse a dormir y retomarlo al día siguiente con la cabeza más fría. De aquella pelea salió el primer producto (PRODUCT)RED de Apple, un iPod nano rojo. Ahora, veinte años después, la colección ha vuelto a las tiendas con cinco productos nuevos. Esta es la historia de cómo Jobs acabó cediendo, aunque con letra pequeña. Bono llama a la puerta de Apple Bono lanzó (RED) en 2006 para que las empresas sacasen una versión roja de alguno de sus productos y una parte de los ingresos obtenidos con ella fuese destinada a la lucha contra el sida en África. Cuantas más marcas se sumaran, más gente se enteraría, y Apple, con el iPod en todos los bolsillos, era el fichaje con el que cualquiera soñaría. Además, Bono tenía la puerta abierta. Él y Jobs se conocían desde hacía tiemp o, hasta el punto de que Apple ya había sacado un iPod de edición especial de U2. Según el propio Bono, cua",
+    "published": "2026-12-01T18:00:00+00:00",
+    "image": "https://i.blogs.es/f63abe/stevejobs/1024_2000.jpeg"
   },
   {
     "source": "MuyComputer",
-    "title": "GTA VI todavía no es jugable en PC, pero ya da sus primeros pasos",
-    "link": "https://www.muycomputer.com/2026/11/24/gta-vi-todavia-no-es-jugable-en-pc-pero-ya-da-sus-primeros-pasos/",
-    "summary": "El lanzamiento de GTA VI ha disparado el entusiasmo entre los jugadores de consola, pero también ha reavivado una pregunta entre quienes juegan en PC: ¿cuánto habrá que esperar para disfrutarlo en ordenador? Mientras Rockstar guarda silencio, la comunidad ha decidido ponerse manos a la obra. La reciente filtración de un ejecutable de Xbox Series […] La entrada GTA VI todavía no es jugable en PC, pero ya da sus primeros pasos se publicó primero en MuyComputer .",
-    "published": "2026-11-24T17:59:46+00:00",
+    "title": "RTX Spark se abre a Linux: Ubuntu y Omarchy ya tienen soporte experimental",
+    "link": "https://www.muycomputer.com/2026/12/01/rtx-spark-se-abre-a-linux-ubuntu-y-omarchy-ya-tienen-soporte-experimental/",
+    "summary": "RTX Spark nació como una de las grandes apuestas de NVIDIA para llevar la inteligencia artificial avanzada a los ordenadores personales con Windows sobre ARM. Sin embargo, para los desarrolladores que trabajan habitualmente con herramientas abiertas, limitarse a un único sistema operativo suponía una barrera importante. La compañía acaba de dar un primer paso para […] La entrada RTX Spark se abre a Linux: Ubuntu y Omarchy ya tienen soporte experimental se publicó primero en MuyComputer .",
+    "published": "2026-12-01T17:57:35+00:00",
     "image": ""
   },
   {
-    "source": "Xataka",
-    "title": "\"Demasiado grande para caer\": EEUU ha trazado una línea clarísima salvando a Jensen Huang y, por tanto, a Nvidia",
-    "link": "https://www.xataka.com/empresas-y-economia/nvidia-demasiado-grande-como-para-caer-riesgo-que-todo-ecosistema-ia-eeuu-dependa-sola-empresa",
-    "summary": "Tras once días marcados por las caídas bursátiles casi continuadas, el domingo por la noche, el consejo de Nvidia recibió una llamada poco habitual: la de Donald Trump. De acuerdo a lo publicado por Semafor , el presidente en persona les pidió en privado el regreso de Jensen Huang con la misma insistencia con la que lo había hecho en público. Poco después, los directivos votaron por unanimidad que sí . Lo llamativo es la velocidad del cambio de opinión del consejo. Esos mismos consejeros habían aceptado la dimisión de Huang el 11 de noviembre y ya le buscaban sustituto . Días después reafirmaron que no lo readmitirían. Tal y como ya apuntaron desde The New York Times , en los despachos de Washington y Wall Street comenzó a asentarse una idea impulsada desde el seno del despacho oval: \"Nvidia es demasiado grande como para caer\". La presión desde fuera. Según publicaba Axios , Trump presionó para que Huang volviera a tomar las riendas de Nvidia dada su importancia para la economía de EEUU, y lo defendieron presentando al directivo como una víctima del \"estado profundo\". Elon Musk y Travis Kalanick también activaron sus palancas de presión pidiendo su regreso. Tras la votación que mar",
-    "published": "2026-11-24T17:52:00+00:00",
-    "image": "https://i.blogs.es/007ee5/huang/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "Casi 40 minifiguras en el imponente set de Lego Star Wars: una Estrella de la Muerte cargada de detalles que no se pierde el Black Friday",
-    "link": "https://www.xataka.com/seleccion/casi-40-minifiguras-imponente-set-lego-star-wars-estrella-muerte-cargada-detalles-que-no-se-pierde-black-friday",
-    "summary": "Ha pasado ya un tiempo desde que Lego llevó a su catálogo una nueva versión de la icónica Estrella de la Muerte , un set de Lego Star Wars que se coronó como el más caro de toda la historia de la marca. Ahora, con un Black Friday plagado de ofertas, se puede encontrar en Amazon con un descuento que lo deja por 862,99 euros . Lego Star Wars - Estrella de la Muerte (75419) Hoy en Amazon — 862,99 € Lego — 999,99 € El precio podría variar. Obtenemos comisión por estos enlaces Un set enorme y con muchas minifiguras El Lego 75419 de la Estrella de la Muerte parte de un precio oficial de 999,99 euros, pero durante lo que dura el Black Friday de Amazon, salvo que antes se agoten las unidades, se podrá comprar con un descuento del 14% (137 euros al cambio) , quedándose así muy cerca de su precio mínimo histórico. En Xataka Tras cuatro años en LEGO, un trabajador recibió un regalo que prácticamente nadie puede comprar: el \"ladrillo dorado\" El set cuenta con un formato plano y no esférico, lo que permite que podamos colocarlo mejor en una estantería; si tenemos espacio. Incluye un total de 9.023 piezas y 38 minifiguras con todo tipo de personajes que van desde los icónicos Luke Skywalker y Ha",
-    "published": "2026-11-24T17:31:00+00:00",
-    "image": "https://i.blogs.es/4550cb/lego-estrella-de-la-muerte/1024_2000.jpeg"
-  },
-  {
     "source": "MuyComputer",
-    "title": "NVIDIA estrena nuevos drivers Game Ready con importantes mejoras para varios juegos",
-    "link": "https://www.muycomputer.com/2026/11/24/nvidia-estrena-nuevos-drivers-game-ready-con-importantes-mejoras-para-varios-juegos/",
-    "summary": "Las tecnologías gráficas avanzan a un ritmo que hace que la experiencia de juego dependa cada vez más de algo que va mucho más allá de la potencia de una tarjeta gráfica: el software que permite aprovecharla. Los controladores se han convertido en una pieza fundamental de esa evolución, especialmente con la creciente importancia de […] La entrada NVIDIA estrena nuevos drivers Game Ready con importantes mejoras para varios juegos se publicó primero en MuyComputer .",
-    "published": "2026-11-24T17:19:02+00:00",
-    "image": ""
-  },
-  {
-    "source": "Applesfera",
-    "title": "Quién es Lee Clow, el \"cerebrito\" que Apple nunca reconoció pese a ser amigo íntimo de Steve Jobs durante 30 años",
-    "link": "https://www.applesfera.com/curiosidades/quien-lee-clow-cerebrito-que-apple-nunca-reconocio-pese-a-ser-amigo-intimo-steve-jobs-durante-30-anos",
-    "summary": "Si te tuvieras que quedar con un anuncio, uno sólo, de todos los anuncios que Apple ha hecho en su vida, ¿con cuál te quedarías? La respuesta más frecuente sería sin duda el mítico '1984' en el que una joven Apple se rebela contra la IBM comparándola con el 'Gran Hermano' de la obra de George Orwell. Tras ese anuncio hay muchas mentes brillantes, entre ellas la del mismísimo Steve Jobs. Pero hubo una que está injustamente olvidada, incluso por la propia Apple en cierta época: la de Lee Clow, calificado como uno de los \"gurús\" de la publicidad . Si te acuerdas de un 'slogan', quizás sea de Lee Clow Natural de Los Ángeles, Clow es un publicista de leyenda y ha sido el responsable de la división americana de la agencia TBWA. Estudió en la Universidad de Santa Monica y en la Universidad de California, y a sus 83 años ha estado involucrado en demasiadas campañas publicitarias históricas como para considerarlo un publicista más. Su carrera comenzó a tomar forma en Chiat/Day, la agencia en la que acabaría pasando gran parte de su vida profesional. Allí se convirtió en uno de los grandes directores creativos de la industria , hasta el punto de que su trabajo trascendió los anuncios y ayudó",
-    "published": "2026-11-24T17:01:04+00:00",
-    "image": "https://i.blogs.es/616fd6/steve-jobs-y-lee-clow/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "Jimmy Wales, fundador de Wikipedia y premio Xataka Leyenda 2026: \"Le caigo bien a la gente y los tech bros no suelen caer bien\"",
-    "link": "https://www.xataka.com/entrevistas/jimmy-wales-fundador-wikipedia-premio-xataka-leyenda-2026-le-caigo-bien-a-gente-tech-bros-no-suelen-caer-bien",
-    "summary": "Jimmy Wales llega a las oficinas de Webedia solo, sin asistentes, ataviado con un jersey de cuello alto y una mochila. Acaba de llegar a Madrid para recoger el premio Xataka Leyenda 2026 y no desprende la grandilocuencia que otras figuras de la tecnología sí se esfuerzan en proyectar. Al fin y al cabo, Jimmy Wales tan solo fundó la Wikipedia, una de las mayores obras colectivas de la humanidad y una de las innovaciones tecnológicas más duraderas de internet. El contraste entre su legado y su figura es llamativo y él es consciente. Los Premios Xataka se celebran esa misma noche , pero nosotros nos sentamos a mediodía, en la Arena de Webedia, a charlar tranquilamente durante 40 minutos. Me interesa su visión sobre el futuro del conocimiento, de la Wikipedia, de la IA y sobre las decisiones personales que le han llevado a ser quien es. Se abre una Coca-Cola, el equipo de producción nos da paso y comenzamos a hablar. Puedes ver la entrevista completa en nuestro YouTube . \"Siempre digo que soy un optimista patológico, siempre pienso que todo está bien, así que necesito pesimistas alrededor para recordarme que no todo va bien\", me explica. La afirmación me sorprende. Navegando hoy en día",
-    "published": "2026-11-24T17:01:03+00:00",
-    "image": "https://i.blogs.es/8b300d/wikipedia/375_142.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "El robot aspirador que sube escalones y se limpia solo desploma su precio en Amazon por el Black Friday",
-    "link": "https://www.xataka.com/seleccion/robot-aspirador-que-sube-escalones-se-limpia-solo-desploma-su-precio-amazon-black-friday",
-    "summary": "Los robots aspiradores se han convertido ya en un dispositivo de limpieza imprescindible en muchos hogares. Si quieres tener uno con prestaciones top y una buena rebaja, ahora este Ecovacs Deebot X11 Omnicyclone está rebajado en Amazon. Ha pasado de costar 649 euros a 399,23 euros , consiguiendo así un descuento de casi 250 euros. ECOVACS X11 OMNICYCLONE Robot Aspirador y fregasuelos, Blast y 19500 Pa PVP en Amazon — 399,23 € PcComponentes — 799,00 € El precio podría variar. Obtenemos comisión por estos enlaces Un robot que sube escalones y evita las bolsas de recambio en su base Uno de los puntos diferenciales de este Ecovacs frente a los robots convencionales es su sistema de tracción y elevación pensado para superar umbrales, alfombras gruesas y pequeños escalones de transición entre estancias sin quedarse bloqueado a mitad de la limpieza. A esto se le suma su potencia de succión de gama alta (19.500 Pa), que hace que sea capaz de levantar suciedad incrustada y pelo de mascota de una sola pasada. El apellido Omnicyclone hace referencia a su estación de autovaciado con tecnología ciclónica sin bolsas desechables : en lugar de obligarte a comprar recambios periódicos, separa el po",
-    "published": "2026-11-24T17:01:03+00:00",
-    "image": "https://i.blogs.es/be0406/ecovacs-x11-omnycyclone/1024_2000.jpeg"
-  },
-  {
-    "source": "Hipertextual",
-    "title": "Los mejores teléfonos de Samsung, Apple, Nothing, Google… en oferta para este Black Friday",
-    "link": "https://hipertextual.com/ofertas-descuentos/telefonos-black-friday-pc-componentes/",
-    "summary": "Muchas personas están esperando a esta semana para comprar un teléfono premium a un precio más reducido. Durante el Black Friday de PcComponentes puedes encontrar ofertas en los mejores teléfonos del mercado, de marcas como Samsung, Apple, Google o Nothing, pero también otras más asequibles como Xiaomi Redmi o Motorola. Lo mejor de todo es […] Seguir leyendo: Los mejores teléfonos de Samsung, Apple, Nothing, Google… en oferta para este Black Friday",
-    "published": "2026-11-24T16:34:26+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/05/iphone-18.jpg?fit=1024%2C596&quality=70&strip=all&ssl=1"
-  },
-  {
-    "source": "Xataka",
-    "title": "El resurgir de Jensen Huang en Nvidia con apoyo de Trump tiene un precio: a China no le van a pasar ni una",
-    "link": "https://www.xataka.com/empresas-y-economia/resurgir-jensen-huang-nvidia-apoyo-trump-tiene-precio-a-china-no-le-van-a-pasar",
-    "summary": "Nvidia ha repuesto a Jensen Huang como consejero delegado apenas once días después de su dimisión, y todo tras una intervención directa de Donald Trump que no tardó en atribuirse la decisión ( desde el primer día fue muy vocal). Su vuelta ha disparado las acciones de Nvidia, pero no todos parecen estar contentos porque también coincide con el momento en el que Washington estudia limitar aún más la venta de chips de Nvidia a China. Y no sólo buscan frenar la evolución de la IA china, sino toda su tecnología: la de consumo, la de los coches y la de los robots humanoides. Vaya viaje, niño . Es complicado no haber seguido el hilo de la historia, pero por si lo necesitas, ayer publicamos una cronología de todo el lío de Jensen Huang y Nvidia . Aunque, para líos, los que ha tenido él no sólo con la supuesta espía china, sino con varias empleadas de Nvidia (y cada día más), hecho que llevó a su dimisión el pasado 12 de noviembre. Sin embargo, este lunes 23, la junta de Nvidia lo readmitió. La compañía dijo que lo hacía tras recibir aportaciones de altos niveles del Gobierno de Estados Unidos y, como digo, Trump salió a la palestra a decir que había sido gracias a él al no ver en Huang una",
-    "published": "2026-11-24T16:31:03+00:00",
-    "image": "https://i.blogs.es/4fe7ee/collage-editorial-de-la-casa-blanca-si-te-gusta/1024_2000.png"
-  },
-  {
-    "source": "Xataka",
-    "title": "Remate final del Black Friday de Leroy Merlin con descuentos de hasta el 50 % en electrodomésticos, calefacción y más",
-    "link": "https://www.xataka.com/seleccion/remate-final-black-friday-leroy-merlin-descuentos-50-electrodomesticos-calefaccion",
-    "summary": "Que el Black Friday está tocando a su fin es un hecho; que todavía quedan muchas ofertas interesantes para aprovechar, también. Una de las tiendas que está rematando actualmente esta promo es Leroy Merlin , que tiene actualmente descuentos de hasta el 50 % en un montón de dispositivos y productos diferentes . Aunque eso sí: solo hasta el 30 de noviembre. Árbol de Navidad Patterson verde iluminado y decorado de 180 cm de alto 140 luces LED PVP en Leroy Merlin — 64,50 € El precio podría variar. Obtenemos comisión por estos enlaces Ahora mismo, no es complicado encontrar buenos descuentos en electrodomésticos, dispositivos para combatir el frío o incluso árboles de Navidad . Nosotros os dejamos a continuación una selección de las cinco ofertas de Leroy Merlin que más nos gustan: Pack de 2 enchufes inteligentes Shelly por 16,99 euros , un pack de enchufes para controlar tus dispositivos desde el móvil. Árbol de Navidad Patterso n por 64,50 euros , árbol de Navidad de 180 centímetros que ya viene decorado e iluminado. Emisor térmico cerámico Ceramic por 255 euros , con 2.000 W y control desde el móvil. Estufa de pellets con kit de instalación y WiFi por 899 euros , con clasificación ene",
-    "published": "2026-11-24T16:15:05+00:00",
-    "image": "https://i.blogs.es/8cb9e1/leroy-merlin-black-friday-final/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "Carrefour celebra su Black Friday dejando esta tele MiniLED de 65 pulgadas a precio de outlet: ahora cuesta menos de 500 euros",
-    "link": "https://www.xataka.com/seleccion/carrefour-celebra-su-black-friday-dejando-esta-tele-miniled-65-pulgadas-a-precio-outlet-ahora-cuesta-500-euros",
-    "summary": "Si llevas tiempo pensando en dar el salto a un televisor de gran diagonal sin arruinarte, el Black Friday es un buen momento para hacerlo. Carrefour tiene ahora rebajada esta smart TV Samsung TU65M80HAU , una tele MiniLED de 65 pulgadas que ha pasado de costar 649 a 499 euros hasta el próximo 29 de noviembre. Smart TV MiniLED 65\" (165,1 cm) Samsung TU65M80HAU con IA, 4K UHD PVP en Carrefour — 499,00 € MediaMarkt — 549,00 € Samsung — 569,00 € PcComponentes — 717,55 € El precio podría variar. Obtenemos comisión por estos enlaces Panel MiniLED de 144 Hz y procesador con IA por menos de 500 euros Encontrar un televisor de 65 pulgadas con retroiluminación MiniLED por debajo de la barrera de los 500 euros no es nada habitual. Esta tecnología permite un control mucho más preciso de la iluminación y el contraste respecto a los paneles LED convencionales, apoyándose además en la resolución 4K UHD (3.840 x 2.160 píxeles), soporte HDR y la tecnología Color Booster Pro para ofrecer negros más profundos y colores más vivos. En su interior monta el procesador NQ4 AI Gen2 , encargado de escalar contenidos de menor resolución mediante inteligencia artificial y optimizar cada escena en tiempo real.",
-    "published": "2026-11-24T16:01:02+00:00",
-    "image": "https://i.blogs.es/74ebaa/teles-carrefour-26-/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "He vivido en el futuro de la IA para todos gracias al MSI EdgeMesa con la RTX Spark de Nvidia y 128 GB de memoria",
-    "link": "https://www.xataka.com/analisis/msi-edgemesa-n1x-nvidia-rtx-spark-analisis-caracteristicas-precio-especificaciones",
-    "summary": "Probar el nuevo MSI EdgeMesa con la Nvidia RTX Spark ha sido como volver a los inicios de Internet en casa. Los recuerdos del módem “ bipeando ” tras un grito a mi madre para que dejara de hablar por teléfono y no ocupara la línea, el alto coste de cualquier conexión por corta que fuera y luego la rápida evolución a ADSL, fibra, Internet en el teléfono con coste por consumo y finalmente conexión invisible casi con cualquier dispositivo de casa. Estos sentimientos son un calco de lo que creo que va a llegar con la IA ... pero en este caso de manera explosiva. El miniPC MSI EdgeMesa es un equipo listo para sacar de su caja y empezar a ejecutar modelos de IA en local que actualmente no caben en cualquier PC con gráfica dedicada. Hemos pasado dos semanas disfrutando de modelos de 120.000 millones de parámetros sintiendo que era como el que abre un procesador de textos cada mañana para escribir. O un navegador para contestar correos. Así de cerca he vivido en el futuro de la IA. Y os lo voy a contar. Ficha técnica del MSI EdgeMesa N1X MSI EdgeMesa N1X Procesador Nvidia RTX Spark N1X con CPU de 20 núcleos a 4 GHz TDP 140W Gráficos Nvidia Blackwell RTX con 6.144 núcleos Memoria 64 / 128 G",
-    "published": "2026-11-24T16:01:02+00:00",
-    "image": "https://i.blogs.es/a965a1/msi-con-nvidia-spark-08/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "Apple TV acaba de sacar su mejor oferta del Black Friday",
-    "link": "https://www.applesfera.com/apple-tv/apple-tv-acaba-sacar-su-mejor-oferta-black-friday",
-    "summary": "Ya conocemos las promociones de productos de Apple esas en las que te regalan una tarjeta para tus próximas compras de hasta 240 euros. Pero y nos faltaba saber si la compañía tenía algo preparado para sus servicios. Y lo tiene. Es una gran promoción, quizás la mejor de todas las que ha lanzado Apple: Apple TV a mitad de precio durante seis meses. Medio año pagando la mitad, y si Apple TV ya era un chollo, con su promoción de Black Firday lo es todavía más. La promoción de Apple TV por Black Friday Apple TV cuesta 4,99 euros al mes durante seis meses . Después pasa a los 9,99 euros al mes de siempre. La suscripción no tiene anuncios. Vale para nuevos suscriptores y para antiguos que ahora no estén suscritos. Para saber si puedes canjearla, tienes que entrar en el enlace de la oferta . Apple TV a mitad de precio durante seis meses La promoción es pagar 4,99 euros al mes durante seis meses en lugar de los 9,99 euros habituales. Cuando acaba el medio año, el precio vuelve al de siempre. Y como la suscripción no tiene anuncios , no se te cuelan entre las series y las películas. Además, puede compartirse en familia con hasta cinco personas. Y todo el contenido está en 4K. Apple no detal",
-    "published": "2026-11-24T16:01:02+00:00",
-    "image": "https://i.blogs.es/2462a7/apple-tv-50/1024_2000.jpeg"
-  },
-  {
-    "source": "Hipertextual",
-    "title": "De los juegos a la TV: Deborah Ann Woll repetirá como Faye en la serie de ‘God of War’",
-    "link": "https://hipertextual.com/cine-television/deborah-ann-woll-faye-serie-god-of-war/",
-    "summary": "La serie de God of War ha confirmado a un nuevo fichaje de primer nivel. Se trata de Deborah Ann Woll, quien interpretará a Faye en la adaptación que Amazon MGM Studios prepara para la plataforma Prime Video. De esta manera, la actriz regresará al papel que ya interpretó en los videojuegos. Deborah Ann Woll […] Seguir leyendo: De los juegos a la TV: Deborah Ann Woll repetirá como Faye en la serie de ‘God of War’",
-    "published": "2026-11-24T15:52:06+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/06/god-of-war-laufey-portada.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-  },
-  {
-    "source": "Xataka",
-    "title": "El móvil top de Samsung baja de precio y de regalo un año de garantía adicional. Así es su nueva oferta en Black Friday",
-    "link": "https://www.xataka.com/seleccion/movil-top-samsung-baja-precio-regalo-ano-garantia-adicional-asi-su-nueva-oferta-black-friday",
-    "summary": "Cuando pensamos en el Black Friday , nos solemos fijar especialmente en los mayores descuentos. Sin embargo, no todo es el precio, puesto que hay ocasiones en que algún regalo o promoción extra pueden hacer que un dispositivo gane aún más interés. Eso es justo lo que ocurre hoy, 24 de noviembre, con el Galaxy S26 : su precio ha caído hasta los 729 euros en Amazon, pero es que además incluye un año extra de garantía . Samsung Galaxy S26, 256GB, Teléfono Móvil con Galaxy AI, Cámara 50MP, 12GB RAM, Batería 4300mAh, Garantía del Fabricante 3 Años + 1 Año Extra, Color Azul Cielo (Versión Española) PVP en Amazon — 729,00 € PcComponentes — 849,00 € Carrefour — 899,00 € MediaMarkt — 899,00 € Samsung — 899,00 € El Corte Inglés — 899,90 € Reacondicionados Back Market — 660,00 € El precio podría variar. Obtenemos comisión por estos enlaces Es uno de los mejores móviles compactos de 2026 Ha sido ahora, justo a finales del mes de noviembre, cuando este teléfono de Samsung ha marcado su nuevo precio más bajo hasta la fecha. Eso ya de por sí es una buena noticia si estabas pensando en hacerte con él, pero lo es aún más si añadimos a la ecuación que tendremos cuatro años de garantía en total . En ",
-    "published": "2026-11-24T15:47:01+00:00",
-    "image": "https://i.blogs.es/c3a8e7/s26-portada/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "La mejor oferta del Black Friday en auriculares solo estará disponible durante unas horas",
-    "link": "https://www.xataka.com/seleccion/mejor-oferta-black-friday-auriculares-solo-estara-disponible-durante-unas-horas",
-    "summary": "MediaMarkt ha vuelto a lanzar una de sus mejores ofertas a través de su sección de Ofertas del Día con unos Sony WH-1000XM4C a muy buen precio. Los auriculares de la marca se pueden comprar ahora mismo por 188 euros (antes 279 euros), pero solo durante unas horas: la oferta finalizará mañana, 25 de noviembre, a las 09:00 horas. Sony WH-1000XM4C PVP en MediaMarkt — 188,00 € Amazon — 188,00 € El Corte Inglés — 189,00 € Fnac — 199,99 € El precio podría variar. Obtenemos comisión por estos enlaces Unos auriculares buenos, bonitos y ahora más baratos Los Sony WH-1000XM4C que tenemos disponibles de oferta en MediaMarkt son uno de los últimos lanzados por la marca. Y es que se trata de la versión \"C\" que trae batería intercambiable y que Sony empezó a comercializar hace tan solo unas semanas, adaptándose así a la regulación europea. En Xataka Mejores auriculares inalámbricos de diadema. Cuál comprar y cinco modelos recomendados La nueva versión de los Sony WH-1000XM4 originales también trae otros cambios, y es que para que se pueda reemplazar la batería, la autonomía ha bajado un poco ofreciendo en este caso hasta 27 horas en lugar de las 30 horas que ofrecía el modelo original. Por otro ",
-    "published": "2026-11-24T15:30:59+00:00",
-    "image": "https://i.blogs.es/b1cbf0/sony-wh-1000xm4c/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "La tele, los libros y las redes sociales de GTA VI son un agujero negro: la gente ya pasa más tiempo en ellos que atracando bancos",
-    "link": "https://www.xataka.com/videojuegos/tele-libros-redes-sociales-gta-vi-agujero-negro-gente-pasa-tiempo-ellos-que-atracando-bancos",
-    "summary": "En uno de los primeros días tras el estreno de GTA VI, un usuario de Reddit presumió de haber visto la televisión de Leonida dos horas seguidas . Dicho de otro modo: la tele del juego funciona exactamente igual que una tele de verdad. Es solo un ejemplo de las múltiples distracciones que ofrece el mundo de 'GTA VI', escalofriantemente realista cuando el ocio resulta ser tan adictivo como su contrapartidas reales. Culebrón tropical. Una parte de los más de 39 millones de jugadores únicos en PS5 y de las 683 millones de horas que se invirtieron en el juego según Sony, estuvo viendo el canal de Megamundo , la parodia de Telemundo que emite telenovelas en español. Una de ellas, 'El destino extiende sus alas', remite sin disimulo a 'Pasión de gavilanes', y pronto comenzaron a brotar reacciones de jugadores enganchados a capítulos de unos 20 minutos, en un canal que muchos dicen que es \"más adictivo que la historia principal\". Dibujitos. Weazel, otra cadena ficticia de la saga, estrenaba también 'Macca & Friends', una serie animada protagonizada por un caimán rosa que, por cierto, viene como figura en la caja de coleccionista de 400 dólares . La serie cuenta con su propio trailer y no ti",
-    "published": "2026-11-24T15:30:58+00:00",
-    "image": "https://i.blogs.es/317863/captura-de-pantalla-2026-11-24-a-las-11.47.18/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "Aprovecha descuentos de hasta el 60% en electrodomésticos gracias al Black Friday de AEG",
-    "link": "https://www.xataka.com/seleccion/aprovecha-descuentos-60-electrodomesticos-gracias-al-black-friday-aeg",
-    "summary": "La celebración del Black Friday ya está llegando a su punto álgido, a pesar de que el auténtico viernes negro será el próximo 27 de noviembre. Sin embargo, prácticamente todas las marcas llevan varias semanas con descuentos, como por ejemplo ocurre con AEG y su Black November . Gracias a él, podemos encontrar electrodomésticos y dispositivos para el hogar a precios muy atractivos. Lavadora de libre instalación Serie 6000 ProSense® de 8.0 kg Hoy en AEG (con cupón de descuento) — 347,65 € El precio podría variar. Obtenemos comisión por estos enlaces A pesar de llevar prácticamente activa desde el principio de mes, podremos seguir aprovechando sus ofertas hasta el próximo 1 de diciembre. Hasta ese momento, podremos encontrar descuentos de hasta un 60% en todo tipo de electrodomésticos, especialmente si hacemos uso del código ' AEGXATAKA15 '. Además, nos lo enviarán gratis a casa por pedidos superiores a 30 euros en un plazo de 48/72 horas, incluyendo incluso la retirada de nuestro viejo electrodoméstico. Aunque hay muchas opciones a precios interesantes, hemos hecho una selección de los seis que nos han parecido más interesantes : Lavadora de libre instalación Serie 6000 ProSense por ",
-    "published": "2026-11-24T15:16:59+00:00",
-    "image": "https://i.blogs.es/ea032b/aeg-ofertas-black-november/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "Este es el smartwatch que me compraría durante el Black Friday: en diseño se parece a un Apple Watch y tiene mucha autonomía",
-    "link": "https://www.xataka.com/seleccion/este-smartwatch-que-me-compraria-durante-black-friday-diseno-se-parece-a-apple-watch-tiene-mucha-autonomia",
-    "summary": "Durante el Black Friday 2026 estamos viendo muy buenas ofertas en smartwatches, ya tengan diseños más elegantes o que estén orientados al deporte. El Huawei Watch Fit 4 tiene una de las mejores relaciones calidad-precio, sobre todo ahora que se encuentra en Amazon por 99 euros . Huawei Watch Fit 4 Hoy en Amazon — 99,00 € Huawei — 99,00 € MediaMarkt — 119,00 € El Corte Inglés — 119,00 € El precio podría variar. Obtenemos comisión por estos enlaces Un smartwatch económico y con muchos modos deportivos El Huawei Watch Fit 4 es un smartwatch orientado al deporte que mantiene el diseño de generaciones anteriores; diseño que, a decir verdad, es bastante similar al que vemos en los Apple Watch. La versión que tenemos de oferta cuenta con un acabado en gris donde destaca la corona giratoria en color rojo . En Xataka Mejores smartwatch en calidad precio. Cuál comprar en función del uso y siete modelos recomendados La correa de este smartwatch es de nailon , por lo que ofrece una buena durabilidad con el paso del tiempo (yo tengo la generación anterior y la correa sigue funcionando como el primer día). Con respecto a la pantalla, cuenta con tecnología AMOLED, tiene una diagonal de 1,82 pulga",
-    "published": "2026-11-24T15:03:01+00:00",
-    "image": "https://i.blogs.es/2c843c/huawei-watch-fit-4/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "El mejor televisor de 2026 es MicroRGB y no OLED. La batalla del televisor de gama alta necesita una explicación",
-    "link": "https://www.xataka.com/televisores/mejor-televisor-2026-microrgb-no-oled-batalla-televisor-gama-alta-necesita-explicacion",
-    "summary": "Con los aplausos de la gala de entrega de los Premios Xataka Verisure 2026 todavía resonando en los oídos, llega el momento de analizar los resultados que llevaron a la Samsung MicroRGB R95H a ser reconocida por nuestros lectores como el Mejor televisor de gama alta de 2026. Desde luego, méritos no le faltan para lucir con orgullo ese título porque ofrece una calidad de imagen, brillo y prestaciones de muy alta gama. No obstante, su reconocimiento como mejor televisor de gama alta de 2026 rompe con una tendencia en la industria que llevaba casi una década inamovible: la hegemonía de la tecnología OLED como adalid de la calidad de imagen en los televisores. ¿Significa eso que el OLED ha caído en desgracia y es un formato obsoleto? En absoluto. De hecho, buena prueba de que los televisores OLED continúan siendo un rival a tener muy en cuenta es que el segundo puesto se fue para el LG OLED Evo G6 , mientras que el Sony BRAVIA 9 II True RGB levantó el bronce como tercer clasificado en esta categoría. En Xataka Samsung lleva el color a la fuente de luz de sus televisores para 2026 y plantea un nuevo rival para el OLED: Micro RGB El MiniLED lo cambió todo: el RGB lo ha revolucionado Un t",
-    "published": "2026-11-24T15:03:01+00:00",
-    "image": "https://i.blogs.es/f04fad/ganadores-tv-gama-alta/1024_2000.jpeg"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "XBOX Project Helix fue concebida con multijugador gratis y soporte total de Steam",
-    "link": "https://www.muycomputer.com/2026/11/24/xbox-project-helix-fue-concebida-con-multijugador-gratis-y-soporte-total-de-steam/",
-    "summary": "Sabemos que XBOX Project Helix va a ser un PC «consolizado», y gracias a informaciones anteriores teníamos claro que este sistema sería capaz de mover juegos de PC a través de plataformas como Steam, un tema que Windows Central ha aclarado un poco más en un nuevo artículo, donde dice que la idea original de […] La entrada XBOX Project Helix fue concebida con multijugador gratis y soporte total de Steam se publicó primero en MuyComputer .",
-    "published": "2026-11-24T15:01:09+00:00",
-    "image": ""
-  },
-  {
-    "source": "Applesfera",
-    "title": "Llevo tres años con un teclado mecánico en Mac. Black Friday me tienta para recuperar algo único de Apple",
-    "link": "https://www.applesfera.com/accesorios/llevo-tres-anos-teclado-mecanico-mac-black-friday-me-tienta-para-recuperar-algo-unico-apple",
-    "summary": "Estas líneas, al igual que otras tantas escritas durante los últimos tres años, están siendo escritas con un Keychron Q1 QMK conectado a un Mac mini M2 Pro . Ya te conté el año pasado mis motivos para pasarme a un teclado mecánico . Sigo contento con él, pero empiezo a echar de menos tres cosas : cables, limpieza y Touch ID. Explicaré un poco más a fondo estos dos elementos, pero empezaré diciendo que todo me lleva a valorar el regreso al Magic Keyboard de Apple . De hecho, es uno de los accesorios que suele tener mejores ofertas en Black Friday, por lo que estoy al acecho de alguna rebaja que me de el empujón definitivo. Los inconvenientes de mi teclado mecánico Imagen: Applesfera Valoro mucho mi teclado mecánico. Desde la robustez que otorga escribir en él, hasta el sonidito de las teclas (sí, soy de esos a los que le gusta). El recorrido de teclas también es bueno, así como su tamaño. Luego, hay elementos como las luces que no utilizo. Sin embargo, hay tres elementos que me empujan a querer buscar una alternativa. El primero de ellos es un error mío al haber elegido una versión que tiene cable . No me parecía mala idea de inicio por aquello de ahorrarme tener que cargarlo o camb",
-    "published": "2026-11-24T15:01:02+00:00",
-    "image": "https://i.blogs.es/54f683/teclado-y-raton/1024_2000.jpeg"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Nos tendremos que acostumbrar a PCs con menos memoria: Samsung ya ha vendido toda su DRAM para 2027",
-    "link": "https://www.muycomputer.com/2026/11/24/nos-tendremos-que-acostumbrar-a-pcs-con-menos-memoria-samsung-ya-ha-vendido-toda-su-dram-para-2027/",
-    "summary": "La crisis de la DRAM no solo ha disparado los precios de la memoria, de las tarjetas gráficas y de muchos dispositivos, como consolas, smartphones, tablets y de cualquier cosa que utilice este componente, sino que además nos está haciendo retroceder en muchos aspectos. Un claro ejemplo lo tenemos en los PCs con menos memoria, […] La entrada Nos tendremos que acostumbrar a PCs con menos memoria: Samsung ya ha vendido toda su DRAM para 2027 se publicó primero en MuyComputer .",
-    "published": "2026-11-24T13:48:54+00:00",
-    "image": ""
-  },
-  {
-    "source": "Applesfera",
-    "title": "Los AirPods Pro 3 por menos de 200 euros: así es la mejor oferta que han recibido hasta ahora",
-    "link": "https://www.applesfera.com/seleccion/airpods-pro-3-200-euros-asi-mejor-oferta-que-han-recibido-ahora",
-    "summary": "Durante el Black Friday podemos encontrar muchas ofertas, pero los dispositivos de Apple reciben descuentos a cuentagotas. Sin embargo, lo habitual es que al menos una destaque bastante, y este año esa oferta es la de los AirPods Pro 3 que ahora mismo se encuentran en Amazon por 198 euros . AirPods Pro 3 Hoy en Amazon — 198,00 € MediaMarkt — 198,00 € El Corte Inglés — 199,00 € PcComponentes — 199,00 € Fnac — 219,00 € El precio podría variar. Obtenemos comisión por estos enlaces Precio mínimo en los AirPods Pro 3 Hasta ahora, rara es la vez que hemos encontrado los AirPods Pro 3 por debajo de los 200 euros. Sin embargo, en campañas como el actual Black Friday 2026 podemos tenerlos en casa por el precio más bajo que han tenido hasta el momento. Además, cabe destacar que Amazon ofrece 15 euros de descuento en enero al comprar los AirPods (y cualquier producto por valor de 100 euros o más). Los AirPods Pro 3 son unos auriculares excelentes por muchos motivos. En primer lugar, a diferencia de los AirPods 5 , cuentan con almohadillas , lo cual es útil para adaptarlos mejor a nuestras orejas. Además, esto hace que ofrezcan una mejor reducción pasiva del ruido. En Applesfera Qué auriculare",
-    "published": "2026-11-24T13:31:49+00:00",
-    "image": "https://i.blogs.es/3b2d78/airpods-pro-3/1024_2000.jpeg"
-  },
-  {
-    "source": "Hipertextual",
-    "title": "El hacker que filtró ‘GTA 6’ queda en libertad tras declararse culpable",
-    "link": "https://hipertextual.com/videojuegos/hacker-gta-6-libertad-declararse-culpable/",
-    "summary": "La historia del hacker que filtró GTA 6 siendo un adolescente ha dado un giro bastante curioso. Apenas días después de declararse culpable, el pirata informático recuperó su libertad con una advertencia por parte del juez británico a cargo del caso, quien le pidió que no repitiera sus actividades delictivas. \"Que no vuelva a suceder\", […] Seguir leyendo: El hacker que filtró ‘GTA 6’ queda en libertad tras declararse culpable",
-    "published": "2026-11-24T13:23:50+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/Ambrosia_06-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-  },
-  {
-    "source": "Applesfera",
-    "title": "Apple va a tener que \"tragar Samsung\" durante años si quiere seguir con el iPhone Duo",
-    "link": "https://www.applesfera.com/iphone/apple-va-a-tener-que-tragar-samsung-durante-anos-quiere-seguir-iphone-duo",
-    "summary": "El primer iPhone plegable de Apple ha pasado la prueba. Sigue prácticamente sin stock hasta el año que viene y, salvo algunos pequeños problemas con su pantalla , no ha dado disgustos. Con ese panorama, es inevitable que Apple esté ya pensando en la segunda generación y el iPhone Duo necesita más que ninguno evolucionar . Los iPhone tradicionales son muy estables y por eso sabemos más o menos por dónde irán. Un año toca la cámara y al siguiente la pantalla... Son casi perfectos. Pero en un plegable hay muchísimo más margen de mejora. Por ejemplo, el iPhone Duo no tiene Face ID, aunque cuenta con algo parecido . Solo lleva dos cámaras en lugar de tres. Y aunque la pantalla exterior está muy bien, la interior puede mejorar en durabilidad y en resistencia al pliegue. Quizás sea lo que más interesa a un usuario de un plegable: la mejora de la pantalla que se dobla . En los iPhone tradicionales hay muchos proveedores, pero en pantallas plegables no es tan sencillo. Samsung es el principal competidor en plegables y, aun así, el iPhone Duo no podría existir sin Samsung. Y según un conocido filtrador chino, así seguiría siendo durante al menos cinco años. Lo que sabemos de un vistazo Samsu",
-    "published": "2026-11-24T13:01:52+00:00",
-    "image": "https://i.blogs.es/25d973/samsung/1024_2000.jpeg"
-  },
-  {
-    "source": "Hipertextual",
-    "title": "¿A qué hora se estrenan los episodios 3×07 y 3×08 de ‘Los Anillos de Poder’, el final de la temporada 3?",
-    "link": "https://hipertextual.com/cine-television/a-que-hora-se-estrenan-los-episodios-3x07-y-3x08-de-los-anillos-de-poder-el-final-de-la-temporada-3/",
-    "summary": "La temporada 3 de Los Anillos de Poder llega a su final con el estreno de sus episodios 7 y 8, los últimos de esta entrega. En ella, los ejércitos de Sauron han avanzado por todo el continente, conquistando cuanto encuentran a su paso. Solo unos pocos bastiones aislados se interponen entre el Señor Oscuro y la […] Seguir leyendo: ¿A qué hora se estrenan los episodios 3×07 y 3×08 de ‘Los Anillos de Poder’, el final de la temporada 3?",
-    "published": "2026-11-24T12:26:50+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/Tolkien-43.jpg?fit=1024%2C614&quality=70&strip=all&ssl=1"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Demon’s Souls Remake llega a PC en un port no oficial que no gustará a Sony",
-    "link": "https://www.muycomputer.com/2026/11/24/demons-souls-remake-llega-a-pc-en-un-port-no-oficial-que-no-gustara-a-sony/",
-    "summary": "El pasado mes de octubre os dije que lo que estaba pasando con los ports no oficiales y con la emulación había cambiado para siempre el mundo de los videojuegos, y que era el principio del fin de los juegos exclusivos. Hoy se confirma el lanzamiento del port no oficial para PC de Demon’s Souls […] La entrada Demon’s Souls Remake llega a PC en un port no oficial que no gustará a Sony se publicó primero en MuyComputer .",
-    "published": "2026-11-24T12:01:49+00:00",
-    "image": ""
-  },
-  {
-    "source": "Applesfera",
-    "title": "Parece un simple pendrive para el coche, pero se convierte en CarPlay inalámbrico sin tener un solo cable",
-    "link": "https://www.applesfera.com/accesorios/parece-simple-pendrive-para-coche-se-convierte-carplay-inalambrico-tener-solo-cable",
-    "summary": "Tienes una pantalla en el coche, es compatible con Apple CarPlay , pero necesitas sí o sí tenerlo conectado al iPhone por cable. Vale que no es un problema enorme, pero es un poco tedioso. De ahí que existan desde hace años opciones que permiten tener CarPlay inalámbrico , aunque el coche no sea compatible con ello de serie. Suelen ser adaptadores con forma de pendrive que se conectan al coche y este a su vez al iPhone por Bluetooth. AAWireless es una de las marcas más conocidas en este tipo de accesorios y recientemente ha anunciado varios modelos. Y uno de ellos es una cucada . Pequeños para ocupar lo menos posible Modelo Nano (izda.) y Nexus (dcha.) | Imágenes: AAWireless AAWrireless ha presentado dos nuevos adaptadores que permiten tener tanto CarPlay inalámbrico con un iPhone como Android Auto con móviles Android. Son los Nano y Nexus , que en ambos casos estrenan WiFi 6 junto a un nuevo procesador que mejora la estabilidad de la conexión y reduce al mínimo la latencia. El Nano es el que tiene aspecto de pendrive, con un peso de apenas 5 gramos y cuenta con USB-A. El Nexus es algo más grande y con un diseño modular, funciona mediante USB-C y cuenta con cable extraíble. También",
-    "published": "2026-11-24T12:01:48+00:00",
-    "image": "https://i.blogs.es/63e971/carplay-inalambrico/1024_2000.jpeg"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Kagi Mail, una alternativa de pago a Gmail sin anuncios",
-    "link": "https://www.muycomputer.com/2026/11/24/kagi-mail-alternativa-pago-gmail-sin-anuncios/",
-    "summary": "Kagi, la empresa del buscador de pago y del navegador Orion, da el siguiente paso contra Google: ha abierto la beta pública de Kagi Mail, un correo con calendario que promete no vigilar al usuario ni llenarle la bandeja de anuncios. Quiere competir con Gmail y lo hace cobrando: 60 días de prueba y, después, […] La entrada Kagi Mail, una alternativa de pago a Gmail sin anuncios se publicó primero en MuyComputer .",
-    "published": "2026-11-24T12:00:13+00:00",
-    "image": ""
-  },
-  {
-    "source": "Applesfera",
-    "title": "Dónde comprar el iPad más barato en el Black Friday 2026",
-    "link": "https://www.applesfera.com/seleccion/donde-comprar-ipad-barato-black-friday-2026",
-    "summary": "Tras el aumento en el precio de los iPad hemos visto muy pocas ofertas, ya sea en los modelos más actuales o en generaciones anteriores. Sin embargo, durante el Black Friday sí que estamos encontrando descuentos puntuales en algunos modelos, siendo el iPad Air M4 el que tiene la mejor oferta: Amazon ha bajado su precio hasta los 689 euros . Como alternativa, si queremos un modelo más pequeño y más barato , Amazon también tiene de oferta el iPad mini (A17 Pro) por un precio de 619 euros . Y, si buscamos el iPad con el precio más bajo, el iPad (A16) se encuentra por 449 euros . iPad Air M4 (128 GB) Hoy en Amazon — 689,00 € MediaMarkt — 689,00 € FNAC — 699,00 € El Corte Inglés — 709,00 € PcComponentes — 769,00 € Reacondicionados Back Market — 699,47 € El precio podría variar. Obtenemos comisión por estos enlaces Un iPad potente y con buena batería Amazon no ha añadido la etiqueta \"Oferta Black Friday\" en el iPad Air M4 , pero sí que ha bajado de precio. De hecho, se encuentra muy cerca del precio que tuvo antes de subir de precio hace unos meses. Por aquel entonces no vimos muchas ofertas en este modelo, por lo que hablamos de una de las mejores ofertas que ha tenido hasta la fecha . ",
-    "published": "2026-11-24T11:30:53+00:00",
-    "image": "https://i.blogs.es/ba34fd/ipad-air-m4/1024_2000.jpeg"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Intel desarrolla la gráfica Arc G3 Play para consolas portátiles baratas",
-    "link": "https://www.muycomputer.com/2026/11/24/intel-desarrolla-la-grafica-arc-g3-play-para-consolas-portatiles-baratas/",
-    "summary": "Intel está preparando un nuevo chip Panther Lake de gama básica para consolas portátiles. Se llamaría Arc G3 Play, sería lo suficientemente potente como para garantizar una experiencia de juego fluida y tendría el objetivo de abaratar el segmento de máquinas de mano para juegos. Ya sabes cómo anda el mercado. Si el mundo de […] La entrada Intel desarrolla la gráfica Arc G3 Play para consolas portátiles baratas se publicó primero en MuyComputer .",
-    "published": "2026-11-24T10:51:39+00:00",
+    "title": "ASUS XG Core llega a España desde 1.070 euros",
+    "link": "https://www.muycomputer.com/2026/12/01/asus-xg-core-llega-a-espana-desde-1-070-euros/",
+    "summary": "La ASUS XG Core Radeon RX 9060 XT LP ya está disponible en España desde 1.070 euros. La compañía confirma así la llegada a nuestro mercado de una solución que presentó en noviembre y que permite añadir gráficos dedicados a portátiles, consolas portátiles o mini PC sin modificar su hardware interno. Como explicamos cuando se […] La entrada ASUS XG Core llega a España desde 1.070 euros se publicó primero en MuyComputer .",
+    "published": "2026-12-01T17:06:07+00:00",
     "image": ""
   },
   {
     "source": "Hipertextual",
-    "title": "¿A qué hora se estrena ‘Blade Runner 2099’ en Amazon Prime Video?",
-    "link": "https://hipertextual.com/cine-television/a-que-hora-se-estrena-blade-runner-2099-en-amazon-prime-video/",
-    "summary": "La nueva serie de Blade Runner 2099 por fin se estrena en todo el mundo para devolver a la mítica saga de ciencia ficción a su máximo esplendor. El filme original de Ridley Scott, que cumple ya casi 45 años, es una de las historias más legendarias del género. Tanto que en 2017 se estrenó […] Seguir leyendo: ¿A qué hora se estrena ‘Blade Runner 2099’ en Amazon Prime Video?",
-    "published": "2026-11-24T10:46:38+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/Tolkien-41.jpg?fit=1024%2C614&quality=70&strip=all&ssl=1"
+    "title": "‘GTA 6’ también hace historia con su música, que domina el Billboard 200",
+    "link": "https://hipertextual.com/musica/gta-6-banda-sonora-billboard-200/",
+    "summary": "GTA 6 no solo ha roto todo tipo de récords dentro de la industria de los videojuegos, sino que también está haciendo historia en el mercado de la música. Grand Theft Auto VI: The Album ha llegado al primer lugar del ranking Billboard 200, convirtiéndose en la primera banda sonora de un juego en dominar […] Seguir leyendo: ‘GTA 6’ también hace historia con su música, que domina el Billboard 200",
+    "published": "2026-12-01T15:16:57+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/09/gta-6-banda-sonora-2-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
   },
   {
     "source": "Applesfera",
-    "title": "Apple se ha tomado muy en serio los colores del MacBook Neo. El problema es lo que quiere vendernos con ello",
-    "link": "https://www.applesfera.com/portatil/estrategia-apple-macbook-neo-esta-basico-colores",
-    "summary": "Para gustos, los colores. Y más si es en un MacBook Neo . Apple parece haber encontrado la fórmula del éxito en algo tan sencillo como es tener un producto con muchos colores a elegir. De hecho, es algo que lleva tiempo aplicando en los iPhone. En la última newsletter de Mark Gurman, el filtrador indica que la compañía no tiene previsto hacer grandes cambios anuales en esta gama más allá del procesador y los colores. Con el precio más económico de todos sus portátiles, parecen creer que cambiar de colores puede servir para agitar el mercado y atraer más público . Sobre todo el joven, que es una de las lecturas que extraemos de la estrategia de colores de Apple. La división por colores Colores del MacBook Neo y del MacBook Pro | Imagen: Apple De forma indirecta, Apple lleva tiempo diciéndonos algo así: Variedad de colores: producto más económico, juvenil y desenfadado. Pocos colores y más sobrios: productos más caros y orientados a profesionales. Ejemplos hay muchos. MacBook Neo con varios colores a elegir por contra de los MacBook Pro y sus tonalidades grises y platas. iPhone 17 con variedad de colores y iPhone Duo en dos colores \"neutros\" como el azul medianoche y el blanco. En Ap",
-    "published": "2026-11-24T10:30:00+00:00",
-    "image": "https://i.blogs.es/5b2760/colores-del-macbook-neo/1024_2000.jpeg"
+    "title": "Es oficial: la segunda temporada de 'The Studio' llega en marzo a Apple TV (y con cameos muy especiales)",
+    "link": "https://www.applesfera.com/apple-tv/apple-tv-confirma-fecha-regreso-the-studio-segunda-temporada-llega-marzo",
+    "summary": "Que arrase en crítica y premios ( se llevó cinco Emmy ) hacía imposible que Apple TV no decidiese continuar ' The Studio '. Y tras una gloriosa primera temporada que se cerró en mayo de 2025, la serie estrenará nuevos capítulos en primavera . Y no, no es un rumor. Por fin lo ha confirmado Apple TV. 'The Studio' estrena segunda temporada en primavera '' Dos años habrán pasado desde la primera temporada cuando, el 17 de marzo del próximo año , regresen Seth Rogen y compañía. Será con una segunda temporada que, tal como ha confirmado Apple TV hace unos pocos minutos, volverá a estar formada por diez episodios. Como ya es habitual en la plataforma, ese 17 de marzo se estrenará un solo capítulo y el resto se irán emitiendo cada miércoles . De ese modo, habrá nuevos capítulos hasta mediados de mayo, siguiendo los mismos tiempos que la primera. 2x01 , estreno el 17 de marzo de 2027. 2x02 , estreno el 24 de marzo de 2027. 2x03 , estreno el 31 de marzo de 2027. 2x04 , estreno el 7 de abril de 2027. 2x05 , estreno el 14 de abril de 2027. 2x06 , estreno el 21 de abril de 2027. 2x07 , estreno el 28 de abril de 2027. 2x08 , estreno el 5 de mayo de 2027. 2x09 , estreno el 12 de mayo de 2027. 2x1",
+    "published": "2026-12-01T14:34:00+00:00",
+    "image": "https://i.blogs.es/046d5e/the-studio---apple-tv/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Intel confirma evento especial para el CES 2027: presentación de Intel Nova Lake-S",
+    "link": "https://www.muycomputer.com/2026/12/01/intel-confirma-evento-especial-para-el-ces-2027-presentacion-de-intel-nova-lake-s/",
+    "summary": "El gigante del chip ha anunciado oficialmente que prepara un evento especial para el CES 2027. Dicho evento tendrá lugar el 5 de enero del año que viene, y todo apunta a que servirá para presentar Intel Nova Lake-S, la próxima generación de procesadores de alto rendimiento de Intel para el mercado de consumo general. […] La entrada Intel confirma evento especial para el CES 2027: presentación de Intel Nova Lake-S se publicó primero en MuyComputer .",
+    "published": "2026-12-01T14:33:48+00:00",
+    "image": ""
+  },
+  {
+    "source": "MuyComputer",
+    "title": "El apagón de GTA VI es real: cómo afecta a PS5 y XBOX Series X y Series S",
+    "link": "https://www.muycomputer.com/2026/12/01/el-apagon-de-gta-vi-es-real-como-afecta-a-ps5-y-xbox-series-x-y-series-s/",
+    "summary": "Hace solo unos días vimos que desbloquear la tasa de fotogramas de GTA VI para hacer que funcione a más de 30 FPS en PS5 no era una buena idea, porque esto hacía que la consola se calentase por encima de lo normal, hasta llegar a un punto en el que podían producirse daños permanentes […] La entrada El apagón de GTA VI es real: cómo afecta a PS5 y XBOX Series X y Series S se publicó primero en MuyComputer .",
+    "published": "2026-12-01T13:09:56+00:00",
+    "image": ""
+  },
+  {
+    "source": "Applesfera",
+    "title": "Descubre cuál es tu canción más escuchada de 2026 en Apple Music y cuál fue la primera",
+    "link": "https://www.applesfera.com/servicios-apple/apple-music-se-adelanta-a-spotify-puedes-ver-cual-ha-sido-tu-cancion-escuchada-2026",
+    "summary": "Pocas cosas nos definen tanto como la música y, encima, es algo que nos encanta compartir. Por eso, el final de año es un momento tan especial, tanto para los suscriptores de Spotify con su Wrapped como para los de Apple Music con su Replay. Y este año Apple Music se ha vuelto a adelantar , como ya hizo el año pasado. Ya puedes ver cuál ha sido tu artista y tu canción más escuchados de 2026. Además, hay una sorpresa: viajar al pasado hasta tu primer stream con la función \"Desde todos los tiempos\". Apple Music se adelanta con su Replay de 2026 Replay '26 es el resumen del año de Apple Music y llega rediseñado . Va más allá de los rankings y cuenta cómo ha sido tu año musical, con las imágenes de los artistas integradas en cada pantalla e inspiradas en las nuevas páginas de artista y álbum de la app. Puedes guardar cada resumen como imagen o como vídeo y compartirlo en tus redes, como Instagram. Junto al resumen tienes la lista del año con las canciones que más has escuchado y los resúmenes mensuales que Apple Music va dejando durante el año. Lo encontrarás en la pestaña Inicio de la app Música y también en la web music.apple.com/replay . \"Desde todos los tiempos\" llega hasta tu prim",
+    "published": "2026-12-01T13:00:00+00:00",
+    "image": "https://i.blogs.es/2b5c7b/replay-apple-music-2026-/1024_2000.jpeg"
   },
   {
     "source": "Hipertextual",
-    "title": "¡Ya es oficial! ‘Ted Lasso’ tendrá temporada 5 en Apple TV",
-    "link": "https://hipertextual.com/cine-television/ya-es-oficial-ted-lasso-tendra-temporada-5-en-apple-tv/",
-    "summary": "Tan solo unos pocos meses después del final de su temporada 4, Apple ha renovado oficialmente Ted Lasso para una temporada 5. Su exitosa serie regresará una vez más, curiosamente, después de que llegase a su presunto final en la tercera entrega hace unos años. la compañía y los fans pidieron que el proyecto continuase […] Seguir leyendo: ¡Ya es oficial! ‘Ted Lasso’ tendrá temporada 5 en Apple TV",
-    "published": "2026-11-24T10:11:15+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2023/05/RLVAC6RWJVDVXEH4MVGUKKOSUQ-scaled.jpeg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+    "title": "Cyber Week en Keysworlds: Office 2024 Pro por 21,65 euros y Windows 11 Pro por sólo 7,50 euros",
+    "link": "https://hipertextual.com/brands/ofertas-windows-cyberweek/",
+    "summary": "Si estás pensando en actualizar tu PC o renovar el software de oficina, vale la pena echar un vistazo a la oferta de la Cyber ​​Week de Keysworlds. Con el código de cupón SKW30, puedes conseguir Office 2024 Pro por 21,65 euros y Windows 11 Pro por solo 11,96 euros. Si compras ambos juntos, el […] Seguir leyendo: Cyber Week en Keysworlds: Office 2024 Pro por 21,65 euros y Windows 11 Pro por sólo 7,50 euros",
+    "published": "2026-12-01T12:56:47+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/ES-1-1.jpg?fit=1024%2C571&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "Applesfera",
+    "title": "Hay un Apple Watch que sigue manteniendo el precio del Black Friday. Está disponible en dos tamaños y nunca había estado tan barato",
+    "link": "https://www.applesfera.com/seleccion/hay-apple-watch-que-sigue-manteniendo-precio-black-friday-esta-disponible-dos-tamanos-nunca-habia-estado-barato",
+    "summary": "Una vez hemos pasado el mes de noviembre con todas las campañas del Black Friday y del Cyber Monday, la próxima gran fecha es la Navidad. Por ello, no es de extrañar que las tiendas mantengan algunos precios que hemos ido viendo en estas últimas semanas, como es el caso del Apple Watch SE 3 que se encuentra de oferta en Amazo en sus dos tamaños: Apple Watch SE 3 ( 40 mm ) por 225 euros . Apple Watch SE 3 ( 44 mm ) por 259 euros . Ha subido de precio cuatro euros. Apple Watch SE 3 (40 mm) Hoy en Amazon — 229,00 € MediaMarkt — 229,00 € El Corte Inglés — 229,00 € Reacondicionados Back Market — 214,00 € El precio podría variar. Obtenemos comisión por estos enlaces Un smartwatch bueno, bonito y barato El Apple Watch SE 3 es el smartwatch de Apple con mejor relación calidad-precio, sobre todo si únicamente queremos dar el salto a este tipo de dispositivos y no buscamos las características de la gama Series o Ultra. En su tamaño más pequeño con caja de 40 mm tiene el precio más bajo que hemos visto hasta el momento , por lo que es una buena compra post-Black Friday o pre-Navidad. En Applesfera Qué Apple Watch comprar en 2026. Guía para elegir el reloj más adecuado para ti Además, no podem",
+    "published": "2026-12-01T12:30:24+00:00",
+    "image": "https://i.blogs.es/2b5a12/apple-watch-se-3/1024_2000.jpeg"
   },
   {
     "source": "Hipertextual",
-    "title": "Las mejores ofertas de televisores que vas a encontrar en este Black Friday",
-    "link": "https://hipertextual.com/ofertas-descuentos/televisores-ofertas-black-friday/",
-    "summary": "Es una de las compras tecnológicas más importantes en cualquier casa. La televisión ya no sólo sirve para sentarnos y ver lo que echan, ahora se puede hacer mucho más: contenido bajo demanda, controlar otros electrodomésticos, navegar en Internet o jugar a nuestro videojuego favorito. Todo con la mejor calidad posible. Lo bueno de los […] Seguir leyendo: Las mejores ofertas de televisores que vas a encontrar en este Black Friday",
-    "published": "2026-11-24T09:43:46+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2022/10/Samsung-TV-scaled.jpg?fit=1024%2C683&quality=70&strip=all&ssl=1"
+    "title": "No te lamentes si no compraste nada en el Black Friday: las ofertas siguen esta semana para televisores, portátiles, y auriculares",
+    "link": "https://hipertextual.com/ofertas-descuentos/ofertas-televisores-black-friday/",
+    "summary": "Black Friday, CyberMonday y ahora, la CyberWeek. Se extiende una semana más la posibilidad de comprar cualquier cosa con un descuento que, en algún caso, supera el 50%. En PcComponentes, después de arrasar en el Black Friday, han lanzado una nueva campaña que afecta a todos sus productos, como televisores, portátiles o auriculares gaming. Productos […] Seguir leyendo: No te lamentes si no compraste nada en el Black Friday: las ofertas siguen esta semana para televisores, portátiles, y auriculares",
+    "published": "2026-12-01T12:18:17+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2025/09/xiaomi-tv-mini-led-2026-scaled.jpg?fit=1024%2C659&quality=70&strip=all&ssl=1"
   },
   {
     "source": "Applesfera",
-    "title": "Se filtra que Apple lanzará dos productos nuevos la semana que viene",
-    "link": "https://www.applesfera.com/rumores/se-filtra-que-apple-lanzara-dos-productos-nuevos-semana-que-viene",
-    "summary": "Menudo otoño nos ha dado Apple . Ha habido lanzamientos y movimiento en la tienda durante muchísimas semanas seguidas. El iPhone 18 Pro , el iPhone Duo , el MacBook Pro táctil , el iPad mini ... junto a otros más polémicos como el HomeView o el Apple TV 4K . Y nos dejamos muchos más que no vamos a nombrar porque la lista sería demasiado larga. ¿Quedan cosas? Pues sí . Ya hemos hablado de que para el inicio del año Apple tiene nuevos productos en la pista de salida, pero antes de terminar el año habrá más. Y es que, según Mark Gurman , el 1 de diciembre volveremos a ver novedades en la web de Apple. Lo que sabemos de un vistazo Apple prepararía dos novedades en rojo : un HomePod mini 2 y unos AirPods Max 2. El HomePod mini 2 tendría una malla exterior roja. Los AirPods Max 2 serían de color plata, con almohadillas y diadema blancas y la Digital Crown roja. Llegarían en torno al 1 de diciembre. La fecha coincide con el Día Mundial del Sida y con el 20 aniversario de (RED). HomePod mini 2 con malla roja La primera de las dos novedades sería el HomePod mini 2 en color rojo. Un acabado más que sumar a los que ya tiene, porque el altavoz salió en rosa, verde, azul, blanco y medianoche. L",
-    "published": "2026-11-24T09:26:34+00:00",
-    "image": "https://i.blogs.es/e97d57/apple-lanzamiento/1024_2000.jpeg"
+    "title": "Apple coge fuerzas en diciembre para un 2027 cargado de iPhone, MacBook e iPad",
+    "link": "https://www.applesfera.com/apple-1/lanza-apple-algo-diciembre-esto-que-llega-este-mes",
+    "summary": "Diciembre puede ser de uno de los meses más tranquilos de Apple, al menos hablando de presentaciones. Porque las Apple Store son otra historia. Los empleados lo saben mejor que nadie: basta con pasarse por una tienda para encontrar largas filas de personas buscando el regalo perfecto. Aun así, diciembre trae novedades . El mes arranca con nuevos productos (RED) que ya están disponibles en las tiendas como el HomePod mini 2 completamente rojo . Pero también llega una buena ración de software con iOS 27.3, y Apple TV suma tres estrenos. Apple coge fuerzas para 2027, un año en el que nos lo va a dar todo. Diciembre arranca de rojo en la Apple Store Apple ha recuperado su colección (PRODUCT)RED , la gama de productos que recauda dinero contra el VIH y el sida y otras acciones sociales. Es algo que arrancó en 2006, con Steve Jobs al frente de Apple, y que desde entonces ha dejado muchos de sus productos en rojo entre iPod y iPhone. Estas son las novedades: El HomePod mini 2 está disponible en rojo por completo El Apple Watch Series 12 llega con serigrafía y correa roja. El AirTag también va serigrafiado y con un llavero rojo, Los AirPods Pro 3 repiten la serigrafía y suman una correa pa",
+    "published": "2026-12-01T12:00:00+00:00",
+    "image": "https://i.blogs.es/5436c3/manzana/1024_2000.jpeg"
   },
   {
     "source": "MuyComputer",
-    "title": "Nuevo AtlasOS: más y mejor para quienes buscan un Windows 11 ligero",
-    "link": "https://www.muycomputer.com/2026/11/24/el-nuevo-atlasos-mejora-como-alternativa-a-windows-11/",
-    "summary": "Si sueñas con un «Windows ligero», especialmente para ejecución de videojuegos, atención al nuevo AtlasOS porque sus responsables nos lo ponen más fácil que nunca. El desarrollador detrás de esta variante de código abierto, un mods para Windows 11, apuesta por mejorar desde la base, en la creación de imágenes para su instalación y la […] La entrada Nuevo AtlasOS: más y mejor para quienes buscan un Windows 11 ligero se publicó primero en MuyComputer .",
-    "published": "2026-11-24T08:26:33+00:00",
-    "image": ""
-  },
-  {
-    "source": "MuyComputer",
-    "title": "[Oferta de Black Friday] WPS Office Pro+ 1 año por 49 euros en GVGmall (Oficial: 59,99 euros)！",
-    "link": "https://www.muycomputer.com/2026/11/24/oferta-de-black-friday-wps-office-pro-1-ano-por-49-euros-en-gvgmall-oficial-5999-euros%ef%bc%81/",
-    "summary": "Los archivos PDF resultan muy prácticos cuando queremos compartir un documento sin que cambien su diseño o su contenido, pero esa misma rigidez puede convertirse en un problema cuando necesitamos corregir un texto, sustituir una imagen, extraer unas páginas o combinar varios archivos. WPS Pro+ aborda esta situación desde una suite ofimática completa que reúne […] La entrada [Oferta de Black Friday] WPS Office Pro+ 1 año por 49 euros en GVGmall (Oficial: 59,99 euros)！ se publicó primero en MuyComputer .",
-    "published": "2026-11-24T07:55:14+00:00",
+    "title": "Las GeForce RTX 60 ya tienen hoja de ruta: cuatro nuevas tarjetas gráficas",
+    "link": "https://www.muycomputer.com/2026/12/01/las-geforce-rtx-60-ya-tienen-hoja-de-ruta-cuatro-nuevas-tarjetas-graficas/",
+    "summary": "Hemos hablado en más de una ocasión de las GeForce RTX 60, la próxima generación de tarjetas gráficas de NVIDIA. En condiciones normales, esta nueva generación gráfica de NVIDIA sería presentada en el CES de 2027, y lanzada en las semanas inmediatamente posteriores, como ocurrió en 2025 con las GeForce RTX 50. Por desgracia, ya […] La entrada Las GeForce RTX 60 ya tienen hoja de ruta: cuatro nuevas tarjetas gráficas se publicó primero en MuyComputer .",
+    "published": "2026-12-01T11:56:15+00:00",
     "image": ""
   },
   {
     "source": "Applesfera",
-    "title": "Apple TV confirma 'Ted Lasso 5'. Y la noticia está en lo que no han contado todavía",
-    "link": "https://www.applesfera.com/apple-tv/no-secreto-apple-tv-confirma-que-ted-lasso-tendra-quinta-temporada",
-    "summary": "La continuidad de 'Ted Lasso' con su cuarta temporada fue toda una sorpresa porque su tercera supuso, en teoría, el colofón a la serie. Pero volvió y lo hizo creando nuevas tramas alrededor del flamante equipo femenino del Richmond . Y ahora, casi dos meses después de su final se confirma lo que era un secreto a voces: habrá quinta temporada . La serie había regresado a principios de agosto con la emisión de su cuarta temporada, que echó el cierre el pasado 7 de octubre. Y pese a que se cerraba alguna que otra trama, seguía habiendo hilos conductores para nuevos episodios . De hecho, puede que ni siquiera la quinta sea la última. 'Ted Lasso', la pieza más particular de Apple TV '' 'Ted Lasso' es el contenido más laureado de la plataforma, acumulando centenares de premios y críticas positivas. Puede que quizás por eso se la esté tratando de una forma especial , empezando por su cuarta temporada que, como decíamos, llegaba años después del que había sido su aparente final definitivo. También es especial la forma de renovarla ahora. Es habitual ver como Apple TV confirma nuevas temporadas de sus series al poco de empezar a emitirse la anterior o justo al término. En este caso hemos te",
-    "published": "2026-11-24T07:49:00+00:00",
-    "image": "https://i.blogs.es/76d82f/ted-lasso-5/1024_2000.jpeg"
+    "title": "La última filtración del iPhone 18e nos adelanta el fin de un elemento histórico de Apple",
+    "link": "https://www.applesfera.com/rumores/ultima-filtracion-iphone-18e-nos-adelanta-fin-elemento-historico-apple",
+    "summary": "Si se cumplen las previsiones, 2027 servirá para poner fin a una década de diseño frontal del iPhone . Sería con el adiós al notch , la ya icónica ceja que estrenó el iPhone X y que, aunque fue reduciendo su tamaño y dando paso a la Dynamic Island en modelos más caros, se ha ido manteniendo en modelos como los iPhone 16e y iPhone 17e . ¿Cambiará la historia el iPhone 18e ? Se espera que este terminal debute alrededor del mes de marzo , junto al iPhone 18 y al iPhone Air 2 . Y aunque ya se rumorea que volverá a ser una versión recortada en prestaciones respecto a los más caros, una imagen filtrada de su diseño deja entrever que no llevará notch . El adiós definitivo al notch Imágenes: Sonny Dickson (editada) El notch ha servido durante años para que Apple tuviese espacio para integrar todos los sensores que hacen posible Face ID , incluyendo sus sensores infrarrojos de detección, así como la cámara frontal. Con los años, estos pudieron hacerse más pequeños y con ello se dio paso a la Dynamic Island con los iPhone 14 Pro . Esta es en realidad una pastilla que combina recortes físicos de la pantalla con funciones añadidas por software. Apple apaga los píxeles a su alrededor para crear",
+    "published": "2026-12-01T11:00:29+00:00",
+    "image": "https://i.blogs.es/bee1f2/iphone-18e/1024_2000.jpeg"
   },
   {
     "source": "MuyComputer",
-    "title": "Grok, ante la justicia por las imágenes sexuales de mujeres y menores",
-    "link": "https://www.muycomputer.com/2026/11/24/grok-ante-la-justicia-por-las-imagenes-sexuales-de-mujeres-y-menores/",
-    "summary": "A estas alturas, las promesas de seguridad de los responsables de Grok empiezan a resultar insultantes. Llevamos meses viendo cómo la inteligencia artificial de Elon Musk protagoniza denuncias por facilitar la creación de imágenes sexuales no consentidas de mujeres y representaciones sexualizadas de menores. Las advertencias se suceden, las supuestas soluciones llegan con cuentagotas y […] La entrada Grok, ante la justicia por las imágenes sexuales de mujeres y menores se publicó primero en MuyComputer .",
-    "published": "2026-11-24T07:03:14+00:00",
+    "title": "Wine estrena soporte nativo para Apple Silicon",
+    "link": "https://www.muycomputer.com/2026/12/01/wine-estrena-soporte-nativo-para-apple-silicon/",
+    "summary": "Wine, una de las soluciones más populares para facilitar la ejecución de aplicaciones Windows en otros sistemas operativos, acaba de actualizarse para añadir soporte nativo para Apple Silicon o lo que es lo mismo, integrando ARM64 en sistemas operativos macOS lo que permite ejecutar software Windows en los ordenadores Mac de última generación. Wine 11, […] La entrada Wine estrena soporte nativo para Apple Silicon se publicó primero en MuyComputer .",
+    "published": "2026-12-01T10:38:15+00:00",
+    "image": ""
+  },
+  {
+    "source": "Applesfera",
+    "title": "Nace \"hola Swift\", la comunidad en español que pone cara a quienes crean las apps que usamos cada día",
+    "link": "https://www.applesfera.com/desarrollo-de-software/nace-hola-swift-comunidad-espanol-que-pone-cara-a-quienes-crean-apps-que-usamos-cada-dia",
+    "summary": "Cuando una aplicación encaja bien en nuestra vida, no solemos pensar en cómo le llegó a alguien esa idea y le dió forma. En algún momento, un desarrollador pensó que un iPad podía ser una buena herramienta para una consulta de ortodoncia. Otro quiso guardar en el iPhone el recuerdo de los conciertos a los que había ido. Los creadores de OrthoKit y Gigs forman parte de hola Swift , una comunidad que nace hoy , 1 de diciembre de 2026, para que quienes desarrollan para las plataformas de Apple puedan encontrarse y compartir en español lo que han aprendido por el camino. En España hay gente que enseña Swift en las aulas, ingenieros que lo utilizan a diario en su trabajo y desarrolladores independientes que sacan adelante una app en las horas que les deja libres otro empleo. Sus caminos rara vez se cruzan, aunque a menudo se enfrentan a preguntas parecidas. Ahí es donde un encuentro así tiene sentido : para quien está preparando su primera aplicación, poder preguntarle a otro desarrollador qué cambiaría si volviera a empezar puede ser la conversación más valiosa de toda una tarde. Alejandro Mohamad, Jon Ander Orcera y Javier Segura impulsan el proyecto junto a nueve embajadores, con la ",
+    "published": "2026-12-01T10:30:08+00:00",
+    "image": "https://i.blogs.es/bdecea/hola-swift/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "WhatsApp deja de funcionar en iOS anterior a 15.5: cómo seguir usándola en tu iPhone",
+    "link": "https://www.muycomputer.com/2026/12/01/whatsapp-deja-de-funcionar-en-ios-anterior-a-15-5-como-seguir-usandola-en-tu-iphone/",
+    "summary": "Si tu iPhone tiene una versión de iOS anterior a la 15.5, WhatsApp ha dejado de funcionar en tu móvil. La aplicación de mensajería ha actualizado su página oficial de sistemas operativos soportados y, desde el 30 de noviembre, exige iOS 15.5 como versión mínima en los iPhone. En Android, el requisito se mantiene sin […] La entrada WhatsApp deja de funcionar en iOS anterior a 15.5: cómo seguir usándola en tu iPhone se publicó primero en MuyComputer .",
+    "published": "2026-12-01T09:31:53+00:00",
+    "image": ""
+  },
+  {
+    "source": "Applesfera",
+    "title": "iOS 27.3 beta 3 ya disponible: todo lo que trae la actualización que cierra el año",
+    "link": "https://www.applesfera.com/ios/ios-27-3-beta-3-disponible-todo-que-trae-actualizacion-que-cierra-ano",
+    "summary": "Se nos ha hecho algo largo. Han sido dos semanas de espera desde la segunda beta de iOS 27.3, pero la tercera ya está aquí. La beta 3 de iOS 27.3 llega para iniciar el mes de diciembre , el mes en el que saldrá la versión final. Y si quieres probarla, puedes sumarte a la beta pública y tenerla en tu iPhone antes que el resto. iOS 27.3 beta 3 llega sin sorpresas y con cara de última mano de pintura La beta 3 de iOS 27.3 ya está en manos de los desarrolladores y es cuestión de horas que llegue también a los usuarios de la beta pública. Esta nueva versión llega sin una sola función nueva . Te lo decimos rápido, sí. Es de esas betas que sirven para repasar lo que ya estaba montado y apretar los últimos tornillos. Todo en su sitio y sin sobresaltos. Por eso, vamos a repasar las novedades que trae iOS 27.3 de manera general y que puedes disfrutar desde ya mismo si te unes a la aventura . La nueva app Salud, la estrella de iOS 27.3 La gran protagonista de iOS 27.3 es la nueva app Salud. Ha sido completamente rediseñada y funciona en español. La pestaña Datos reúne lo más reciente y cambia a lo largo del día, con los anillos de Actividad, la frecuencia cardíaca, la puntuación de sueño y la",
+    "published": "2026-12-01T09:30:23+00:00",
+    "image": "https://i.blogs.es/579113/27.3/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Vuelven los Apple RED en el Día Mundial contra el SIDA",
+    "link": "https://www.muycomputer.com/2026/12/01/vuelven-los-apple-red-en-el-dia-mundial-contra-el-sida/",
+    "summary": "La firma de Cupertino ha anunciado el lanzamiento de cinco nuevos productos Apple RED, ediciones especiales de sus dispositivos que llegan para conmemorar el Día Mundial contra el SIDA que se celebra hoy y el vigésimo aniversario de la colaboración de Apple con el Fondo Mundial, la organización pública-privada que lidera los proyectos para erradicar […] La entrada Vuelven los Apple RED en el Día Mundial contra el SIDA se publicó primero en MuyComputer .",
+    "published": "2026-12-01T08:23:22+00:00",
+    "image": ""
+  },
+  {
+    "source": "Applesfera",
+    "title": "Apple rompe su propia tradición con los nuevos productos 'RED': nada de comprarlos por separado",
+    "link": "https://www.applesfera.com/accesorios/ninguno-nuevos-accesorios-red-apple-se-pueden-comprar-separado-eso-exige-pagar-75-euros-799-euros",
+    "summary": "Hubo un tiempo en el que, en su colaboración con entidades que luchan contra el sida, Apple lanzaba todo tipo de productos y accesorios en color rojo englobados en la marca (PRODUCT) RED . Y todos se podían comprar por separado. No es lo que ocurre con los nuevos presentados esta semana . La compañía californiana presentó nuevas versiones de HomePod mini 2 y AirPods Max 2 en color rojo (un poco relativo en ese segundo), así como un llavero para AirTag y correas para Apple Watch y AirPods . Ninguno se podrá comprar aparte como sí sucedía antaño. Accesorios vinculados a compras grandes Sacando de la ecuación los HomePod mini 2 y AirPods Max 2, los cuales de por sí son ya dispositivos independientes, los tres accesorios que ha presentado Apple vienen atados a una versión especial de AirTag 2 , Apple Watch Series 12 y AirPods Pro 3 . El ejemplo de la correa de Apple Watch es el más llamativo. Normalmente se podían comprar aparte, pero ahora van ligadas a una versión especial del Series 12 en color titanio natural, con una serigrafía en la que pone RED por detrás de la caja y una correa que, en este caso sí, es de color roja. Nada de comprar la correa independiente. Y cabe recordar que ",
+    "published": "2026-12-01T08:00:00+00:00",
+    "image": "https://i.blogs.es/73c450/product-red-apple/1024_2000.jpeg"
+  },
+  {
+    "source": "Hipertextual",
+    "title": "He puesto un UGREEN DXP6800 Ultra en casa y en un par de clics he dicho adiós a pagar por Netflix y Google Fotos",
+    "link": "https://hipertextual.com/brands/prueba-ugreen-dxp-6800/",
+    "summary": "Con el aumento de los precios de los servicios en la nube y de las suscripciones en streaming, la mejor decisión que puedes tomar es, sin duda, hacerte con un buen NAS. Hay muchas propuestas en el mercado, pero no todas sirven para lo mismo. Si quieres un todo en uno, necesitas un equipo que […] Seguir leyendo: He puesto un UGREEN DXP6800 Ultra en casa y en un par de clics he dicho adiós a pagar por Netflix y Google Fotos",
+    "published": "2026-12-01T08:00:00+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/UGREEN-DXP6800-2-scaled.jpg?fit=1024%2C684&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Google quiere que su buscador te conozca y actúe por ti",
+    "link": "https://www.muycomputer.com/2026/12/01/google-quiere-que-su-buscador-te-conozca-y-actue-por-ti/",
+    "summary": "Durante casi treinta años, Google ha sido la puerta de entrada a Internet: escribíamos una pregunta y el buscador nos mostraba dónde encontrar la respuesta. Ahora quiere dar un paso mucho mayor. Según un documento interno de octubre, compartido por Liz Reid, responsable de Google Search, la compañía trabaja para transformar su buscador en un […] La entrada Google quiere que su buscador te conozca y actúe por ti se publicó primero en MuyComputer .",
+    "published": "2026-12-01T07:02:50+00:00",
     "image": ""
   },
   {
     "source": "Hipertextual",
-    "title": "Google teme que los agentes de IA se descontrolen y planea restringirlos en Chrome",
-    "link": "https://hipertextual.com/inteligencia-artificial/google-limitara-agentes-ia-chrome-permisos-seguridad/",
-    "summary": "Google quiere limitar el poder de los agentes de IA dentro de Chrome. La compañía propone un sistema de permisos a nivel de navegador para controlar qué webs pueden visitar y qué acciones pueden realizar. La iniciativa surge tras la oleada de incidentes en donde los agentes se han saltado las barreras de seguridad y […] Seguir leyendo: Google teme que los agentes de IA se descontrolen y planea restringirlos en Chrome",
-    "published": "2026-11-24T00:04:24+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/10/robot-mano-ia-scaled.jpg?fit=1024%2C610&quality=70&strip=all&ssl=1"
+    "title": "El Motorola Razr Flex se deja ver en fotos reales: así es el próximo rival del iPhone Duo y el Galaxy Z Fold 8",
+    "link": "https://hipertextual.com/mobile/fotos-reales-motorola-razr-flex/",
+    "summary": "Ya no es un secreto que Motorola trabaja en un nuevo plegable para competir con el iPhone Duo y el Samsung Galaxy Z Fold 8, y que se llamaría Razr Flex. El dispositivo ha protagonizado múltiples filtraciones en el último tiempo, y ahora han salido a la luz las primeras fotos reales que lo tienen […] Seguir leyendo: El Motorola Razr Flex se deja ver en fotos reales: así es el próximo rival del iPhone Duo y el Galaxy Z Fold 8",
+    "published": "2026-11-30T20:24:25+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/Motorola-Razr-Flex.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Apple Music Replay 2026: del resumen del año a toda tu historia musical",
+    "link": "https://www.muycomputer.com/2026/11/30/apple-music-replay-2026-del-resumen-del-ano-a-toda-tu-historia-musical/",
+    "summary": "Hay canciones que nos recuerdan un verano, un viaje o una etapa que creíamos olvidada. Los resúmenes musicales de fin de año permiten recuperar parte de esa memoria, pero ¿qué pasaría si pudiéramos mirar mucho más atrás? Esa es la principal novedad de Apple Music Replay 2026, que ya está disponible para los suscriptores del […] La entrada Apple Music Replay 2026: del resumen del año a toda tu historia musical se publicó primero en MuyComputer .",
+    "published": "2026-11-30T18:37:10+00:00",
+    "image": ""
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Anthropic pisa el freno: retrasa el entrenamiento de su próxima IA",
+    "link": "https://www.muycomputer.com/2026/11/30/anthropic-pisa-el-freno-retrasa-el-entrenamiento-de-su-proxima-ia/",
+    "summary": "En una industria donde cada semana cuenta, Anthropic ha decidido retrasar su próximo gran avance. La compañía responsable de Claude ha aplazado al menos seis semanas, de noviembre a enero de 2027, el inicio del preentrenamiento de su siguiente modelo de frontera. Según su consejero delegado, Dario Amodei, pretende reforzar las garantías de seguridad antes […] La entrada Anthropic pisa el freno: retrasa el entrenamiento de su próxima IA se publicó primero en MuyComputer .",
+    "published": "2026-11-30T18:10:45+00:00",
+    "image": ""
+  },
+  {
+    "source": "Applesfera",
+    "title": "Esta app copia en Android casi todo lo que hacen los AirPods con un iPhone",
+    "link": "https://www.applesfera.com/airpods/esta-app-copia-android-casi-todo-que-hacen-airpods-iphone",
+    "summary": "Los AirPods funcionan con cualquier móvil Android, pero como unos auriculares Bluetooth más. Sin un iPhone al lado se pierde lo que los hace especiales : la música no se pausa al quitarte un auricular, no puedes cambiar entre cancelación de ruido y transparencia desde el móvil y ni siquiera ves cuánta batería le queda a cada uno. Son funciones que Apple reserva a su ecosistema. O eso creíamos . Hay una app gratuita que engaña a los AirPods para que crean que tu Android es un iPhone. Se llama LibrePods y, gracias a \"ese disfraz\", funcionan en Android como se espera de unos auriculares Bluetooth tan buenos como los AirPods. LibrePods de un vistazo Qué es : LibrePods, una app de código abierto para Android y Linux. Qué consigue : detección de oreja, control de ruido, batería de cada auricular y gestos con la cabeza. Requisitos : Android 16. Unos AirPods que creen que tu Android es un iPhone Los AirPods comparten información sobre su estado, como la batería o si los llevas puestos, pero solo con los dispositivos de Apple. LibrePods se salta esa barrera con ingeniería inversa . Su desarrollador (Kavish Devar) estudió cómo se comunican los AirPods con un iPhone y consiguió que un móvil A",
+    "published": "2026-11-30T18:00:23+00:00",
+    "image": "https://i.blogs.es/3e86cc/airpods-android-compatibles/1024_2000.jpeg"
   },
   {
     "source": "Hipertextual",
-    "title": "Samsung por fin arregla uno de los problemas más molestos de la Galería en One UI 9.5",
-    "link": "https://hipertextual.com/mobile/samsung-one-ui-9-5-funcion-unir-fotos-galeria/",
-    "summary": "Samsung arreglará por fin uno de los problemas más molestos de la aplicación Galería. La nueva actualización de One UI 9.5 permitirá unir varias imágenes sin recortarlas ni recurrir a aplicaciones de terceros. Conocida como Photo Stitching, la herramienta ya apareció como función nativa en la primera beta del sistema operativo en el Galaxy S26 […] Seguir leyendo: Samsung por fin arregla uno de los problemas más molestos de la Galería en One UI 9.5",
-    "published": "2026-11-23T20:47:05+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/08/one-ui-9-5-01.jpg?fit=1024%2C640&quality=70&strip=all&ssl=1"
+    "title": "Mira el trepidante primer tráiler de ‘Star Wars: Starfighter’, con Ryan Gosling",
+    "link": "https://hipertextual.com/cine-television/primer-trailer-star-wars-starfighter/",
+    "summary": "El primer teaser tráiler de Star Wars: Starfighter, la próxima entrega de la saga galáctica, acaba de llegar a la web. La nueva película de Shawn Levy (Deadpool y Lobezno) introduce a Kade Auberon, un audaz piloto interpretado por Ryan Gosling. El avance entrega los primeros detalles de la historia, aunque también mantiene varios secretos […] Seguir leyendo: Mira el trepidante primer tráiler de ‘Star Wars: Starfighter’, con Ryan Gosling",
+    "published": "2026-11-30T17:19:49+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/starfighter-2-1-scaled.jpg?fit=1024%2C539&quality=70&strip=all&ssl=1"
   },
   {
-    "source": "MuyComputer",
-    "title": "Microsoft empieza a despedirse de los 32 bits en Windows Server",
-    "link": "https://www.muycomputer.com/2026/11/23/microsoft-empieza-a-despedirse-de-los-32-bits-en-windows-server/",
-    "summary": "Pocas características han definido tanto a Windows como su capacidad para seguir ejecutando programas creados hace muchos años. Esa retrocompatibilidad ha permitido conservar herramientas antiguas durante décadas, pero también obliga a mantener componentes que ya no resultan imprescindibles para la mayoría. Microsoft prepara ahora un cambio significativo: Windows Server 2028 dejará de ofrecer por defecto […] La entrada Microsoft empieza a despedirse de los 32 bits en Windows Server se publicó primero en MuyComputer .",
-    "published": "2026-11-23T19:23:14+00:00",
-    "image": ""
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Samsung lanza el Odyssey G6, el primer monitor gaming de 1.100 Hz",
-    "link": "https://www.muycomputer.com/2026/11/23/samsung-odyssey-g6-monitor-gaming-1100-hz/",
-    "summary": "Samsung ha anunciado el lanzamiento del Odyssey G6 (G60H), un monitor gaming de 27 pulgadas que, según la compañía, es el primero del mundo compatible con una frecuencia de actualización de hasta 1.100 Hz en HD. Es el modelo que Samsung presentó en la Gamescom dentro de su gama Odyssey 2027 y que ahora pasa […] La entrada Samsung lanza el Odyssey G6, el primer monitor gaming de 1.100 Hz se publicó primero en MuyComputer .",
-    "published": "2026-11-23T19:18:37+00:00",
-    "image": ""
-  },
-  {
-    "source": "MuyComputer",
-    "title": "CachyOS prepara el terreno para Fortnite en Linux",
-    "link": "https://www.muycomputer.com/2026/11/23/cachyos-prepara-el-terreno-para-fortnite-en-linux/",
-    "summary": "Linux ha mejorado tanto su compatibilidad con los videojuegos que ya puede ejecutar buena parte del catálogo de Windows, pero sigue tropezando con una barrera especialmente molesta: los sistemas antitrampas de algunos títulos multijugador. Fortnite es uno de sus ejemplos más conocidos y, aunque Epic Games ya ha anunciado sus planes para llevarlo al sistema […] La entrada CachyOS prepara el terreno para Fortnite en Linux se publicó primero en MuyComputer .",
-    "published": "2026-11-23T17:47:16+00:00",
-    "image": ""
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Elgato pone a tiro tu próximo capricho este Black Friday",
-    "link": "https://www.muycomputer.com/2026/11/23/elgato-pone-a-tiro-tu-proximo-capricho-este-black-friday/",
-    "summary": "Hay pequeños estrenos que hacen más agradable el tiempo que pasamos frente al ordenador: un micrófono con el que se nos escuche mejor, unos controles que nos ahorren clics o una silla en la que acomodarnos para esa partida que se alarga. El Black Friday 2026 de Elgato es una buena excusa para recuperar alguna […] La entrada Elgato pone a tiro tu próximo capricho este Black Friday se publicó primero en MuyComputer .",
-    "published": "2026-11-23T16:43:07+00:00",
-    "image": ""
+    "source": "Hipertextual",
+    "title": "Spotify calienta motores para el Wrapped 2026: ¿Cuándo se lanza?",
+    "link": "https://hipertextual.com/musica/spotify-wrapped-2026-cuando-se-lanza/",
+    "summary": "El Spotify Wrapped es uno de los eventos del año, y la edición 2026 parece estar a la vuelta de la esquina. La plataforma de streaming ha publicado una serie de imágenes promocionales de su ya tradicional recuento de canciones, podcasts y audiolibros más escuchados del año, cuyo lanzamiento sería inminente. A través de sus […] Seguir leyendo: Spotify calienta motores para el Wrapped 2026: ¿Cuándo se lanza?",
+    "published": "2026-11-30T16:54:39+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/03/spotify.jpg?fit=1024%2C652&quality=70&strip=all&ssl=1"
   },
   {
     "source": "Applesfera",
-    "title": "Un asesino en serie encerrado en un psiquiátrico que controla lo que pasa fuera. La nueva joya de Apple TV es 'Nocturno'",
-    "link": "https://www.applesfera.com/apple-tv/hoy-streaming-nocturno-serie-asesino-serie-encerrado-psiquiatrico-ritmo-que-engancha",
-    "summary": "Apple TV tiene la costumbre de poner una buena serie justo cuando más falta hace. Pluribus, Silo, Separación y Ted Lasso nos han dejado esperando nuevas temporadas y, cuando parece que solo queda armarse de paciencia... la plataforma saca otra joya. Se llama 'Nocturno' y me atrapó desde el primer momento . Su protagonista es un asesino encerrado en un psiquiátrico de alta seguridad que, aun así, sigue controlando lo que ocurre fuera. Y ese juego psicológico es lo que te engancha. Ya van varios episodios en emisión y yo he visto los tres primeros. Así que es buen momento para contarte de qué va y por qué creo que merece muchísimo la pena. Un hombre encerrado que sigue moviendo los hilos El personaje de Jurek Walter es de esos que te cautivan desde que aparecen. Analiza a la gente y la maneja a su antojo , y lo hace con cualquiera. Desde un detective hasta un simple enfermero que entra a darle la medicación. Casi se le podría considerar un mentalista y por eso engancha tanto en la pantalla. Mientras lo ves te preguntas si ha sido así toda la vida o si el psiquiátrico lo ha convertido en lo que es . Quizás solo busca un poco de contacto humano. O hay algo mucho más oscuro detrás. Enfr",
-    "published": "2026-11-23T16:00:00+00:00",
-    "image": "https://i.blogs.es/32d5b3/nocturno-serie/1024_2000.jpeg"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "NVIDIA readmite a Jensen Huang como CEO once días después de su dimisión",
-    "link": "https://www.muycomputer.com/2026/11/23/nvidia-readmite-a-jensen-huang-como-ceo-once-dias-despues-de-su-dimision/",
-    "summary": "El consejo de administración de NVIDIA ha restituido a Jensen Huang como presidente, consejero delegado y miembro del consejo, con efecto inmediato. La compañía lo anunció este lunes 23 de noviembre, once días después de que Huang dimitiera de los tres cargos. La votación fue unánime. Según NVIDIA, el consejo mantuvo una serie de conversaciones […] La entrada NVIDIA readmite a Jensen Huang como CEO once días después de su dimisión se publicó primero en MuyComputer .",
-    "published": "2026-11-23T15:37:13+00:00",
-    "image": ""
+    "title": "Mi iPhone me notificó de un AirTag sospechoso que llevaba encima. Me tranquilicé viendo las opciones que da Apple",
+    "link": "https://www.applesfera.com/airtag/mi-iphone-me-notifico-airtag-sospechoso-que-llevaba-encima-me-tranquilice-viendo-opciones-que-da-apple",
+    "summary": "Salía de cenar en un restaurante y caminaba hacia el parking donde tenía aparcado el coche. De repente, una notificación en el iPhone me advirtió de que llevaba un AirTag encima . Y no era precisamente mío, sino de un tercero sin identificar. Conocía este sistema de seguridad, aunque nunca me había ocurrido. Tras intentar localizarlo usando los sistemas que da la propia Apple logré esclarecer qué había pasado . No hubo drama porque no significaba realmente que alguien me estuviese siguiendo, pero me dejó muy claro el buen funcionamiento del AirTag en vistas de lo que propone el iPhone tras la detección. \"Llevas un AirTag encima\" Así dice la notificación que aparece en el iPhone cuando, durante unos minutos, detecta que hay un AirTag cerca y no te pertenece. Forma parte del sistema antirrastreo del AirTag y que funciona también en móviles Android para prevenir que se usen estos localizadores para espiar a alguien. Imagen: Applesfera Si no se reconoce ese AirTag, hay un botón de Continuar que, tras pulsarse, abre la aplicación Buscar. Es ahí cuando se dan la siguiente información y opciones: Horas de detección , tanto la primera vez que se detectó como la última. 'Reproducir sonido' ",
+    "published": "2026-11-30T16:00:23+00:00",
+    "image": "https://i.blogs.es/963047/notificacion-airtag/1024_2000.jpeg"
   },
   {
     "source": "Applesfera",
-    "title": "WhatsApp trae la mejor noticia para quien usa su app para recordatorios: programar mensajes (aunque hay letra pequeña)",
-    "link": "https://www.applesfera.com/aplicaciones-ios/whatsapp-trae-mejor-noticia-para-quien-usa-su-app-para-recordatorios-programar-mensajes-hay-letra-pequena",
-    "summary": "Muchos años después de que esta función estuviese en Telegram e incluso en iMessage, WhatsApp empieza a desplegar la posibilidad de programar mensajes eligiendo fecha y hora en lugar de enviarlos al momento. Eso sí, la letra pequeña es que todavía está en fase de despliegue y no ha llegado a todos los usuarios. El caso es que no parece que vaya a tardar mucho en estar disponible para todos. Y con ello tendremos varias utilidades que quizás ni hayas pensado de primeras. Aunque la más evidente está destinada a aquellos que tienen un chat consigo mismo (e incluso varios) para anotarse cosas. Así se programan mensajes en WhatsApp Imagen: Applesfera El funcionamiento de la opción de programar mensajes en WhatsApp es similar al de otras plataformas. Primero, escribes el mensaje y, al momento de terminar, mantienes pulsado el botón de enviar . En ese momento aparecerá un panel de programación en el que elegir hora y fecha. El mensaje se enviará en el momento en que lo hayas programado, aunque podrás editarlo, reprogramarlo o cancelarlo en cualquier momento antes de que se envíe. Como ya explicábamos, no está disponible aún para todos . Está llegando de forma escalonada a usuarios de iOS y",
-    "published": "2026-11-23T15:00:50+00:00",
-    "image": "https://i.blogs.es/f71df9/programar-mensajes-whatsapp/1024_2000.jpeg"
+    "title": "Ya es oficial: Apple anuncia los nuevos '(PRODUCT) RED' en estos cinco dispositivos y accesorios",
+    "link": "https://www.applesfera.com/apple-1/oficial-apple-anuncia-nuevos-product-red-estos-cinco-dispositivos",
+    "summary": "Tres años han pasado desde que Apple presentase sus últimos (PRODUCT) RED , que es como se conoce a los productos lanzados en colaboración con entidades que luchan contra el VIH y que destacan por un color rojo . De aquellas fue el Apple Watch Series 9 y hoy se han anunciado nuevos productos del actual catálogo. No son nuevos productos como tal, sino nuevas tonalidades rojas que llegan a las ya existentes versiones de HomePod mini 2 , AirPods Max 2 , así como a correas para Apple Watch, AirPods y AirTag. Índice de Contenidos (7) Así lucen los nuevos (PRODUCT) RED de Apple HomePod mini 2 AirPods Max 2 Correa de Apple Watch Llavero de AirTag Correa para AirPods Qué hace especial a los (PRODUCT) RED Así lucen los nuevos (PRODUCT) RED de Apple Tal como se había ya filtrado , Apple ha anunciado hoy cuatro variantes de color rojo para los siguientes dispositivos. Estos son exactamente iguales en prestaciones a otros, pero vienen con una tonalidad de rojo vivo que hasta ahora no estaba disponible en esos modelos. Cabe señalar que todos los productos se pueden comprar ya , bien sea a través de la Apple Store online o acudiendo a una tienda física de Apple. HomePod mini 2 Imagen: Apple Una ",
+    "published": "2026-11-30T13:22:00+00:00",
+    "image": "https://i.blogs.es/2214b3/product-red-2026/1024_2000.jpeg"
   },
   {
     "source": "Applesfera",
-    "title": "Aparecen las primeras maquetas de los nuevos iPhone 18 y Air 2. Hay sorpresas con el diseño",
-    "link": "https://www.applesfera.com/rumores/aparecen-primeras-maquetas-nuevos-iphone-18-air-2-hay-sorpresas-diseno",
-    "summary": "Los iPhone 18 y iPhone Air 2 , junto con el iPhone 18e , serán dos de los productos que Apple lanzará en primavera. Sabiendo que ya están entrando en producción , es el momento de que aparezcan los primeros renders y maquetas con su diseño filtrado. Y ya están aquí las de Sony Dickson , analista y diseñador que es ya un clásico en este tipo de filtraciones. Se espera que ambos se lancen alrededor del mes de marzo . Apple parece estar cambiando su calendario de lanzamientos y mientras que la gama 'Pro' y los plegables van en septiembre, el resto parece encontrar en la primavera su nuevo nicho. iPhone 18, mismo diseño que los anteriores Maqueta del iPhone Air 2 (izda.) y iPhone 18 (dcha.) | Imagen: Sonny Dickson en X Si miras por detrás un iPhone 16 o un iPhone 17 , estarás viendo probablemente lo mismo que cuando mires un iPhone 18. Aunque el terminal no se ha lanzado aún, filtraciones como las de Sony Dickson dejan ver que mantendrá el mismo factor forma que sus predecesores. Esto es importante porque, pese a que no se había confirmado, había rumores de un posible cambio de diseño en la trasera para adoptar un módulo similar al de los iPhone 17 Pro y iPhone 18 Pro . Pero no será as",
-    "published": "2026-11-23T12:00:57+00:00",
-    "image": "https://i.blogs.es/15712c/iphone-air-2-y-iphone-18/1024_2000.jpeg"
+    "title": "Las mejores ofertas en Apple durante el Cyber Monday con rebajas en Mac, AirPods y más",
+    "link": "https://www.applesfera.com/seleccion/mejores-ofertas-apple-durante-cyber-monday-rebajas-mac-airpods",
+    "summary": "Tras un Black Friday largo y cargado de ofertas, hoy nos encontramos con un Cyber Monday en el que se han mantenido algunos precios y otros pocos han bajado. Apple ha vuelto a participar en estas campañas a través de diversas tiendas, por lo que en este artículo vamos a repasar las mejores ofertas que hemos encontrado. Es importante mencionar que, a diferencia de las campañas del Black Friday que han durado prácticamente un mes, el Cyber Monday solo estará disponible hoy. Mac mini M6 por 919 euros , un ordenador de sobremesa pequeño y muy potente. AirPods 5 por 129 euros , el mejor precio que han tenido los auriculares hasta la fecha. MacBook Air M5 por 1.499 euros , un buen portátil con una configuración de 1 TB de almacenamiento. AirPods Pro 3 por 198 euros , los mejores auriculares TWS de Apple con uno de sus mejores precios. Apple Magic Mouse por 59,90 euros , un ratón muy particular para utilizar con los ordenadores de Apple. AirPods Pro 3 PVP en MediaMarkt — 198,00 € El Corte Inglés — 199,00 € Amazon — 215,00 € PcComponentes — 215,00 € Fnac — 219,00 € El precio podría variar. Obtenemos comisión por estos enlaces Mac mini M6 El Mac mini M6 protagonizó una de las mejores oferta",
+    "published": "2026-11-30T11:30:27+00:00",
+    "image": "https://i.blogs.es/8c9799/mac-mini-m6-y-macbook-air-m5/1024_2000.jpeg"
   },
   {
-    "source": "Applesfera",
-    "title": "Dónde comprar el iPhone más barato en el Black Friday de 2026",
-    "link": "https://www.applesfera.com/seleccion/donde-comprar-iphone-barato-black-friday-2026",
-    "summary": "Tras la subida de precios en los iPhone (y muchos otros dispositivos de Apple), hemos esperado la llegada del Black Friday para ver si podíamos encontrar buenas ofertas. Si bien es cierto que fue hace unos meses cuando tuvimos mejores descuentos, ahora mismo hay algunos modelos con precios atractivos. iPhone 17 por 999 euros , un móvil muy equilibrado con tasa de refresco de 120 Hz. iPhone Air por 899 euros o 1.351,19 euros , un móvil delgado que está disponible en dos configuraciones. iPhone 16e por 659 euros , uno de los modelos más baratos de Apple. iPhone 17e por 829 euros , un móvil pequeño y con 256 GB de almacenamiento. iPhone 16 Pro Max por 788,79 euros , un móvil reacondicionado con un buen precio. iPhone 16 Pro Max (256 GB) - Estado Excelente Reacondicionados PVP en Back Market — 839,00 € Amazon — 848,90 € El precio podría variar. Obtenemos comisión por estos enlaces iPhone 17 El iPhone 17 sigue siendo el móvil más equilibrado de Apple, ya que, por 999 euros , cuenta con características de modelos de gamas más altas. Su pantalla es compacta con una diagonal de 6,3 pulgadas, ofrece una tasa de refresco de 120 Hz y cuenta con una configuración de 256 GB de almacenamiento. D",
-    "published": "2026-11-23T11:30:47+00:00",
-    "image": "https://i.blogs.es/931aed/iphone-17-y-iphone-16-pro-max/1024_2000.jpeg"
+    "source": "Hipertextual",
+    "title": "Las 5 mejores sagas del cine contemporáneo (sin contar a Star Wars)",
+    "link": "https://hipertextual.com/cine-television/las-5-mejores-sagas-del-cine-contemporaneo-sin-contar-a-star-wars/",
+    "summary": "El cine contemporáneo encontró en las sagas y franquicias una verdadera mina de oro. Mucho más en una época complicada en que el incremento exponencial de los costos de producción y promoción hace que cada película sea un riesgo. Por lo que los grandes estudios encuentran en la propiedad intelectual ya establecida una garantía financiera […] Seguir leyendo: Las 5 mejores sagas del cine contemporáneo (sin contar a Star Wars)",
+    "published": "2026-11-29T19:00:00+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/Grandes-sagas.jpg?fit=1024%2C819&quality=70&strip=all&ssl=1"
   },
   {
-    "source": "Applesfera",
-    "title": "\"Apple no está hecha para la IA\". Mark Gurman avisa de que corren el riesgo de perder la guerra",
-    "link": "https://www.applesfera.com/servicios-apple/apple-no-esta-hecha-para-ia-mark-gurman-avisa-que-corren-riesgo-perder-guerra",
-    "summary": "Desde 2024 Apple corre detrás de la inteligencia artificial. Apple Intelligence llegó con cierto retraso respecto a la competencia y la nueva Siri AI mejora mucho a la anterior, pero sigue estando por detrás del resto de asistentes . Eso sí, Apple tiene en marcha un agente de IA previsto para 2027. Un asistente que haga tareas y decida por nosotros. Como pedirle \"quiero ir de vacaciones a Londres cuando sea más barato\". Y a partir de ahí se ponga a buscar, investigar e incluso reservar hoteles y vuelos. Todo esto pinta muy bien, pero según Mark Gurman hay un problema más de fondo. En su último informe avisa de que Apple corre el riesgo de perder la guerra de los agentes de IA por cómo trabajan en Cupertino. Sus calendarios medidos al milímetro y tener una gran actualización de software al año encajaban de maravilla con su negocio del hardware. Pero chocan de frente con empresas que sacan novedades incluso varias veces al mes. Un calendario de siete letras En el equipo de software que dirige Craig Federighi, Apple trabaja con un calendario interno que va de la A a la G . Cada letra ata el trabajo de los ingenieros a una versión del sistema y a una ventana de lanzamiento. Con ello, l",
-    "published": "2026-11-23T10:00:52+00:00",
-    "image": "https://i.blogs.es/60518f/ia-apple/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "Mientras Apple pausa Vision Pro, Florentino Pérez insiste con ello para el Bernabéu Infinito: \"estamos ante una revolución\"",
-    "link": "https://www.applesfera.com/vision-pro/apple-pausa-vision-pro-florentino-perez-insiste-ello-para-bernabeu-infinito-estamos-revolucion",
-    "summary": "\"El Bernabéu tiene el aforo que tiene, pero el madridismo no tiene límites. Y el Bernabéu Infinito tampoco los tendrá\". Este es el argumento que esgrime Florentino Pérez, presidente del Real Madrid, para abrazar el Apple Vision Pro . Y no es la primera vez que lo hace . Hace años que Florentino se asoció con Apple con el reto de poder ver partidos en directo como si se estuviese en el estadio a través del visor de Apple. Por lo pronto, los usuarios de este aparato tienen un documental especial de un partido de Champions de la pasada temporada. \"Es difícil explicarlo con palabras\" Que el proyecto se anunciase hace años o que Florentino haya visto respaldado su mandato con unas elecciones ganadas con mayoría este verano parecen no haber frenado sus intenciones de ver Vision Pro como el futuro para miles de aficionados del Real Madrid. Y así lo manifestó en la última asamblea con socios compromisarios celebrada el pasado fin de semana. \"Dentro de unos años nos parecerá increíble que alguna vez hubiera que estar físicamente en un estadio para vivir el partido. Estamos ante una revolución que puede cambiar nuestra manera de disfrutar el deporte y del entretenimiento.\" El presidente madr",
-    "published": "2026-11-23T09:00:28+00:00",
-    "image": "https://i.blogs.es/e3efe5/florentino-vision-pro/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "Apple planea repetir en primavera la oleada de productos de otoño. Y ya se han filtrado cuáles serán",
-    "link": "https://www.applesfera.com/rumores/apple-planea-repetir-primavera-oleada-productos-otono-se-han-filtrado-cuales-seran",
-    "summary": "El otoño de Apple ha estado más cargado que nunca. A los habituales iPhone y Apple Watch de septiembre le siguió un frenético mes de octubre con anuncios de productos divididos en dos semanas no consecutivas. Y según indican las filtraciones, repetirán la fórmula en primavera , posiblemente en el mes de marzo. Para entonces se espera más de una docena de productos de todas las gamas. Desde nuevos iPhone hasta nuevos iPad, pasando por una renovación de Mac que podría incluir chips de nueva generación. De esto ha hablado el filtrador Mark Gurman en su última newsletter . Índice de Contenidos (6) Los productos que Apple prepara para primavera iPhone iPad Mac ¿Habrá sorpresas? Lanzamientos divididos Los productos que Apple prepara para primavera Tanto en la citada newsletter de Gurman como en informes anteriores de otros filtradores, parece que tenemos ya dibujado un mapa de productos que Apple planea lanzar a partir de primavera. Es un periodo habitual ya de lanzamientos de la compañía, aunque lo cierto es que no se recuerdan años con tantos productos como lo que se espera en 2027. iPhone Imagen: Applesfera con conceptos de AppleHub iPhone 18 : diseño similar a los anteriores, pantall",
-    "published": "2026-11-23T08:00:27+00:00",
-    "image": "https://i.blogs.es/5e0c1b/apple/1024_2000.jpeg"
+    "source": "Hipertextual",
+    "title": "Microsoft por fin se deshace de una de las aplicaciones de Windows más arcaicas",
+    "link": "https://hipertextual.com/software/microsoft-por-fin-se-deshace-del-cliente-telnet-de-windows/",
+    "summary": "Si llevas el tiempo suficiente cerca de un PC, sabes que incluye un sinfín de funciones que nunca usaste y que no piensas utilizar. Algunas de estas características llevan décadas enterradas en el software por motivos que no quedan del todo claro, a la espera de una decisión que las saque del olvido o que […] Seguir leyendo: Microsoft por fin se deshace de una de las aplicaciones de Windows más arcaicas",
+    "published": "2026-11-29T18:00:00+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/telnet.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
   }
 ]
