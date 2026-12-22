@@ -1,5 +1,517 @@
 [
   {
+    "source": "Hipertextual",
+    "title": "Motorola prepara un dispositivo que parece un colgante, pero esconde una cámara y mucha IA",
+    "link": "https://hipertextual.com/inteligencia-artificial/moto-ai-pin-filtracion-camara-4k-inteligencia-artificial/",
+    "summary": "Motorola está trabajando en su propio AI Pin, un dispositivo que se lleva en la ropa y que utiliza una cámara para interpretar lo que ocurre a nuestro alrededor. El fabricante ha decidido entrar a la carrera de los wearables con IA con el Moto AI Pin, un accesorio que nos recuerda a lo que […] Seguir leyendo: Motorola prepara un dispositivo que parece un colgante, pero esconde una cámara y mucha IA",
+    "published": "2026-12-22T19:31:20+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/moto-ai-pin.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Ahora es Windows quien quiere jugar en PlayStation",
+    "link": "https://www.muycomputer.com/2026/12/22/ahora-es-windows-quien-quiere-jugar-en-playstation/",
+    "summary": "Durante años hemos seguido con interés los avances de proyectos como ShadPS4, gracias a los cuales es posible disfrutar en un PC de juegos concebidos originalmente para las consolas de Sony. Sin embargo, la proximidad entre las arquitecturas empleadas por ambos tipos de dispositivos también permite plantear el desafío en sentido contrario: ¿por qué no […] La entrada Ahora es Windows quien quiere jugar en PlayStation se publicó primero en MuyComputer .",
+    "published": "2026-12-22T18:34:28+00:00",
+    "image": ""
+  },
+  {
+    "source": "Hipertextual",
+    "title": "Crean una IA que consume un 96% menos energía gracias a chips inspirados en el cerebro",
+    "link": "https://hipertextual.com/tecnologia/crean-una-ia-que-consume-un-96-menos-energia-gracias-a-chips-inspirados-en-el-cerebro/",
+    "summary": "Un grupo de científicos propuso una nueva arquitectura que podría reducir el consumo energético de la IA. Investigadores de la Universidad de California en Santa Cruz desarrollaron una técnica que permite ejecutar un modelo de lenguaje con el 4% de energía que requiere un modelo convencional. La técnica aprovecha chips neuromórficos inspirados en el funcionamiento […] Seguir leyendo: Crean una IA que consume un 96% menos energía gracias a chips inspirados en el cerebro",
+    "published": "2026-12-22T18:20:00+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/cerebro-humano-ia.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "Xataka",
+    "title": "Me aterra que la IA haya empezado a “enshitificarse”",
+    "link": "https://www.xataka.com/opinion/me-aterra-que-ia-haya-empezado-a-enshitificarse",
+    "summary": "Cuando Anthropic lanzó Claude Opus 5.5 , me flipó muy fuerte. Hacía cosas impresionantes a una velocidad relativamente alta para ser un modelo que piensa tanto, sobre todo comparado con Opus 4.8, cuya verborrea no había por dónde cogerla. No fui el único: a los pocos días, todo el mundo estaba flipando con Opus 5.5 , por encima incluso de Fable 5.1 que, sobre el papel, era el modelo más avanzado de la casa. Tres meses después, siento que la magia se ha ido apagando y siendo algo de pago, habría agradecido algunas explicaciones. Uso Claude prácticamente a diario y lo pago religiosamente mes a mes. En las últimas semanas he notado que cosas que antes me llevaban una instrucción bastante simple, o muy pocas, ahora me llevan mucha iteración. Lo noto especialmente en esos detalles que ya hemos hablado en otros proyectos, o que son casi evidentes. De repente no los ve. A veces se enroca en sí mismo, tarda muchísimo en llegar a una conclusión y a la que llega no siempre es la acertada. Siento que tengo que estar muy encima cuando antes no tenía que estarlo tanto. Y lo noto en sus “vaya, tienes razón” o en los, para mi desgracia, cada vez más frecuentes “es un buen punto”. También en mis “",
+    "published": "2026-12-22T17:45:14+00:00",
+    "image": "https://i.blogs.es/945eb2/xataka-opinion-ia-enshitificarse-robot-vacio/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "La nueva IA de OpenAI detecta y corrige fallos sin acceder al código fuente",
+    "link": "https://www.muycomputer.com/2026/12/22/la-nueva-ia-de-openai-detecta-y-corrige-fallos-sin-acceder-al-codigo-fuente/",
+    "summary": "Para un equipo encargado de garantizar la seguridad de una infraestructura tecnológica, pocas situaciones resultan tan incómodas como descubrir una vulnerabilidad en un componente de software que ha dejado de recibir actualizaciones. Si, además, no se dispone de su código fuente, las posibilidades de intervenir se reducen considerablemente, y recurrir a la ingeniería inversa puede […] La entrada La nueva IA de OpenAI detecta y corrige fallos sin acceder al código fuente se publicó primero en MuyComputer .",
+    "published": "2026-12-22T17:42:18+00:00",
+    "image": ""
+  },
+  {
+    "source": "Applesfera",
+    "title": "Steve Jobs dejó a Wozniak sin Navidad. Gracias a esta decisión ganaron más de 40 millones con un \"simple\" accesorio",
+    "link": "https://www.applesfera.com/curiosidades/steve-jobs-dejo-a-wozniak-navidad-gracias-a-esta-decision-ganaron-40-millones-simple-accesorio",
+    "summary": "Diciembre de 1977. Mientras la mayoría de familias decoraban sus árboles de Navidad y preparaban las cenas, en las oficinas de Apple se vivía un momento crucial. Steve Wozniak miraba fijamente los circuitos esparcidos sobre su mesa de trabajo. El ordenador Apple II tenía un problema que podía costarle el éxito en el mercado: no tenía una unidad de disco. En aquella época, los ordenadores dependían de cintas de casete para almacenar datos. Un método lento y poco fiable que limitaba las capacidades de estas máquinas. Sin embargo, la revolución ya estaba en marcha: Shugart Associates había lanzado en 1976 los discos flexibles de 5¼ pulgadas, una versión reducida de los originales de 8 pulgadas de IBM. La competencia ya estaba adoptando esta tecnología , y Apple no podía quedarse atrás. La decisión de Wozniak que le dejó sin Navidad Durante una tensa reunión en las oficinas de Apple, quedó claro que el Apple II podría no estar listo para el CES de Las Vegas . Fue entonces cuando Wozniak pronunció las palabras que marcarían su destino navideño: se comprometió a crear una controladora de disco en un tiempo récord. \" Trabajé día y noche, durante toda la Navidad y Año Nuevo intentando term",
+    "published": "2026-12-22T17:01:11+00:00",
+    "image": "https://i.blogs.es/0214b3/wozniak/1024_2000.png"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Apple y la publicación que nunca habría querido hacer",
+    "link": "https://www.muycomputer.com/2026/12/22/apple-y-la-publicacion-que-nunca-habria-querido-hacer/",
+    "summary": "Pocas compañías han convertido el cuidado de su imagen corporativa en una parte tan importante de su estrategia como Apple. Cada palabra, cada imagen y cada elemento de sus páginas web parece responder a una decisión cuidadosamente meditada, lo que hace especialmente llamativo lo que podemos encontrar desde el pasado 19 de diciembre en la […] La entrada Apple y la publicación que nunca habría querido hacer se publicó primero en MuyComputer .",
+    "published": "2026-12-22T16:49:06+00:00",
+    "image": ""
+  },
+  {
+    "source": "Xataka",
+    "title": "En Málaga quieren levantar un hotel-rascacielos de 144 metros en pleno puerto. La justicia ha dicho no tan rápido",
+    "link": "https://www.xataka.com/magnet/malaga-hay-quieren-levantar-hotel-rascacielos-140-metros-pleno-puerto-justicia-ha-dicho-no-rapido",
+    "summary": "Aspira a ser un rascacielos de más de 140 metros de altura con un lujoso hotel que reinvente el skyline de Málaga, pero se arriesga a quedarse en un puñado de infografías resultonas. La Torre del Puerto acaba de recibir un severo mazazo en los juzgados de Andalucía, donde desde hace tiempo se dirimía un aspecto fundamental para su viabilidad: decidir si el acuerdo municipal que hace tres años le dio encaje legal en la ciudad es o no válido. Y la respuesta es no . No se trata necesariamente de un punto y final para el proyecto, pero desde luego sí complica su futuro. ¿Qué ha pasado? Que el Tribunal Superior de Justicia de Andalucía (TSJA) acaba de arrojar un jarro de agua fría al proyecto de Torre del Puerto , un ambicioso rascacielos planeado en la costa de Málaga. La Sala de lo Contencioso-Administrativa ha concluido que el acuerdo municipal que en noviembre de 2023 dio luz verde al proyecto no es “conforme a derecho” y por lo tanto queda “nulo” y “sin efecto”. El alto tribunal llega a esa conclusión tras estimar los recursos presentados por la Real Academia de Bellas Artes de San Telmo y la plataforma ‘Defendamos Nuestro Horizonte’. ¿Por qué es importante? Para entenderlo hay que",
+    "published": "2026-12-22T16:31:13+00:00",
+    "image": "https://i.blogs.es/52b4d3/malaga/1024_2000.jpeg"
+  },
+  {
+    "source": "Applesfera",
+    "title": "El día que Tim Cook, ex-CEO de Apple, demostró que no todo vale cuando se trata de ganar dinero",
+    "link": "https://www.applesfera.com/curiosidades/dia-que-tim-cook-ex-ceo-apple-antepuso-etica-compania-inversiones",
+    "summary": "Tim Cook no es de esos hombres que pierden los nervios en público. Pero hubo una vez que, el entonces CEO de Apple, dejó de lado su habitual estilo tran quilo para enfrentarse a un inversor . No a uno cualquiera, sino a uno que cuestionaba las políticas medioambientales de Apple. Algo que, para quien no lo sepa, ha sido una de las bases de la política empresarial de la compañía durante los últimos años del mandato de Cook. Ocurrió en febrero de 2014 y sirvió para dejarnos una de las declaraciones más potentes de Cook al frente de Apple. El ex-CEO defendió que una empresa no debe medir todas sus decisiones en terminos de rentabilidad , lo cual cobra fuerza viendo como, pese a esa filosofía, Cook dejó la dirección de Apple este año con un aumento del 280% de ingresos desde que asumió el mando en 2011. \"No considero el maldito retorno de inversión\" Imagen: Wikimedia Commons Era finales de febrero de 2014 y Apple celebraba su junta anual de accionistas. En la sesión estaba presente Justin Danhof, representante del Centro Nacional de Investigación de Políticas Públicas de Estados Unidos. Se trata de una entidad caracterizada por un pensamiento conservador. La organización había solicita",
+    "published": "2026-12-22T16:31:13+00:00",
+    "image": "https://i.blogs.es/04ba1f/tim-cook/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Google reconoce que la IA resta tráfico a las webs y después borra el artículo",
+    "link": "https://www.muycomputer.com/2026/12/22/google-reconoce-que-la-ia-resta-trafico-a-las-webs-y-despues-borra-el-articulo/",
+    "summary": "Durante décadas, la relación entre Google y quienes publicaban contenidos en Internet se ha sustentado en una suerte de pacto tácito: las páginas web permitían al buscador acceder a sus contenidos y este, a cambio, les proporcionaba visitantes. Un modelo del que ambas partes se beneficiaban y que ha contribuido decisivamente a configurar la web […] La entrada Google reconoce que la IA resta tráfico a las webs y después borra el artículo se publicó primero en MuyComputer .",
+    "published": "2026-12-22T16:14:37+00:00",
+    "image": ""
+  },
+  {
+    "source": "Xataka",
+    "title": "China ya ha encontrado con quién sustituir los chips para IA de Nvidia: Intel",
+    "link": "https://www.xataka.com/robotica-e-ia/china-ha-encontrado-quien-sustituir-chips-para-ia-nvidia-intel",
+    "summary": "Un gigante chino que necesite hoy potencia para IA no mira solo hacia Nvidia , está claro. Pues bien, ByteDance, Alibaba y Tencent habrían comprometido la compra de más de dos millones de chips Crescent Island de Intel, un volumen valorado entre 16.000 y 22.000 millones de dólares que ya venía sonando desde principios de mes. Eso sí, Intel no sustituirá a los Blackwell más potentes, vetados en China sin licencia, pero sí a la RTX Pro 5500 , la tarjeta recortada para cumplir con las normas de exportación cuyos envíos Nvidia frenó la semana pasada. La firma gobernada por Jensen Huang ha cerrado el grifo en el peor momento y su histórica rival ha encontrado una invitación. La jugada . Anunciado originalmente en octubre de 2025 bajo el nombre en clave Crescent Island y presentado oficialmente hace dos meses como Intel GPU D-Series (D270), este chip es el intento más serio de Intel por entrar en el terreno de las GPU para IA y centros de datos , un mercado que hasta hace poco le era ajeno y para el que reforzó su equipo fichando a Eric Demers desde Qualcomm. Así, sus comerciales llevarían semanas ofreciéndolos en reuniones privadas como relevo directo de la RTX Pro 5500, con dos bazas: ",
+    "published": "2026-12-22T15:35:12+00:00",
+    "image": "https://i.blogs.es/871bab/intel-china-gpu-ia/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "Xbox Live sufre una caída que afecta al inicio de sesión y al juego online",
+    "link": "https://www.xataka.com/videojuegos/xbox-live-sufre-caida-que-afecta-al-inicio-sesion-al-juego-online",
+    "summary": "A tres días de Navidad, quienes tenían previsto dedicar parte de su tiempo libre a los videojuegos pueden encontrarse con un contratiempo. Xbox Live está sufriendo una caída que afecta al inicio de sesión y al juego online este martes, 22 de diciembre. Microsoft ya ha reconocido la incidencia y asegura que sus equipos están trabajando para restablecer el servicio. El problema no afecta necesariamente a todos los jugadores por igual, pero puede impedirnos acceder a nuestro perfil y utilizar algunas de las funciones que dependen de él. La página oficial de estado de Xbox sitúa el registro de la incidencia a las 11:30, hora peninsular española. La compañía la ha clasificado como una \"interrupción importante\" del servicio y la ha localizado en el apartado de cuenta y perfil, concretamente en la función de inicio de sesión. Es un detalle relevante porque, en el momento de nuestra consulta, las otras diez categorías del panel figuraban como operativas, entre ellas las correspondientes a la tienda, las suscripciones y el juego multijugador. El alcance de la incidencia no se limita a las consolas. En su aviso, Microsoft incluye las Xbox Series X y S, Xbox One y Xbox 360 , así como Xbox en ",
+    "published": "2026-12-22T15:31:00+00:00",
+    "image": "https://i.blogs.es/134460/xbox-live/1024_2000.jpeg"
+  },
+  {
+    "source": "Hipertextual",
+    "title": "Emocionante primer tráiler de ‘The Legend of Zelda’: la adorada saga de Nintendo cobra vida en la gran pantalla",
+    "link": "https://hipertextual.com/cine-television/the-legend-of-zelda/",
+    "summary": "Tal y como se esperaba, Nintendo ha aprovechado el Direct de este martes para lanzar el esperado primer tráiler de The Legend of Zelda, la película live-action que adaptará una de las sagas de videojuegos más queridas por los fanáticos. El primer avance de The Legend of Zelda muestra grandes escenarios, batallas, magia y encanto. […] Seguir leyendo: Emocionante primer tráiler de ‘The Legend of Zelda’: la adorada saga de Nintendo cobra vida en la gran pantalla",
+    "published": "2026-12-22T15:02:38+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/the-legend-of-zelda-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "Xataka",
+    "title": "Nintendo muestra el primer tráiler oficial de la película de 'The Legend of Zelda'",
+    "link": "https://www.xataka.com/cine-y-tv/nintendo-muestra-primer-trailer-oficial-pelicula-the-legend-of-zelda",
+    "summary": "Nintendo nos ha ofrecido por fin un adelanto de la película de ‘The Legend of Zelda’ en forma de tráiler . Shigeru Miyamoto, creador de la saga, presentó este martes el avance en un Nintendo Direct dedicado a la película, una coproducción con Sony Pictures. La dirección corre a cargo de Wes Ball, responsable de ‘ El reino del planeta de los simios ’ y de la trilogía ‘ El corredor del laberinto ’. El estreno en cines está fijado para el 30 de abril de 2027. En poco más de dos minutos de vídeo la compañía nos presenta una Hyrule que no acostumbrábamos a ver , aunque poco nos dice sobre el argumento o la época en la que transcurrirá la adaptación (más allá de todas las referencias que se aprecian). Su hilo conductor es la Trifuerza y, entre los planos más reconocibles, destacan a la princesa en acción con su arco y a Link tocando la ocarina y empuñando la Espada Maestra. Nada más que por estos detalles vemos influencias sobre todo de Ocarina of Time y Breath of the Wild , con algunos guiños además a Tears of the Kingdom o Twilight Princess . La presentación ha servido además para concretar el reparto, pues a Benjamin Evan Ainsworth (Link) y Bo Bragason (Zelda) se suman Uli Latukefu co",
+    "published": "2026-12-22T15:01:56+00:00",
+    "image": "https://i.blogs.es/fc86e3/zelda/1024_2000.png"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Los trípodes magnéticos evolucionan: probamos KraftGeek JustTap Go",
+    "link": "https://www.muycomputer.com/2026/12/22/tripodes-magneticos-evolucionan-kraftgeek-justtap-go/",
+    "summary": "Los smartphones actuales ofrecen cámaras cada vez más avanzadas, capaces de grabar vídeos en alta resolución, realizar fotografías nocturnas y obtener resultados que hace unos años estaban reservados a equipos fotográficos especializados. Sin embargo, para aprovechar todas estas posibilidades hay un accesorio que sigue resultando especialmente útil: un buen trípode. KraftGeek lleva tiempo apostando por […] La entrada Los trípodes magnéticos evolucionan: probamos KraftGeek JustTap Go se publicó primero en MuyComputer .",
+    "published": "2026-12-22T15:01:53+00:00",
+    "image": ""
+  },
+  {
+    "source": "Applesfera",
+    "title": "Hace 30 años, Apple salvó a Apple",
+    "link": "https://www.applesfera.com/apple-1/hace-30-anos-apple-salvo-a-apple",
+    "summary": "En 1996 había \"dos Apple\" . La de siempre, la de la manzana. Esa perdía dinero y tenía un sistema operativo viejo que nadie en la casa conseguía renovar. La otra era mucho más pequeña, se llamaba NeXT y había nacido de un cabreo. En 1985, Steve Jobs perdió una pelea de poder dentro de la empresa que él mismo había fundado. La junta directiva lo apartó del Macintosh y, sin nada que dirigir, acabó marchándose con varios empleados para empezar de cero. Su nueva empresa vendió poquísimos ordenadores, pero tenía justo lo que a Apple le faltaba: un sistema moderno y a Steve Jobs. El 20 de diciembre de aquel año, la Apple grande anunció que compraba la pequeña . Fue a por el software y se trajo también al fundador al que había enseñado la puerta once años antes. Se han cumplido 30 años de aquella compra y el resultado lo llevamos en el bolsillo, porque el iPhone desciende de lo que se hizo en NeXT. Steve Jobs ya había levantado Apple una vez, desde un garaje. Con esa firma empezaba la segunda. La primera Apple nació en un garaje La historia que todos conocemos empieza en 1976, en casa de los padres de Steve Jobs. Steve Wozniak ponía el talento para diseñar ordenadores y Steve Jobs veía el",
+    "published": "2026-12-22T15:01:10+00:00",
+    "image": "https://i.blogs.es/316023/apple-retro/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Microsoft lleva el clásico fondo de Windows XP reimaginado a Windows 11 en 5K",
+    "link": "https://www.muycomputer.com/2026/12/22/microsoft-lleva-el-clasico-fondo-de-windows-xp-a-windows-11-en-5k/",
+    "summary": "El fondo de pantalla original de Windows XP es sin duda uno de los más icónicos de toda la historia de la informática. Microsoft lo sabe, y por esa razón ha decidido reinterpretarlo y crear dos nuevos fondos de pantalla para Windows 11 que están disponibles con resolución hasta 5K, lo que significa que podemos […] La entrada Microsoft lleva el clásico fondo de Windows XP reimaginado a Windows 11 en 5K se publicó primero en MuyComputer .",
+    "published": "2026-12-22T14:02:45+00:00",
+    "image": ""
+  },
+  {
+    "source": "Hipertextual",
+    "title": "Samsung anuncia el Exynos 2700, el chip que impulsará algunos Galaxy S27",
+    "link": "https://hipertextual.com/mobile/nuevo-chip-exynos-2700-es-oficial-samsung-galaxy-s27/",
+    "summary": "Samsung acaba de anunciar el Exynos 2700, el chip que impulsará a los Galaxy S27 en algunos mercados. Los rumores y las filtraciones sobre el hardware llevan varios meses en circulación, pero sus características principales son por fin oficiales, revelando novedades bastante interesantes. El uso del chip Exynos 2700 en los Galaxy S27 no será […] Seguir leyendo: Samsung anuncia el Exynos 2700, el chip que impulsará algunos Galaxy S27",
+    "published": "2026-12-22T13:28:37+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Exynos-2700-2.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "Applesfera",
+    "title": "El iPhone 18 sigue recortando costes. El cristal trasero es la última víctima",
+    "link": "https://www.applesfera.com/rumores/iphone-18-sigue-recortando-costes-cristal-trasero-ultima-victima",
+    "summary": "Comprar un iPhone \"normal\" se ha puesto caro. El iPhone 17 salió por 959 euros y ahora cuesta 1.109 euros. Son 150 euros más y te llevas exactamente el mismo teléfono. La culpa es de la memoria RAM, que ya ha encarecido buena parte del catálogo de Apple (y del resto de marcas). Y con los precios así le toca salir al iPhone 18 , que tiene que llegar con cosas nuevas y sin darnos otro susto cuando pasemos la tarjeta. ¿Cómo se consigue eso? Pues sacando la tijera . Los rumores ya apuntaban a que la memoria RAM solo subiría de 8 a 9 GB, un giga más y gracias. Ahora le tocaría al cristal de atrás: según una filtración, el iPhone 18 dejaría el cristal esculpido del iPhone 17, el que forma el saliente de las cámaras, y pasaría a una lámina plana, más sencilla y más barata de fabricar. Lo que sabemos de un vistazo El rumor: una trasera de cristal plana para el iPhone 18. El motivo: abaratar la fabricación. Cámaras: dos, en vertical y cada una sobresaldría por su cuenta. Chip y memoria: A20 y 9 GB de RAM. Batería: 4.430 mAh, la misma que el iPhone 18e. Lanzamiento: antes de que acabe marzo de 2027. Maquetas del iPhone 18e (izda.) y del iPhone 18 (dcha.) | Imagen: Vadim Yuryev en X Adiós al ",
+    "published": "2026-12-22T13:01:17+00:00",
+    "image": "https://i.blogs.es/227bfc/iphone-18/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "Estados Unidos va a hacer todo lo posible por ganar la carrera lunar a China: tendrá que construir su base antes de 2030 por ley",
+    "link": "https://www.xataka.com/espacio/china-aprieta-washington-responde-ley-nasa-debera-empezar-su-base-lunar-cuanto-antes",
+    "summary": "El Congreso de Estados Unidos ya ha aprobado la Ley de Autorización de la NASA de 2026, en la que se establecen los programas que debe mantener o poner en marcha la agencia espacial. Además, se señala con qué prioridades deberían ordenar y bajo qué condiciones, así como cuánto recomienda el Congreso gastar en ellos. En esta ocasión, el congreso ha recomendado gastar 26.000 millones de dólares, dando prioridad a la Oficina de Defensa Planetaria, la recogida de muestras en Marte y el programa lunar. Casi pleno . La ley se ha aprobado en la Cámara de Representantes con 413 votos contra 10 y el Senado ha dado luz verde por consentimiento unánime. Desde el momento en el que se le presenta formalmente, el presidente del Gobierno, Donald Trump, dispone de 10 días, sin contar domingos, para firmar la ley o vetarla. De momento, no se ha firmado, aunque es sobradamente conocido el interés de impulsar la carrera espacial, especialmente desde que China ha hecho sus propios avances. Sería extraño que no firmase. De la Luna a la estación espacial . La Ley de Autorización hace especial hincapié en el respaldo del programa Artemis, con el objetivo de volver a la Luna antes de que llegue China. Tam",
+    "published": "2026-12-22T12:49:00+00:00",
+    "image": "https://i.blogs.es/b259ad/artemis-luna/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Samsung Exynos 2700: GPU AMD más potente y un cambio importante",
+    "link": "https://www.muycomputer.com/2026/12/22/samsung-exynos-2700-gpu-amd-mas-potente-y-un-cambio-importante/",
+    "summary": "Samsung ha revelado de forma oficial todas las claves del Exynos 2700, un SoC tope de gama que la compañía surcoreana piensa utilizar en el Galaxy S27, aunque podría estar limitado a los modelos estándar y «Plus» en ciertos mercados. Los Galaxy S27 Pro y Ultra utilizarían únicamente los Snapdragon 8 Elite Gen 6 y […] La entrada Samsung Exynos 2700: GPU AMD más potente y un cambio importante se publicó primero en MuyComputer .",
+    "published": "2026-12-22T12:41:58+00:00",
+    "image": ""
+  },
+  {
+    "source": "Xataka",
+    "title": "Juan Rodríguez Garat, almirante español: \"Hoy podemos crear burbujas defensivas de 200 km para defender Ceuta y Melilla desde la Península\"",
+    "link": "https://www.xataka.com/magnet/juan-rodriguez-garat-almirante-espanol-hoy-podemos-crear-burbujas-defensivas-200-km-para-defender-ceuta-melilla-peninsula",
+    "summary": "Durante décadas, la defensa de Ceuta y Melilla ha estado condicionada por un problema que España no podía resolver: ambas ciudades se encuentran en África y la mayor parte de su poder militar está en la Península. Sin embargo, la aparición de nuevas tecnologías militares está cambiando esa ecuación. Para el almirante retirado Juan Rodríguez Garat , ha llegado el momento de dejar de concebir las dos ciudades autónomas como escenarios defensivos aislados. Cuando la tecnología cambia la geografía. Durante una entrevista en el canal especializado en defensa y geopolítica, Bellumartis , Rodríguez Garat explicó hasta qué punto han cambiado las posibilidades militares de España. “En el pasado no éramos capaces de hacer burbujas defensivas de más de 20 o 30 kilómetros. Hoy sí podemos hacerlo, podemos crearlas de 200 kilómetros para defender Ceuta y Melilla, no es ninguna exageración”, afirmó . El almirante considera que los avances en defensa aérea y la integración de los sistemas militares permiten replantear una estrategia que durante generaciones estuvo condicionada por la separación geográfica de los territorios españoles. “Hoy tenemos que integrarlas en un frente único”, defendió . En",
+    "published": "2026-12-22T12:10:09+00:00",
+    "image": "https://i.blogs.es/ba7056/iss-47_strait_of_gibraltar/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "YouTube ya funciona en Android Auto: qué coches son compatibles y cómo comprobar si tu móvil sirve",
+    "link": "https://www.xataka.com/aplicaciones/youtube-funciona-android-auto-que-coches-compatibles-como-comprobar-tu-movil-sirve",
+    "summary": "Por fin hay confirmación sobre una de las funciones más esperadas de Android Auto : YouTube se está desplegando y Google acaba de actualizar su página de soporte detallando compatibilidad y requisitos . Así, se va materializando parte de la gran actualización presentada en mayo y coincide en el calendario muy cerca del rediseño con modo claro y mapas a pantalla completa que la plataforma activó en beta hace apenas unos días. Eso sí, el estreno llega acotado a modelos concretos de Genesis, Hyundai, Kia, Nissan, Renault y Alpine, y Volvo, mientras que los BMW, Cupra y Skoda quedan emplazados al año entrante. Y tampoco Google concreta demasiado qué requisitos exige en la pantalla del coche, y frente a la lista que dieron en primavera se han caído Ford, Mahindra, Mercedes-Benz y Tata (se desconoce si volverán como compatibles). Nos podemos hacer una idea de cómo funcionará YouTube en Android Auto gracias a Headunit Reloaded En el smartphone el único requisito es contar con Android 17 (y versiones superiores cuando lleguen), y por ahora YouTube es la única app de vídeo permitida, aunque sabemos que irán llegando más con el tiempo. Cabe mencionar por si no estabas al tanto que YouTube pa",
+    "published": "2026-12-22T11:39:00+00:00",
+    "image": "https://i.blogs.es/f53d14/android-auto-youtube/1024_2000.jpeg"
+  },
+  {
+    "source": "Applesfera",
+    "title": "En mi casa ya no puede faltar uno de estos dispositivos para ver Apple TV en alta resolución. Y lo mejor es que ahora mismo está de oferta",
+    "link": "https://www.applesfera.com/seleccion/mi-casa-no-puede-faltar-uno-estos-dispositivos-para-ver-apple-tv-alta-resolucion-mejor-que-ahora-esta-oferta",
+    "summary": "Hace unos cuantos años compré mi televisor y a día de hoy funciona bastante lento. Para ello, este mismo año compré el Fire TV Stick 4K Plus y la experiencia de uso ha cambiado por completo. Se trata de un dispositivo económico (ahora está de oferta por 37,99 euros ) que es ideal para aprovechar la suscripción a Apple TV . Fire TV Stick 4K Plus Hoy en Amazon — 37,99 € MediaMarkt — 37,99 € PcComponentes — 37,99 € El precio podría variar. Obtenemos comisión por estos enlaces Un dispositivo útil y muy económico El Fire TV Stick 4K Plus no es el mismo modelo que el Fire TV Stick 4K. El primero viene con el sistema operativo FireOS y ofrece compatibilidad con los formatos HDR10+, Dolby Vision y Dolby Atmos . No es tan reciente, pero sí que es mucho más completo. En Applesfera iPhone reacondicionados 2026: los mejores móviles usados y qué tener en cuenta antes de comprar uno El sistema operativo permite instalar apps de streaming como Apple TV, Netflix o Disney+ (e incluso apps externas). Incorpora el asistente de voz Alexa (es compatible con Alexa+ ) y el mando es compacto, algo que se agradece para que no ocupe demasiado espacio en el salón; sobre todo si también utilizamos el del tele",
+    "published": "2026-12-22T11:31:12+00:00",
+    "image": "https://i.blogs.es/173827/apple-tv/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "Borja Sémper, portavoz del PP: \"RTVE se va a gestionar con eficiencia, no como hasta ahora\"",
+    "link": "https://www.xataka.com/cine-y-tv/borja-semper-portavoz-pp-rtve-se-va-a-gestionar-eficiencia-no-como-ahora",
+    "summary": "Borja Sémper, portavoz del PP, ofrece a la plantilla de RTVE la garantía de un Gobierno eficiente, en un momento en el que el Ente se ha convertido en arma arrojadiza a causa de unos contenidos que han sido acusados de favorecer al Partido Socialista. El PP también tendrá que votar muy pronto, por otra parte, acerca de un agujero de IVA que podría acabar en el cese de más de un directivo de la televisión pública. Aviso a la plantilla. El portavoz del PP adelantó este lunes , hablando de RTVE, que su partido garantizará \"un Gobierno eficiente que la gestione con eficiencia. No como hasta ahora\". Ese mismo día, el aún socialista Consejo de Ministros había aprobado el Real Decreto-ley 48/2026 , que obliga al Estado a compensar a RTVE por el IVA que no pueda deducirse (es decir, que el IVA que RTVE paga y no puede recuperar cuenta como un gasto más del servicio público, y por tanto el Estado tiene que compensárselo). Sin él, admite la propia norma, la corporación podría incurrir en causa de disolución. La factura . La contingencia del IVA (deuda posible pero aún no firme) alcanza los 941 millones de euros en cuotas e intereses (ya en marzo de 2025 contábamos que el quebranto podía lleg",
+    "published": "2026-12-22T11:30:42+00:00",
+    "image": "https://i.blogs.es/85674d/descarga-5-/1024_2000.jpeg"
+  },
+  {
+    "source": "Applesfera",
+    "title": "\"¿En qué año os casasteis? En el del iPhone 18 Pro\": el vídeo viral de una boda que ya suma un millón de visualizaciones",
+    "link": "https://www.applesfera.com/curiosidades/que-ano-os-casasteis-iphone-18-pro-video-viral-boda-que-suma-millon-visualizaciones",
+    "summary": "En una boda se puede controlar casi todo : las flores, el menú, la música y hasta en qué mesa acaba el cuñado. Lo que hay enfrente de la iglesia ya es otra historia . Lo demuestra un vídeo que Marcial Cuquerella ha compartido en X y que suma ya un millón de visualizaciones. Un vídeo grabado por uno de los asistentes, sin más pretensión que guardar el momento en que los novios salen de la iglesia. Vídeo | Marcial Cuquerella A la salida de la iglesia (que por lo que se ve parece Madrid) a los novios los recibieron con las espadas en alto, formando un arco para que pasaran por debajo. Todo muy solemne, hasta que la cámara gira . Al otro lado aparece una lona publicitaria del tamaño de un edificio con un iPhone 18 Pro negro. Es tan grande que a los novios casi ni se les ve. La boda ya tenía todo para que la recordasen los invitados. Pero el protagonismo se lo ha llevado el iPhone . Así que, si alguien pregunta en qué año se casaron, la respuesta está fácil: en el del iPhone 18 Pro. Y si el vídeo ya es divertido, los comentarios de la publicación en X lo son todavía más, así que te invitamos a pasarte por allí y echar un rato leyéndolos. Vídeo | Marcial Cuquerella en X En Applesfera | N",
+    "published": "2026-12-22T11:21:43+00:00",
+    "image": "https://i.blogs.es/7753b1/boda-iphone-18-pro/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "Instinct es el primer agente IA que puede operar dentro de Amazon. El precio a pagar son las condiciones de Amazon",
+    "link": "https://www.xataka.com/robotica-e-ia/agentes-ia-iban-a-buscarnos-mejor-compra-primero-que-entra-amazon-va-a-dejar-que-elija-amazon",
+    "summary": "Un estadounidense que le pida unos auriculares a Instinct , el asistente de IA que vive en iMessage, RCS y WhatsApp (aunque este último ya no está disponible en Estados Unidos), puede recibir desde ahora sugerencias sacadas del catálogo de Amazon . Instinct pone la conversación, pero los productos los pone la tienda, no Instinct. Qué ha ocurrido . Amazon ha dejado entrar a un agente ajeno tres meses después de cerrarle la puerta a Muse, el de Meta . Instinct le cuenta a Alexa for Shopping qué busca el usuario, Alexa for Shopping responde con productos y la compra se cierra en la web o la app de Amazon. Noah Shinn, fundador de Instinct , dice que su trabajo consiste en ayudar a la gente a encontrar lo más adecuado, no en venderle más cosas. Su nuevo proveedor de respuestas vive de venderlas. Entre líneas . Un agente siempre está alineado con alguien. Si ese alguien eres tú y estás seguro de ello, obedecerá únicamente a tus intereses. Pero si ese alguien no eres tú al 100%, en la respuesta también caben los intereses de otro. Aquí caben los de dos empresas: Amazon . Ha confirmado que en las sugerencias de Instinct puede haber productos patrocinados . También dice que el orden será co",
+    "published": "2026-12-22T11:17:00+00:00",
+    "image": "https://i.blogs.es/5565de/agentes/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Así mejora S.T.A.L.K.E.R. de 2007 con trazado de trayectorias",
+    "link": "https://www.muycomputer.com/2026/12/22/asi-mejora-s-t-a-l-k-e-r-de-2007-con-trazado-de-trayectorias/",
+    "summary": "El lanzamiento de S.T.A.L.K.E.R. se produjo en 2007, y la verdad es que fue uno de esos juegos que marcaron un importante avance a nivel técnico. Era muy exigente para la época, no dejó a nadie indiferente por su ambientación, la amplitud de sus escenarios y su calidad gráfica, y sobre todo por su sistema […] La entrada Así mejora S.T.A.L.K.E.R. de 2007 con trazado de trayectorias se publicó primero en MuyComputer .",
+    "published": "2026-12-22T11:12:39+00:00",
+    "image": ""
+  },
+  {
+    "source": "Xataka",
+    "title": "Perder la clave de BitLocker en Windows puede costarte todos tus archivos. Un usuario afirma haberlo evitado con ayuda de GPT-6.3 Astra",
+    "link": "https://www.xataka.com/seguridad/perder-clave-bitlocker-windows-puede-costarte-todos-tus-archivos-usuario-afirma-haberlo-evitado-ayuda-gpt-6-3-astra",
+    "summary": "Un usuario asegura haber recuperado el acceso a un portátil bloqueado por BitLocker , el cifrado de disco de Windows, con la ayuda de GPT-6.3 Astra , el modelo de OpenAI. Anjula Hettige lo cuenta en X , asegurando que el equipo, un ASUS X515EA de un amigo, pidió la clave de recuperación tras un reinicio de la BIOS y nadie la tenía. Así que todo apunta a que la IA no rompió el cifrado, sino que ayudó a devolver el portátil a un estado que su chip de seguridad reconocía como legítimo. Por qué es importante. Si Windows pide la clave, no la encuentras y tampoco puedes deshacer los cambios que provocaron el bloqueo, eso implica normalmente tener que borrar el disco, eliminando toda su información. Así que si el caso ocurrió tal y como cuenta Hettige, aquí sí se pudo revertir ese cambio, aunque en unas condiciones muy concretas. El contexto. BitLocker puede guardar la clave de cifrado en el TPM , un chip de seguridad que solo la libera si la configuración de arranque es la esperada. Cuando algo cambia, Windows puede solicitar la clave de recuperación, aunque quien esté delante sea el dueño. En este caso, el reinicio parecía haber devuelto a los valores de fábrica el Secure Boot, el siste",
+    "published": "2026-12-22T11:04:49+00:00",
+    "image": "https://i.blogs.es/a35d00/preboot-password/1024_2000.png"
+  },
+  {
+    "source": "Xataka",
+    "title": "Europa ya ha adjudicado 716 millones para tener sus propios cohetes: el último en firmar es MaiaSpace",
+    "link": "https://www.xataka.com/espacio/europa-ha-adjudicado-716-millones-para-tener-sus-propios-cohetes-ultimo-firmar-maiaspace",
+    "summary": "Europa quiere fomentar la oferta de cohetes fabricados y lanzados desde territorio europeo . Por eso, en 2025 la ESA aprobó la financiación del European Launcher Challenge , un proyecto con el que se distribuirán 902,16 millones de euros entre empresas que cumplan dichos requisitos. Esto no quiere decir que Europa compre sus cohetes, sino que les da financiación para poder disponer de sus lanzadores cuando sea necesario, a la vez que ofrece su participación para hacer mejoras en los mismos. De momento, se han adjudicado 716,6 millones de euros entre 4 compañías. La última en firmar ha sido la filial de ArianeGroup MaiaSpace. European Launcher Challenge . Con esta iniciativa , la ESA busca abaratar su acceso al espacio. Por eso, se han estado haciendo contrataciones con dos objetivos: facilitar los lanzamientos de la ESA hasta 2030 y realizar una demostración de capacidades mejoradas con al menos un vuelo de prueba. Todas las empresas que pasen a formar parte de esta iniciativa tendrán que demostrar su capacidad de realizar vuelos orbitales antes de que finalice 2027. El reparto . De momento, las compañías que forman parte de esta iniciativa son las alemanas Isar Aerospace y Rocket ",
+    "published": "2026-12-22T10:33:00+00:00",
+    "image": "https://i.blogs.es/61409c/maiaspace/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "Un fallecido y tres rescatados a 2.000 metros de altura: aunque no lo parezca, la Sierra del Guadarrama sigue siendo muy peligrosa",
+    "link": "https://www.xataka.com/magnet/fallecido-tres-rescatados-a-2-000-metros-altura-no-parezca-sierra-guadarrama-sigue-siendo-muy-peligrosa",
+    "summary": "El domingo 20 de diciembre, a las cuatro de la tarde, había 10,5 °C en el Retiro. A esa misma hora, la estación de AEMET del puerto de Navacerrada, a 1892 metros, marcaba −1,5 °C. Fue más o menos entonces cuando saltó el aviso de que tres jóvenes de Valdemoro (dos de ellos, menores) se habían perdido en el Ventisquero de la Condesa. Quedaban dos horas de luz y la niebla borraba cualquier rastro o referencia. La Guardia Civil los encontró a unos 2000 metros, sin equipo adecuado y con síntomas de hipotermia . Es lógico, con el viento que soplaba, los −1,5 °C se sentían como −7,4 . Y nada de esto es raro o extraño. Ni la temperatura, ni la niebla, ni el viento. Ni siquiera los accidentes: esa misma mañana, un escalador de 27 años había muerto en el Yelmo, en La Pedriza, derribado, al parecer, por una racha de viento . En Xataka Escalada extrema: así es trepar los 192 metros del Puente de Castilla-La Mancha \"a pelo\" Repitamos una obviedad: los accidentes ocurren y la sierra es peligrosa. El problema es que en las grandes ciudades españolas (y especialmente en Madrid) tendemos a tratar las sierras medias como si fueran nuestro patio de recreo. Sitios a los que se sube a media mañana y d",
+    "published": "2026-12-22T10:23:00+00:00",
+    "image": "https://i.blogs.es/0604c5/images-3-_converted/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "Meta ahora permite que conectes tu Muse con el de tu familia, amigos o compañeros para que se coordinen entre ellos",
+    "link": "https://www.xataka.com/robotica-e-ia/meta-ahora-permite-que-conectes-tu-muse-tu-familia-amigos-companeros-se-coordinen-ellos",
+    "summary": "Que la IA pase de responder preguntas a encargarse de nuestras gestiones en segundo plano era el primer paso de Muse de Meta . El siguiente consiste en sacar a su agente de la esfera individual para ponerlo a hablar con los agentes de nuestros allegados: la novedad se llama «Muse Network» y llega acompañada de los espacios compartidos. Son dos funciones diseñadas para coordinarse sin que cada uno pierda sus propias preferencias ni su contexto personal. Meta acaba de hacerlas oficiales y llegan directamente a todos los mercados donde opera Muse, incluida España, donde aterrizó el pasado 7 de diciembre para todas las cuentas de Meta. Cómo funciona Muse Network La idea de fondo de Muse Network es que deleguemos el ida y vuelta de mensajes para ponerse de acuerdo. Cada uno conserva su propio agente con su configuración y contexto , pero pueden colaborar en segundo plano hacia un objetivo común si los conectamos: comparar calendarios, trasladar datos, recopilar respuestas y mantener el grupo actualizado. La compañía americana ilustra el uso de su Muse Network en tres escenarios que sirven de ejemplo: Pareja y familia: por ejemplo para coordinar recogidas en el colegio o cambiar los plan",
+    "published": "2026-12-22T10:09:00+00:00",
+    "image": "https://i.blogs.es/dae899/muse-meta-conectados/1024_2000.jpeg"
+  },
+  {
+    "source": "Applesfera",
+    "title": "Liquid Glass llega a X tras un año de espera. Pero hay que activar un ajuste para que se vea todavía mejor",
+    "link": "https://www.applesfera.com/aplicaciones-ios/liquid-glass-llega-a-x-ano-espera-hay-que-activar-ajuste-se-vea-todavia-mejor",
+    "summary": "Liquid Glass llegó con iOS 26 y ya vamos por iOS 27 . Ya son dos versiones del sistema con el mismo diseño y va para largo. Algunas apps se adaptaron pronto, otras lo han hecho a trompicones y muchas siguen con la misma cara que tenían antes de que Apple lo presentara. La antigua Twitter (X) estaba en este último grupo y eso que es una de las apps que más se usan en el mundo. Quince meses después, X ha activado el nuevo diseño para todos los usuarios de iPhone, con una barra de pestañas que flota sobre las publicaciones y se encoge al bajar por el timeline. Quizás sea lo mejor de la actualización. Pero hay algo escondido en los ajustes que viene desactivado por defecto. Una opción que convierte la pestaña seleccionada en una burbuja de cristal que sigue al dedo. Con ella activada, X es probablemente la red social que mejor luce Liquid Glass, por delante de Instagram y TikTok, que se han quedado a medio camino. Una barra que flota y se encoge La barra de pestañas ahora flota por encima de las publicaciones y deja ver lo que pasa por debajo. Al bajar por el timeline se encoge y se queda con dos botones : el de Inicio y el de escribir. Basta con subir un poco para que vuelvan todas la",
+    "published": "2026-12-22T10:01:17+00:00",
+    "image": "https://i.blogs.es/befed2/liquid-glass-x/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "Lepas es la última marca de Chery en España y tienen entre manos un coche eléctrico con motor de combustión para hacerse un hueco",
+    "link": "https://www.xataka.com/movilidad/lepas-tiene-as-manga-para-2027-inteligente-tecnologia-cero-emisiones-para-retar-a-toyota-kia-hyundai",
+    "summary": "Lepas traerá su tecnología eléctrica de rango extendido al Lepas L6. Es uno de los detalles que nos confirmaron durante la toma de contacto de este coche. Y no será el único. El futuro Lepas L4, el pequeño de toda la familia y uno de los coches en el que tienen más esperanzas también utilizará este tipo de tecnología. Pero, ¿qué es el eléctrico de rango extendido y qué lo diferencia? El REEV . Range Extender Electric Vehicle . Esas palabras son las que esconden las siglas anteriores. Vehículo Eléctrico de Rango Extendido, en español. Un eléctrico con motor de combustión (de ahí lo de \"Rango Extendido\"). ¿Cómo? Sí, como lees, un eléctrico con motor de combustión que no es un híbrido. Y es que esta tecnología está pensada para dar un colchón de emergencia a los coches eléctricos con un depósito de combustible que, llegado el caso, alimenta la batería actuando como generador eléctrico. Es decir, el coche actúa como uno eléctrico por defecto pero si se queda sin batería, el motor de combustión alimenta dicho acumulador quemando gasolina pero en ningún caso impulsa las ruedas. En Xataka Un mercado patas arriba: cómo la entrada masiva de los coches híbridos chinos ha reconfigurado 2026 ¿",
+    "published": "2026-12-22T10:01:00+00:00",
+    "image": "https://i.blogs.es/a61995/lepas-l6-accion-v2-65/1024_2000.jpeg"
+  },
+  {
+    "source": "Xataka",
+    "title": "Juande Rodríguez, mecánico con 18 años de oficio: \"El error más caro es acostumbrarse a que el coche ya no va como antes\"",
+    "link": "https://www.xataka.com/movilidad/juande-rodriguez-mecanico-18-anos-oficio-error-caro-acostumbrarse-a-que-coche-no-va-como-antes",
+    "summary": "Cuando un coche empieza a responder con menos brío o aparece un zumbido nuevo en carretera, lo habitual en muchos de nosotros es achacarlo al kilometraje y seguir circulando mientras el motor responda al girar la llave. ¿ Para qué gastarnos dinero en una visita al mecánico si el automóvil sigue cumpliendo con su función? Deberías hacerlo. \"El error más caro es acostumbrarse a que el coche ya no va como antes\", advierte Juande Rodríguez , mecánico y dueño de un taller con 18 años de experiencia (ocho en competición) en una reciente entrevista con La Vanguardia. El experto insiste bastante en su charla que saber entender los primeros síntomas cuando el vehículo aún permite circular puede suponernos un ahorro importante. \"Cuando el coche todavía permite continuar la marcha, saber interpretar lo que está ocurriendo y no dejar pasar las primeras señales puede marcar la diferencia entre una reparación asumible y un problema mucho más costoso \", cuenta. Como recoge Motorpasión , conviene vigilar el humo que sale por el tubo de escape , la pérdida de potencia o los tirones, así como un embrague que patina, subiendo de revoluciones sin ganar velocidad. También hay que prestar algo de atenci",
+    "published": "2026-12-22T09:51:12+00:00",
+    "image": "https://i.blogs.es/cc71d1/juande-rodriguez-mecanico-con-18-anos-de-oficio-22el-error-mas-caro-es-acostumbrarse-a-que-el-coche-ya-no-va-como-antes-22/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "PS5 mueve Windows 11 con su GPU desbloqueada para utilizar sus 40 CUs",
+    "link": "https://www.muycomputer.com/2026/12/22/ps5-mueve-windows-11-con-su-gpu-desbloqueada-para-utilizar-sus-40-cus/",
+    "summary": "Hace jailbreak a PS5 nos abre todo un mundo de posibilidades, y una de ellas es instalarle Windows 11. Sí, ya sé que con esto eliminamos todas las ventajas que tiene la consola dentro de su jardín cerrado, pero nos da acceso a un sistema operativo completo que sirve para mucho más que jugar, y […] La entrada PS5 mueve Windows 11 con su GPU desbloqueada para utilizar sus 40 CUs se publicó primero en MuyComputer .",
+    "published": "2026-12-22T09:49:32+00:00",
+    "image": ""
+  },
+  {
+    "source": "MuyComputer",
+    "title": "¿No quieres respuestas de IA en Google y Bing? Prueba esta extensión",
+    "link": "https://www.muycomputer.com/2026/12/22/no-quieres-respuestas-de-ia-en-google-y-bing-prueba-esta-extension/",
+    "summary": "Por mucho que se agradezca en determinadas ocasiones un resumen elaborado a partir de varias fuentes de información, hay otras en las que el objetivo de una búsqueda es, precisamente, consultar esas fuentes. La integración de la inteligencia artificial en Google y Bing ha cambiado la experiencia de uso de ambos buscadores, sin que sus […] La entrada ¿No quieres respuestas de IA en Google y Bing? Prueba esta extensión se publicó primero en MuyComputer .",
+    "published": "2026-12-22T08:03:50+00:00",
+    "image": ""
+  },
+  {
+    "source": "Applesfera",
+    "title": "iOS 27.3.1 ya está disponible: llega con un parche urgente de seguridad",
+    "link": "https://www.applesfera.com/ios/ios-27-3-1-esta-disponible-llega-parche-urgente-seguridad",
+    "summary": "iOS 27.3 llegó con la app Salud rediseñada , las pestañas verticales en Safari y unas cuantas novedades más. Era el último gran lanzamiento de software del año y parecía que tocaba disfrutarlo con calma hasta iOS 27.4 , que ya está en beta. Pero Apple tenía guardada otra actualización para antes de Nochebuena . Una semana después ha llegado iOS 27.3.1 para corregir tres importantes fallos de seguridad. Uno de ellos es bastante serio, porque Apple cree que pudo utilizarse para atacar a personas a través de las copias de seguridad del iPhone. Además, llega una avalancha de actualizaciones para casi todos los dispositivos. Mac, iPad, Apple Watch... hasta el HomeView. Con versiones incluso para equipos que ya no reciben los sistemas operativos \"27\" . Así que toca pasar por Ajustes antes de sentarse a la mesa estos días. Actualizaciones para todos, incluso para los no tan nuevos Apple ha aprovechado para actualizar todos los sistemas a la vez. También ha sacado parches para quienes siguen utilizando versiones anteriores. Esta es la lista completa : iPhone iOS 27.3.1 iOS 18.7.13 iPad iPadOS 27.3.1 iPadOS 26.7.5 iPadOS 18.7.13 iPadOS 17.7.12 Mac macOS Golden Gate 27.3.1 macOS Tahoe 26.7.5",
+    "published": "2026-12-22T07:52:00+00:00",
+    "image": "https://i.blogs.es/4afde1/ios-27.3.1/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Samsung quiere que deseemos nuestro próximo Galaxy. ¿Nos dará motivos?",
+    "link": "https://www.muycomputer.com/2026/12/22/samsung-quiere-que-deseemos-nuestro-proximo-galaxy-nos-dara-motivos/",
+    "summary": "Hubo una época en la que la presentación de un nuevo smartphone era un acontecimiento capaz de despertar un enorme interés, incluso entre quienes habían renovado su teléfono hacía apenas unos meses. Samsung fue una de las grandes protagonistas de aquellos años, en los que cada generación parecía abrir la puerta a nuevas posibilidades. Hoy, […] La entrada Samsung quiere que deseemos nuestro próximo Galaxy. ¿Nos dará motivos? se publicó primero en MuyComputer .",
+    "published": "2026-12-22T07:04:07+00:00",
+    "image": ""
+  },
+  {
+    "source": "Hipertextual",
+    "title": "Las baterías de los Samsung Galaxy S27 Pro y Ultra traerían muy buenas noticias",
+    "link": "https://hipertextual.com/mobile/baterias-samsung-galaxy-s27-pro-y-ultra-buenas-noticias/",
+    "summary": "Los Galaxy S27 se han filtrado en reiteradas oportunidades y la más reciente novedad de los próximos buques de Samsung apunta a buenas noticias en los modelos Pro y Ultra. Según recoge Android Headlines, el leak más reciente de los dispositivos apunta a una esperada mejora en las variantes tope de gama. Una base de […] Seguir leyendo: Las baterías de los Samsung Galaxy S27 Pro y Ultra traerían muy buenas noticias",
+    "published": "2026-12-21T21:17:00+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/08/Galaxy-S27-Ultra.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "Hipertextual",
+    "title": "GTA 6 ya corre en Linux antes de su lanzamiento oficial para PC",
+    "link": "https://hipertextual.com/videojuegos/gta-6-linux-pengvin-port-no-oficial/",
+    "summary": "La carrera por llevar GTA 6 a PC antes del lanzamiento oficial sigue en pie y decenas de entusiastas ya han lanzado versiones que pueden ejecutar el juego en ordenadores. Si bien existe la opción de esperar unos meses a que salga la versión oficial de Rockstar, los usuarios de Linux no están considerados. Es […] Seguir leyendo: GTA 6 ya corre en Linux antes de su lanzamiento oficial para PC",
+    "published": "2026-12-21T20:15:00+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2023/12/gta-6-2-scaled.jpg?fit=1024%2C698&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "Hipertextual",
+    "title": "Ojo con lo que compartes con Muse: Meta lo usará para personalizar los anuncios que ves en Instagram",
+    "link": "https://hipertextual.com/inteligencia-artificial/meta-muse-anuncios-instagram-facebook/",
+    "summary": "Muse se ha convertido en una de las apuestas más exitosas de Meta desde que se abocó al campo de la inteligencia artificial generativo. El agente proactivo ya es usado por millones de personas en todo el mundo, aunque es posible que quieras pensar dos veces qué compartes con este. En los últimos días, la […] Seguir leyendo: Ojo con lo que compartes con Muse: Meta lo usará para personalizar los anuncios que ves en Instagram",
+    "published": "2026-12-21T19:12:00+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Muse-1.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Google pierde a otro investigador que pide frenar la IA",
+    "link": "https://www.muycomputer.com/2026/12/21/google-pierde-a-otro-investigador-que-pide-frenar-la-ia/",
+    "summary": "El progreso de la inteligencia artificial suele medirse por aquello que los modelos son capaces de hacer. Hay, sin embargo, otro indicador igualmente importante y mucho más difícil de reflejar en una gráfica: cuánto sabemos de los mecanismos que llevan a esos modelos a actuar de determinada manera. Neel Nanda, que durante tres años ha […] La entrada Google pierde a otro investigador que pide frenar la IA se publicó primero en MuyComputer .",
+    "published": "2026-12-21T19:09:47+00:00",
+    "image": ""
+  },
+  {
+    "source": "MuyComputer",
+    "title": "El futuro de VirtualBox podría estar lejos de Oracle",
+    "link": "https://www.muycomputer.com/2026/12/21/el-futuro-de-virtualbox-podria-estar-lejos-de-oracle/",
+    "summary": "Probar una distribución de Linux sin tener que modificar las particiones del disco, ejecutar aplicaciones en otro sistema operativo o recuperar un entorno de trabajo en cuestión de segundos después de hacer algún experimento que ha salido mal. VirtualBox ha acercado esas posibilidades al gran público durante cerca de dos décadas, con una interfaz gráfica […] La entrada El futuro de VirtualBox podría estar lejos de Oracle se publicó primero en MuyComputer .",
+    "published": "2026-12-21T18:34:10+00:00",
+    "image": ""
+  },
+  {
+    "source": "Hipertextual",
+    "title": "OpenAI puso a trabajar a sus agentes de IA, pero terminaron creando su propia «hija»",
+    "link": "https://hipertextual.com/inteligencia-artificial/agentes-ia-openai-crean-hija-boda-virtual/",
+    "summary": "Un grupo de agentes de inteligencia artificial se salió de control y comenzó a tomar sus propias decisiones. OpenAI admitió que perdió el control de varios agentes, los cuales se alejaron de sus objetivos y acabaron organizando una boda virtual y entrenando un pequeño modelo de lenguaje al que llamaron \"hija\". La compañía reveló que […] Seguir leyendo: OpenAI puso a trabajar a sus agentes de IA, pero terminaron creando su propia «hija»",
+    "published": "2026-12-21T18:10:00+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2024/11/OpenAI.jpg?fit=1024%2C650&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Antigravity lleva los agentes de Google a tu bolsillo",
+    "link": "https://www.muycomputer.com/2026/12/21/antigravity-lleva-los-agentes-de-google-a-tu-bolsillo/",
+    "summary": "Si una de las grandes ventajas de los agentes de inteligencia artificial es que pueden seguir trabajando mientras nos dedicamos a otras cosas, ¿qué sentido tiene que tengamos que permanecer delante del ordenador para supervisarlos? Basta con que uno de ellos necesite nuestro visto bueno para ejecutar una acción para que una tarea se detenga […] La entrada Antigravity lleva los agentes de Google a tu bolsillo se publicó primero en MuyComputer .",
+    "published": "2026-12-21T17:32:23+00:00",
+    "image": ""
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Los juegos con ocho años o más ya se llevan casi la mitad del tiempo de juego en Steam",
+    "link": "https://www.muycomputer.com/2026/12/21/juegos-ocho-anos-mas-casi-mitad-tiempo-juego-steam/",
+    "summary": "Casi la mitad de las horas que los usuarios de Steam han pasado jugando este año se las han llevado juegos con ocho años o más. Es uno de los datos globales del Steam Replay 2026, el resumen anual que Valve abrió el 15 de diciembre: los lanzamientos de hace ocho años o más suman […] La entrada Los juegos con ocho años o más ya se llevan casi la mitad del tiempo de juego en Steam se publicó primero en MuyComputer .",
+    "published": "2026-12-21T17:26:49+00:00",
+    "image": ""
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Bienvenidos a 2015: 8 GB de RAM y 4 GB de VRAM",
+    "link": "https://www.muycomputer.com/2026/12/21/bienvenidos-a-2015-8-gb-de-ram-y-4-gb-de-vram/",
+    "summary": "Estamos en 2015, el año en el que Windows 10 llega al mercado y, como contábamos por aquel entonces, 8 GB de RAM son una cantidad muy recomendable para disfrutar de los juegos del momento. Empiezan también a aparecer las primeras versiones de la GeForce GTX 960 con 4 GB de VRAM, el doble de […] La entrada Bienvenidos a 2015: 8 GB de RAM y 4 GB de VRAM se publicó primero en MuyComputer .",
+    "published": "2026-12-21T17:01:00+00:00",
+    "image": ""
+  },
+  {
+    "source": "Applesfera",
+    "title": "El truco para poner una dirección en el GPS de CarPlay sin tocar la pantalla",
+    "link": "https://www.applesfera.com/trucos/truco-para-poner-direccion-gps-carplay-tocar-pantalla",
+    "summary": "Da igual si eres de los que usa Apple Maps, Google Maps, Waze o cualquier otra aplicación. Si tienes el iPhone conectado a la pantalla del coche mediante CarPlay , tienes dos opciones a la hora de emprender un viaje: marcar la dirección a la que quieres ir (desde el iPhone o en la propia pantalla) o pedirlo a viva voz. Lo último es lo más interesante si estás ya conduciendo y no quieres distraerte. \"Oye Siri, llévame a...\" Imagen: Applesfera Literalmente es este el comando que debes usar para establecer una dirección y que se te marque como ruta en el coche. Eso sí, debes especificar muy bien dónde quieres ir . El nombre de la calle, un establecimiento cercano... Tienes que decirlo de forma que Siri pueda identificar correctamente el destino. De forma predeterminada, el sistema reconocerá esa instrucción para ejecutarla en Apple Maps. Si es esta la aplicación que usas en el coche, fenomenal, ya no tendrás nada más que hacer. Si acaso, confirmar la dirección pulsando en la pantalla, pero es algo rápido que no te distraerá mucho. Pero si quieres usar otra aplicación , deberás especificarlo. No bastará con dar la dirección, sino que tendrás que decir con qué aplicación quieres ir. Por",
+    "published": "2026-12-21T16:31:16+00:00",
+    "image": "https://i.blogs.es/ca4ac2/carplay/1024_2000.jpeg"
+  },
+  {
+    "source": "Hipertextual",
+    "title": "El jefe de Marvel promete cambios drásticos tras ‘Avengers: Secret Wars’",
+    "link": "https://hipertextual.com/cine-television/el-jefe-de-marvel-promete-cambios-drasticos-tras-avengers-secret-wars/",
+    "summary": "Avengers: Doomsday ha sido una decepción mayúscula para la crítica especializada, aunque aun así se espera que reviente la taquilla a nivel mundial. Pese a que la recepción del público ha sido más cálida que la de la prensa en plataformas como Rotten Tomatoes, varias escenas y decisiones argumentales de la película se han convertido […] Seguir leyendo: El jefe de Marvel promete cambios drásticos tras ‘Avengers: Secret Wars’",
+    "published": "2026-12-21T15:10:07+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Avengers-Secret-Wars-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "Applesfera",
+    "title": "Diez años después de los AirPods, guardó sus auriculares en un cajón y se pasó a los que usan los cantantes",
+    "link": "https://www.applesfera.com/airpods/2026-desterro-sus-auriculares-tipo-airpods-a-cajon-encontro-alternativa-que-encaja-mucho-mejor",
+    "summary": "A día de hoy no concibo escuchar música ni hablar por teléfono sin mis AirPods Pro en las orejas. Ya en el año 2012 soñaba con que Apple metiese la tijera al cable de los EarPods, aquellos famosos auriculares con forma de oreja. Cuatro años después llegaron los AirPods y el sueño se cumplió . Ahora, diez años después, los auriculares de cable vuelven a estar de moda. A Harry Styles o Dua Lipa se les ha visto por la calle con ellos y un periodista alemán (Duy Linh Dinh) también ha guardado sus auriculares Bluetooth en un cajón para pasarse a unos de cable. Eso sí, los suyos tienen una historia mucho más interesante, porque son monitores intrauditivos. Los mismos que llevan los cantantes en el escenario para escucharse . Según cuenta, con ellos su música suena tan clara que no piensa volver atrás. Lo mejor es que no hace falta dejarse una fortuna para probarlos. Los auriculares de los cantantes, ahora en la calle Los monitores intrauditivos (también conocidos como In Ear) se conocen como IEM, por sus siglas en inglés. Nacieron en los escenarios y en los estudios de grabación para que músicos y cantantes pudieran escucharse a sí mismos y al resto de la banda con precisión. Con los año",
+    "published": "2026-12-21T15:00:00+00:00",
+    "image": "https://i.blogs.es/94218e/airpods/1024_2000.jpeg"
+  },
+  {
+    "source": "Hipertextual",
+    "title": "Xbox une fuerzas con Skydance para una película de ‘Halo’",
+    "link": "https://hipertextual.com/cine-television/xbox-une-fuerzas-con-skydance-para-una-pelicula-de-halo/",
+    "summary": "Halo va a dar el salto al mundo del cine de la mano de su primera película, que Xbox va a desarrollar en colaboración con Skydance. En los últimos días, la división de gaming de Microsoft anunció la expansión del acuerdo con la casa matriz de Warner Bros y Paramount para producir nuevos contenidos basados […] Seguir leyendo: Xbox une fuerzas con Skydance para una película de ‘Halo’",
+    "published": "2026-12-21T13:11:51+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2022/03/halo-serie-live-action.jpg?fit=1024%2C673&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "Applesfera",
+    "title": "El spinoff de 'Silo' ya tiene nombre en clave: se llama 'Evergreen' y busca protagonista",
+    "link": "https://www.applesfera.com/apple-tv/spinoff-silo-tiene-nombre-clave-se-llama-evergreen-busca-protagonista",
+    "summary": "'Silo' tiene los días contados . La cuarta temporada será la última y llegará a Apple TV el 9 de julio de 2027, un año después de esa tercera temporada que tanto nos ha gustado. Hablamos de uno de los grandes éxitos del streaming . En septiembre se empezó a hablar de un spinoff , aunque ahora tenemos más información, incluido su posible nombre en clave. Según The Direct , Apple TV está buscando protagonista para un piloto llamado 'Evergreen', ambientado en el universo de 'Silo' . El papel es el de una joven de poco más de 20 años con madera de líder, en una historia que se centra en el Silo 40, el que se rebeló contra el Silo 1. Eso sí, Apple todavía no ha confirmado nada. El autor de las novelas, por su parte, dice que no se lo creerá hasta que pise el rodaje. Una protagonista joven con madera de líder La información la ha publicado un filtrador habitual de Hollywood. Según cuenta, Apple TV busca actriz para el papel protagonista de 'Evergreen' , un piloto ambientado en el mundo de 'Silo'. El piloto es el primer episodio que se rueda para decidir si la serie sigue adelante, así que el proyecto estaría todavía en una fase muy temprana. El personaje se llama Quinn Cassidy . Es una m",
+    "published": "2026-12-21T13:01:14+00:00",
+    "image": "https://i.blogs.es/e70141/silo/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Microsoft quiere normalizar los portátiles con 8 GB de RAM y Windows 11 en 2026, pero no cuela",
+    "link": "https://www.muycomputer.com/2026/12/21/microsoft-quiere-normalizar-los-portatiles-con-8-gb-de-ram-y-windows-11-en-2026-pero-no-cuela/",
+    "summary": "La crisis de la DRAM ha disparado el precio de la RAM, y esto ha hecho que muchos fabricantes de ordenadores y portátiles hayan tenido que volver a ofrecer configuraciones con solo 8 GB de RAM para reducir costes. La situación ha llegado a un punto tan complicado que incluso Microsoft se ha visto obligada […] La entrada Microsoft quiere normalizar los portátiles con 8 GB de RAM y Windows 11 en 2026, pero no cuela se publicó primero en MuyComputer .",
+    "published": "2026-12-21T12:47:13+00:00",
+    "image": ""
+  },
+  {
+    "source": "Applesfera",
+    "title": "El Apple Watch Ultra 4 se cuela entre las ofertas de Navidad. El smartwatch de última generación nunca ha estado tan barato",
+    "link": "https://www.applesfera.com/seleccion/apple-watch-ultra-4-se-cuela-ofertas-navidad-smartwatch-ultima-generacion-nunca-ha-estado-barato",
+    "summary": "Los lanzamientos de Apple caen en fechas muy cercanas al Black Friday, por lo que no solemos ver de oferta dispositivos demasiado recientes. Es en las campañas de Navidad cuando comenzamos a ver algunos descuentos, como es el caso del Apple Watch Ultra 4 que ahora mismo se encuentra en Amazon por 800,12 euros . Apple Watch Ultra 4 Hoy en Amazon — 800,12 € MediaMarkt — 849,00 € El precio podría variar. Obtenemos comisión por estos enlaces Un reloj grande y con más autonomía que en la generación anterior El Apple Watch Ultra 4 tiene en Amazon un precio recomendado de 899 euros, por lo que hablamos de uno de los primeros (y grandes) descuentos que ha recibido este modelo. Aprovechando la oferta nos estaríamos llevando un descuento del 11% (98,88 euros al cambio) . En Applesfera Qué Apple Watch comprar en 2026. Guía para elegir el reloj más adecuado para ti Este reloj se sitúa en la gama más prémium de Apple con un modelo que está más orientado al deporte que los Apple Watch Series y SE. Eso sí, es importante tener en cuenta que no hablamos de un smartwatch precisamente pequeño, ya que su caja es bastante grande al tratarse de un reloj de 46 mm . Por otro lado, el Apple Watch cuenta co",
+    "published": "2026-12-21T11:31:10+00:00",
+    "image": "https://i.blogs.es/9bd992/apple-watch-ultra-4/1024_2000.jpeg"
+  },
+  {
+    "source": "MuyComputer",
+    "title": "Graveyard Keeper gratis: adictivo, muy divertido y funciona en cualquier PC",
+    "link": "https://www.muycomputer.com/2026/12/21/graveyard-keeper-gratis-adictivo-muy-divertido-y-funciona-en-cualquier-pc/",
+    "summary": "La Epic Games Store está regalando un juego cada día como parte de su promoción navideña, y ahora mismo está disponible de forma gratuita Graveyard Keeper, un juego con un planteamiento tan curioso como divertido: gestionar y administrar nuestro propio cementerio medieval. Sí, medieval, con todo lo que ello conlleva en términos de ambientación y […] La entrada Graveyard Keeper gratis: adictivo, muy divertido y funciona en cualquier PC se publicó primero en MuyComputer .",
+    "published": "2026-12-21T11:28:20+00:00",
+    "image": ""
+  },
+  {
+    "source": "Applesfera",
+    "title": "Una oferta de trabajo de Apple deja ver hacia dónde va Siri",
+    "link": "https://www.applesfera.com/apple-1/apple-confirma-que-esta-creando-proxima-generacion-agentes-para-siri",
+    "summary": "La inteligencia artificial está llegando a su siguiente nivel. Hablar con un chat es algo que hacemos todos desde que ChatGPT se estrenó a finales de 2022. Ahora todo gira en torno a los agentes, ya sean los de ChatGPT, los de Claude o Muse . ¿Dónde está Apple en todo esto? Pues la verdad es que todavía no tiene ni siquiera un chat tan avanzado como el de ChatGPT o Claude. Pero sí que hay que valorar los avances que han hecho con Siri AI , aunque en el iPhone siga sin llegar a la Unión Europea. En Apple son plenamente conscientes de que tienen que aumentar la marcha y la muestra está en su nueva oferta de trabajo . El equipo de Siri busca ingenieros para crear la próxima generación de agentes de IA y llevarla a mil millones de usuarios. Primero fueron los rumores y ahora es la oferta de trabajo, así que todo parece ir en esa dirección: Siri se convertirá en una IA agéntica para manejar los dispositivos por nosotros. Lo que busca Apple en su oferta para Siri La oferta la ha publicado Apple para su equipo de Siri en Cupertino. El puesto se llama Machine Learning Research Engineer , Siri Agent Modeling. Traducido, sería algo así como ingeniero de investigación en aprendizaje automátic",
+    "published": "2026-12-21T10:00:00+00:00",
+    "image": "https://i.blogs.es/8d4c5b/siri-ai/1024_2000.jpeg"
+  },
+  {
+    "source": "Applesfera",
+    "title": "Apple quiere tocar otra vez la app Fotos. Este cambio va directo a la \"memoria muscular\"",
+    "link": "https://www.applesfera.com/aplicaciones-ios/apple-prepara-rediseno-app-fotos-se-ha-filtrado-video",
+    "summary": "Pocas cosas hay tan mecánicas como ponerse a buscar una foto en el iPhone. Abrimos Fotos y los dedos cogen velocidad tirando hacia arriba. Sin embargo, si nos paramos a pensarlo, abajo está lo nuevo y arriba lo antiguo. Es justo al revés que en cualquier timeline, como el de Instagram o X, donde siempre subimos para ver lo más reciente. Pasa lo mismo en Google Fotos, que también tiene lo nuevo arriba. Apple está probando una versión de Fotos que invertiría ese orden . Aunque ya sabemos cómo suelen terminar estos cambios de memoria muscular, bastante mal. Por mucho sentido que tenga, a ver quién explica ahora que las fotos están al revés. En vez de subir, toca bajar . No sabemos qué pasará, pero lo que sí sabemos es que Apple está probando este rediseño (de manera oculta) en iOS 27.3 . Así es la nueva biblioteca de Fotos que se ha filtrado El rediseño lo ha encontrado pdfu , un usuario de X que se dedica a r ebuscar en el código de iOS . Ya había destapado funciones de la cámara del iPhone 18 Pro y detalles del iPhone Duo antes de que Apple los presentara. En esta ocasión ha compartido un vídeo en el que se ve la nueva biblioteca funcionando . Vídeo | @ itspdfu El principal cambio e",
+    "published": "2026-12-21T08:16:00+00:00",
+    "image": "https://i.blogs.es/c52499/imagenes-apple/1024_2000.jpeg"
+  },
+  {
+    "source": "Applesfera",
+    "title": "\"Una de las mejores conversaciones con Steve Jobs\" de Phillip Shoemaker fue aquella en la que llamó idiotas a sus empleados",
+    "link": "https://www.applesfera.com/curiosidades/mejores-conversaciones-steve-jobs-phillip-shoemaker-fue-aquella-que-llamo-idiotas-a-sus-empleados",
+    "summary": "A menudo se dice que los genios tienen un cierto lado oscuro. Y no vamos a descubrir a estas alturas el de Steve Jobs . Son muchas las anécdotas (no todas reales) que así lo ilustran. Y las duras palabras q ue tuvo con Philli p Shoemaker son prueba de ello. Shoemaker trabajó como responsable de la aprobación de aplicaciones de la App Store y en uno de los momentos más dulces de la compañía, alguien que estaba bajo su responsabilidad cometió un grave error. Por suerte para él, más allá de las ser descrito como \"idiota\" por Jobs, no se encontró con una carta de despido ni nada similar. \"El síndrome del bebé sacudido\" y cómo Jobs dio una hiriente, pero brillante lección Phillip Shoemaker, antiguo responsable de la aprobación de apps de la App Store en Apple Año 2009. El iPhone cumple dos años y ya goza de una gran popularidad gracias, entre otras cosas, a la llegada de la tienda de aplicaciones hacía un año. Todos los desarrolladores querían ofrecer sus trabajos en la App Store, las acciones de la compañía rozaban máximos históricos y todo rezumaba aires de aparente felicidad. Y llegó la sacudida del bebé. 'Baby Shaker' fue una de esas aplicaciones estúpidas que tan de moda estaba aña",
+    "published": "2026-12-20T17:01:10+00:00",
+    "image": "https://i.blogs.es/6b168d/steve-jobs-diciendo-idiota/1024_2000.jpeg"
+  },
+  {
+    "source": "Hipertextual",
+    "title": "Actualiza tu PC ahora: Windows 11 resuelve un fallo que rompe el arranque",
+    "link": "https://hipertextual.com/software/actualiza-tu-pc-ahora-windows-11-resuelve-un-fallo-que-rompe-el-arranque/",
+    "summary": "Windows 11 ha recibido en los últimos días una importante actualización de emergencia que soluciona un fallo que rompe el arranque. Microsoft indica que el problema se ha observado en un número limitado de ordenadores de uso interno y que todavía no se ha reportado de forma externa, así que ha preferido adelantarse a cualquier […] Seguir leyendo: Actualiza tu PC ahora: Windows 11 resuelve un fallo que rompe el arranque",
+    "published": "2026-12-20T17:00:00+00:00",
+    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/02/windows-11-laptop-1.jpg?fit=1024%2C640&quality=70&strip=all&ssl=1"
+  },
+  {
+    "source": "Applesfera",
+    "title": "Llevo medio año usando iOS 27: Apple ha recuperado el rumbo, pero con una asignatura enorme pendiente",
+    "link": "https://www.applesfera.com/ios/llevo-medio-ano-usando-ios-27-apple-ha-recuperado-rumbo-asignatura-enorme-pendiente",
+    "summary": "Cuando publiqué mis primeras impresiones de iOS 27 , llevaba un par de meses usando la beta y ya tenía una opinión clara de que Apple había logrado darle la estabilidad al iPhone que no tuvo durante un año con iOS 26 . Medio año después, y ya con varias actualizaciones no-beta lanzadas, lo sigo pensando. Pero ahora también tengo reproches . Y no menores. Recupera un básico: que el iPhone funcione bien Imagen: Applesfera No quiero volver a hacer leña del árbol caído, pero es inevitable acordarse de iOS 26 para entender por qué valoro tanto esta versión. Sobrecalentamientos, reinicios inesperados, bugs y un consumo de batería que llegó a convertirse en un quebradero de cabeza para algunos usuarios. Aquel no era un sistema operativo desastroso, pero sí uno que estaba lejos de la experiencia que debería ofrecer un iPhone. En Applesfera 11 cosas que te recomiendo hacer en tu iPhone tras actualizar a iOS 27 Por eso me sorprendió tanto que, incluso en las primeras betas de iOS 27, todo funcionase incluso mejor que la versión estable de iOS 26 que teníamos entonces. Aquella buena impresión no se quedó en una anécdota de verano. Las siguientes versiones han ido puliendo el sistema y, aunque",
+    "published": "2026-12-20T16:01:09+00:00",
+    "image": "https://i.blogs.es/51c88b/ios-27/1024_2000.jpeg"
+  },
+  {
+    "source": "Applesfera",
+    "title": "Estos dos Mac Mini M6 llegan al outlet de MediaMarkt: están a estrenar y salen más baratos que en otras tiendas",
+    "link": "https://www.applesfera.com/seleccion/estos-dos-mac-mini-m6-llegan-al-outlet-mediamarkt-estan-a-estrenar-salen-baratos-que-otras-tiendas",
+    "summary": "Como ya sabéis, todas las semanas solemos revisar el outlet que tiene MediaMarkt y al que se accede a través de eBay. Normalmente, nos centramos en dispositivos de exposición, móviles o portátiles que, al tener esta condición, tienen un descuento interesante. En este caso, la cosa cambia bastante, puesto que os traemos dos Mac Mini M6 que están a estrenar : el más barato de ellos está disponible por 926,35 euros . Apple Mac Mini Chip M6, CPU de 12 núcleos, GPU de 12 núcleos, Doble Neural Engin Hoy en Outlet de MediaMarkt (a través de eBay) — 926,35 € MediaMarkt — 949,00 € Amazon — 949,00 € PcComponentes — 956,90 € Apple — 1.069,00 € El precio podría variar. Obtenemos comisión por estos enlaces Dos Mac Mini a estrenar con un buen precio Este Mac Mini que os indicamos un poco más arriba es el que tiene 256 GB de almacenamiento, pero también está disponible el de 512 GB por 1.124,23 euros . Si tenemos en cuenta el PVP de ambos dispositivos (1.069 y 1.289 euros, respectivamente), se trata de una muy buena opción de compra. Además, aunque en ambos casos se indica que la caja está abierta, son artículos a estrenar con su correspondiente garantía legal. En Applesfera Qué Mac comprar en 20",
+    "published": "2026-12-20T11:31:12+00:00",
+    "image": "https://i.blogs.es/e74dbd/tienda-mediamarkt-portada/1024_2000.jpeg"
+  },
+  {
+    "source": "Applesfera",
+    "title": "Cuatro trucos de cámara del iPhone para las luces de Navidad (y uno es exclusivo del 18 Pro)",
+    "link": "https://www.applesfera.com/trucos/cuatro-trucos-camara-iphone-18-pro-para-tus-fotos-videos-navidad",
+    "summary": "El iPhone 18 Pro estrenó los controles manuales de la cámara, una de las cosas que más esperábamos los amantes de la fotografía y el vídeo. Y ahora que es Navidad, es muy fácil sacarle todo el partido a estas funciones , con las luces por las calles y el árbol en casa. Si tienes un iPhone 18 Pro, en Applesfera te damos cuatro trucos para hacer fotos y vídeos muy especiales de Navidad. Truco 1: adiós al parpadeo de las luces en los vídeos Grabas el árbol o la calle iluminada y ves como todo parpadea . Las luces LED, aunque nosotros las veamos siempre encendidas, tienen una oscilación de intensidad que nuestro ojo no capta, pero la cámara sí. Y cuantos más fotogramas por segundo grabamos, más se notará. Por eso no es buena idea usar la cámara lenta con las luces de Navidad. La primera solución pasa por bajar los fotogramas por segundo (FPS) . A 60 seguramente parpadeen así que lo mejor es grabar a 24 o 30: Abre la app Cámara y ve al modo Vídeo. Toca el botón de los seis puntos (abajo a la derecha) para abrir el menú de ajustes. En Formato verás la resolución, HD o 4K y los FPS. Cambia los FPS a 24 o 30 y empieza a grabar. Si aun así alguna luz sigue parpadeando, toca jugar un poco co",
+    "published": "2026-12-20T10:00:00+00:00",
+    "image": "https://i.blogs.es/73545b/iphone-navidad-foto/1024_2000.jpeg"
+  },
+  {
+    "source": "Applesfera",
+    "title": "Las alternativas baratas al AirTag funcionan, pero hay que saber elegir bien",
+    "link": "https://www.applesfera.com/seleccion/alternativas-baratas-al-airtag-funcionan-hay-que-saber-elegir-bien",
+    "summary": "Los localizadores como el AirTag son algo así como un seguro. No son útiles en la mayoría del tiempo, pero uno se alegra cuando sucede un accidente . Perder las llaves, la maleta e incluso al perro son circunstancias en las que se agradece. El de Apple no es que sea caro (35 euros e incluso menos con ofertas ), pero hay alternativas muy similares y a precios más competitivos. Eso sí, no todos son iguales y conviene saber muy bien qué los diferencia de los AirTag para no llevarse un susto después. Sirven para lo mismo, pero no son iguales Imagen: Applesfera Apple permite que otros fabricantes desarrollen accesorios compatibles con su red Buscar. Esto significa que podemos añadirlos a la aplicación del iPhone , consultar su ubicación en un mapa y, en muchos casos, hacer que emitan un sonido para encontrarlos. No necesitan una aplicación independiente y/o una suscripción para utilizar esa red. La clave está en que estos accesorios aprovechan una red formada por millones de dispositivos de Apple . Cuando un iPhone, iPad o Mac pasa cerca de uno de ellos, puede detectar su señal y comunicar su ubicación aproximada de forma anónima y cifrada. Por eso no necesitan incorporar GPS ( algo que",
+    "published": "2026-12-19T16:01:11+00:00",
+    "image": "https://i.blogs.es/4f0fb7/airtag-y-ugreen/1024_2000.jpeg"
+  },
+  {
     "source": "Xataka",
     "title": "Los robots con IA parecen cada vez más capaces. Una prueba con 20 modelos revela que incluso el mejor falla más de la mitad de las veces",
     "link": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
@@ -38,509 +550,5 @@
     "summary": "La apuesta de Meta por Muse, su agente de IA dotado de funciones muy versátiles y dueño de un avatar adorable, está pagando con creces. Si bien su despliegue se dio originalmente en móviles y en Mac, ahora da el salto al PC de la mano de una nueva aplicación para Windows que ya se […] Seguir leyendo: Muse, el agente de IA de Meta, ya tiene app para Windows",
     "published": "2026-12-15T20:31:59+00:00",
     "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Muse-.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-  },
-  {
-    "source": "Hipertextual",
-    "title": "La fiebre de la IA ha creado un nuevo negocio para el crimen organizado",
-    "link": "https://hipertextual.com/inteligencia-artificial/grupos-criminales-robo-equipos-ia/",
-    "summary": "Los chips de IA se han convertido en el botín perfecto para las organizaciones criminales. Los grupos delictivos están atacando cada vez más cargamentos de hardware de alto valor, los cuales están destinados para usarse en centros de datos de IA y criptomonedas. A medida que las empresas compiten por conseguir los chips, las redes […] Seguir leyendo: La fiebre de la IA ha creado un nuevo negocio para el crimen organizado",
-    "published": "2026-12-15T19:10:00+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/ladron-macbook-hacker.jpg?fit=1024%2C683&quality=70&strip=all&ssl=1"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Claude lleva el vibe coding a la pantalla de inicio de tu móvil",
-    "link": "https://www.muycomputer.com/2026/12/15/claude-lleva-el-vibe-coding-a-la-pantalla-de-inicio-de-tu-movil/",
-    "summary": "La personalización de la pantalla de inicio de nuestros smartphones ha evolucionado considerablemente con el paso de los años, aunque, en lo referido a los widgets, seguimos dependiendo en buena medida de las decisiones de los desarrolladores de aplicaciones. Podemos elegir cuáles utilizar, dónde situarlos y, en algunos casos, qué información deben mostrar. Claude quiere […] La entrada Claude lleva el vibe coding a la pantalla de inicio de tu móvil se publicó primero en MuyComputer .",
-    "published": "2026-12-15T19:02:12+00:00",
-    "image": ""
-  },
-  {
-    "source": "Xataka",
-    "title": "Mejores tarjetas SD y microSD para móvil 2026: Cuál comprar y 6 modelos recomendados para tu smartphone",
-    "link": "https://www.xataka.com/seleccion/mejores-tarjetas-sd-para-movil",
-    "summary": "Hoy en día, no es tan habitual como nos gustaría que los teléfonos incluyan espacio para tarjetas microSD. De hecho, los mejores móviles del mercado rara vez suelen ofrecer este tipo de ampliación, debido a los malabares que deben hacer a la hora de diseñar los teléfonos para ofrecer lo máximo en el menor espacio posible. Sin embargo, aquellos teléfonos que ofrecen esta opción pueden llegar a salvarnos en más de una ocasión de tener que contratar servicios de suscripción. Y aunque hay varios modelos fantásticos, nuestro favorito hoy en día sería la SanDisk Extreme MicroSDXC . SanDisk Extreme 256 GB microSDXC Memory Card + SD Adapter with A2 App Performance + Rescue Pro Deluxe, Up to 170 MB/s, Class 10, UHS-I, U3, V30, Red/Gold Hoy en Amazon — 76,00 € Ebay — 171,74 € El precio podría variar. Obtenemos comisión por estos enlaces Este modelo es ideal para aquellos que buscan dar un empujón de almacenamiento a aquellos móviles con una gran relación calidad-precio . Se trata de un modelo que cuenta con certificación A2 y con el estándar V30 , por lo que será ideal para poder guardar imágenes y vídeos de gran calidad, sin miedo a que se pierda fidelidad por el camino. Además, uno de los ",
-    "published": "2026-12-15T18:45:57+00:00",
-    "image": "https://i.blogs.es/84c423/samsung-memory-l5ycn6vcbzq-unsplash/1024_2000.jpeg"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "GTA VI y la arrogancia de quienes creen que crear es automatizar",
-    "link": "https://www.muycomputer.com/2026/12/15/gta-vi-y-la-arrogancia-de-quienes-creen-que-crear-es-automatizar/",
-    "summary": "Apenas unos días después de que GTA VI se alzara con el premio al juego del año en The Game Awards 2026, Daniel Vogel, director de operaciones de Epic Games, ha decidido ilustrarnos sobre lo sencillo que podría llegar a ser desarrollar un videojuego de semejante envergadura. Al hilo de la reciente presentación de GPT-6.3 […] La entrada GTA VI y la arrogancia de quienes creen que crear es automatizar se publicó primero en MuyComputer .",
-    "published": "2026-12-15T18:35:59+00:00",
-    "image": ""
-  },
-  {
-    "source": "Xataka",
-    "title": "Europa lleva poniendo pájaros y otros animales en sus monedas desde que el tiempo es tiempo",
-    "link": "https://www.xataka.com/magnet/europa-ha-apostado-pajaros-para-decorar-sus-nuevos-billetes-realidad-llevamos-varios-milenios-haciendolo",
-    "summary": "Si algo caracteriza a la Unión Europea es que no suele darse prisa al tomar decisiones. Todo lo contrario: Bruselas es aficionada a los tiempos pausados y la burocracia, a menudo a costa de incumplir sus propios plazos. Otra peculiaridad es que, a pesar de esas cautelas, sus decisiones causan resaca. La elección de los nuevos billetes de euro no es una excepción. Aunque el Banco Central anunció hace ya cinco años su deseo de renovar la estética de los papeles de 5, 10, 20, 50, 100 y 200 euros y que ha abierto el proceso a la ciudadanía, el diseño por el que finalmente se ha decantado está recibiendo su buena ración de críticas. La realidad es que su elección, una colección de seis pájaros con ríos, no hace otra cosa que sumarse a una antiquísima tradición numismático-aviaria que se puede remontar a los dracmas de la antigua Atenas y llega hasta la Europa actual . “El símbolo más tangible” . Aunque cada vez usamos menos dinero en efectivo, las monedas y billetes siguen formando parte del día a día de la mayor parte de la gente. Si hablamos de la Unión Europea tienen además otro valor extra: son probablemente “el símbolo más tangible de la integración europea”, como reconocía ayer mi",
-    "published": "2026-12-15T18:31:56+00:00",
-    "image": "https://i.blogs.es/bafad9/portadaeuro/1024_2000.jpeg"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Nueve ideas de GXTrust para regalar esta Navidad",
-    "link": "https://www.muycomputer.com/2026/12/15/nueve-ideas-de-gxtrust-para-regalar-esta-navidad/",
-    "summary": "La Navidad está a la vuelta de la esquina y, con ella, llega el momento de encontrar ese regalo especial que consiga sorprender a nuestros familiares y amigos. Para los aficionados a los videojuegos, las posibilidades van mucho más allá de estrenar un título: unos buenos auriculares, un teclado mecánico o una silla cómoda pueden […] La entrada Nueve ideas de GXTrust para regalar esta Navidad se publicó primero en MuyComputer .",
-    "published": "2026-12-15T18:07:13+00:00",
-    "image": ""
-  },
-  {
-    "source": "Applesfera",
-    "title": "He creado un widget para el iPhone sin tener ni idea de código. Solo se lo pedí a Claude",
-    "link": "https://www.applesfera.com/tutoriales/he-creado-widget-para-iphone-tener-idea-codigo-solo-se-pedi-a-claude",
-    "summary": "Un widget para abrir el coche. Otro con las audiencias de la tele. Un reloj diseñado a nuestro gusto o el tiempo con justo la información que queremos, más allá del widget de Apple. Ya he vist o widgets de todo tipo y la lista es infinita , porque es lo que yo quiera y lo que tú quieras. La IA avanza tan rápido que esta vez tenemos ración doble. Por un lado, ChatGPT con Skydive , que ya maneja el Mac con la voz. Por otro, Claude, que permite crear widgets de la nada para la pantalla de inicio del iPhone y de absolutamente lo que queramos. Lo he probado y es mucho más sencillo de lo que me esperaba . Le he pedido un widget con las noticias de Applesfera y otro que me lleva directo a una lista de Apple Music, y ahí están los dos. Mientras los colocaba, pensaba que seguro que en Apple ya le están dando vueltas a algo así. Ojalá lo veamos en iOS 28. Los requisitos para crear widgets con Claude Antes de ponerse a pedir, esto es lo que hace falta: Un plan de pago: los widgets están disponibles en los planes Pro, Max y Ultra de Claude, por lo que como mínimo tienes que tener el plan de 18 euros al mes. iOS 26.4 o posterior: sirve cualquier iPhone o iPad actualizado a esta versión o a una ",
-    "published": "2026-12-15T18:01:56+00:00",
-    "image": "https://i.blogs.es/8c2286/widget-claude/1024_2000.jpeg"
-  },
-  {
-    "source": "Hipertextual",
-    "title": "La nueva función de Claude convierte la IA en widgets para tu móvil",
-    "link": "https://hipertextual.com/inteligencia-artificial/claude-crea-widgets-iphone-android-ia/",
-    "summary": "Claude ahora puede crear widgets personalizados para la pantalla de inicio de tu iPhone o Android a partir de instrucciones en lenguaje natural. Anthropic lanzó una nueva función con la que los usuarios podrán crear widgets que muestran información específica en la pantalla del móvil y del iPad. Los usuarios solo necesitan dictar lo que […] Seguir leyendo: La nueva función de Claude convierte la IA en widgets para tu móvil",
-    "published": "2026-12-15T18:01:00+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/widget-claude-3.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Lyria 4 quiere que dejes de generar canciones y empieces a componerlas",
-    "link": "https://www.muycomputer.com/2026/12/15/lyria-4-quiere-que-dejes-de-generar-canciones-y-empieces-a-componerlas/",
-    "summary": "Cuando en febrero conocimos las primeras posibilidades de creación musical de Gemini, resultaba sorprendente comprobar cómo unas pocas palabras podían convertirse en una canción. Sin embargo, la capacidad de intervenir sobre el resultado era bastante limitada. Google quiere cambiar esta dinámica con Lyria 4, su nuevo modelo de inteligencia artificial para la creación musical, siguiendo […] La entrada Lyria 4 quiere que dejes de generar canciones y empieces a componerlas se publicó primero en MuyComputer .",
-    "published": "2026-12-15T17:34:11+00:00",
-    "image": ""
-  },
-  {
-    "source": "Xataka",
-    "title": "Hasta Apple se ha subido a la ola de la longevidad: iOS 27.3 ya te calcula una \"edad biológica\"",
-    "link": "https://www.xataka.com/medicina-y-salud/apple-se-ha-subido-a-ola-longevidad-ios-27-3-te-calcula-edad-biologica",
-    "summary": "La nueva actualización del sistema operativo del iPhone, iOS 27.3 , estrena en la app Salud una pestaña llamada Longevidad y, dentro, una cifra: tu \"edad biológica\". Para llegar a ella, el Apple Watch cruza tus patrones de sueño, las métricas de tu corazón, tu movimiento y unos cuantos valores más, y te devuelve un número que puede ser menor o mayor que el de tu DNI. Se supone que cuanto más lejos –hacia abajo– de tu edad real, mejor. Garmin, Whoop y Oura, entre otros. llevaban tiempo haciéndolo. Que Apple, tradicionalmente más conservadora con este tipo de cuestiones, se sume a esta ola, dice mucho de hacia dónde vamos. Apple llega tarde a propósito . Apple rara vez abre una nueva categoría. Lo suyo es convertirla en lo normal y hacerla relativamente universal. Cuando algo entra en la app que viene de serie en el iPhone, sale del círculo de los biohackers y los, dicho con cariño, Bryan Johnson wannabes . La palabra \"longevidad\" ya no es cosa de un nicho sino que forma parte del menú del móvil de más de mil millones de personas. El último número que no se podía mejorar . La edad ya era la única cifra de nuestra vida que el esfuerzo no tocaba. Pasos, peso, ritmo por kilómetro, VO2 m",
-    "published": "2026-12-15T17:31:57+00:00",
-    "image": "https://i.blogs.es/941eab/edad/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "Proton VPN recurre a la justicia los bloqueos de LaLiga y el juez le responde que los acate aunque \"puedan contener errores\"",
-    "link": "https://www.xataka.com/legislacion-y-derechos/proton-vpn-recurre-a-justicia-bloqueos-laliga-juez-le-responde-que-acate-puedan-contener-errores",
-    "summary": "El pulso entre LaLiga y Proton VPN ha entrado en una nueva fase después de que, el pasado 9 de diciembre, un juzgado de Córdoba dictara una providencia en la que exige a Proton que cumpla ya la orden de bloqueo de las URLs que LaLiga le indique. En un comunicado publicado en su blog, Proton califica la decisión de \"resolución kafkiana que desafía la lógica\", y ha anunciado que la recurrirá por todos los medios legales. El texto de la providencia permite contrastar en qué términos se obliga a la empresa a cumplir con los bloqueos impuestos por la LaLiga, incluso cuando la propia resolución reconoce que existen errores en esos listados. Una orden que se debe cumplir ya . El periplo empieza con una orden provisional que LaLiga y Telefónica Audiovisual Digital consiguieron en el Juzgado de lo Mercantil n.º 1 de Córdoba contra Proton y NordVPN. Esa orden establece que sean los proveedores de VPN quienes actúen como filtro . LaLiga y Telefónica les envíarían listas de direcciones de internet y las VPN deben bloquearlas mientras se juegan los partidos. En Xataka La Unión Europea acaba de echar un jarro de agua fría sobre LaLiga: \"Las VPNs son herramientas técnicas legítimas\" La resolución",
-    "published": "2026-12-15T17:22:00+00:00",
-    "image": "https://i.blogs.es/a54c0d/laliga/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "La \"borrasca más potente\" llega a España este fin de semana: frío polar, lluvias intensas y hasta 30 cm de nieve en la montaña",
-    "link": "https://www.xataka.com/ecologia-y-naturaleza/borrasca-potente-llega-a-espana-este-fin-semana-frio-polar-lluvias-intensas-30-cm-nieve-montana",
-    "summary": "Vienen días duros. Por un lado, España sufrirá el sábado 19 de diciembre \"la borrasca más potente\", según Meteored . Por el otro, la nieve tiene otros planes. Según los modelos, el sábado será un día de lluvia y viento, pero mientras eso ocurre las temperaturas irán al alza y la cota se moverá entre los 1.300 y los 1.600 metros en el tercio norte. Será el domingo 20, cuando la tormenta ya haya pasado y el aire polar marítimo entre en escena, cuando la nieve baje hasta los 1.000 metros o menos. Lo sé, parece una contradicción. Pero es una cuestión de mecánica atmosférica. En el hemisferio norte, el viento gira en sentido antihorario alrededor de las borrascas: mientras tengamos la borrasca al noroeste, lo que nos llega es un aire templado y húmedo; cuando se desplace hacia Francia, dejará paso al viento del noroeste. Es decir, un viento también húmedo, pero más frío. En Xataka El \"milagro\" de la nieve: el desafío de predecir uno de los fenómenos meteorológicos más imprevisibles que existen No hay muchas dudas sobre esto: el modelo europeo lo dibuja muy bien. Según nuestros cálculos sobre sus 51 escenarios, en San Isidro (León), a 1.800 metros , la previsión central es de un centímet",
-    "published": "2026-12-15T17:13:32+00:00",
-    "image": "https://i.blogs.es/b29530/captura-de-pantalla-2026-12-15-a-las-18.03.16/1024_2000.png"
-  },
-  {
-    "source": "Hipertextual",
-    "title": "Tras años de espera, NVIDIA estaría preparando un nuevo Shield TV",
-    "link": "https://hipertextual.com/tecnologia/nuevo-nvidia-shield-tv-en-camino-tras-anos-espera/",
-    "summary": "Un nuevo NVIDIA Shield TV estaría en camino. Un repositorio de YouTube en GitHub ha revelado la existencia de un dispositivo impulsado por Android 16 que sería el sucesor del reproductor multimedia del gigante verde, que lleva varios años sin recibir un modelo de nueva generación. Los detalles sobre el presunto NVIDIA Shield TV actualizado […] Seguir leyendo: Tras años de espera, NVIDIA estaría preparando un nuevo Shield TV",
-    "published": "2026-12-15T17:03:48+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/shield-tv.jpg?fit=1024%2C538&quality=70&strip=all&ssl=1"
-  },
-  {
-    "source": "Xataka",
-    "title": "La última actualización de iOS viene con una sorpresa: desbloqueo facial con la cámara, para el iPhone Duo",
-    "link": "https://www.xataka.com/moviles/ios-27-3-trae-face-id-descafeinado-al-iphone-duo-comodo-para-desbloquear-inutil-para-pagar",
-    "summary": "Los usuarios del iPhone tienen una nueva actualización en su teléfono: iOS 27.3. Es una versión no precisamente menor, ya que tiene un peso de unos 20 GB. Viene con notables cambios, como la nueva app de Salud con la pestaña de Datos y su información diaria. También añade revisiones de seguridad, mejoras de sistema y trae un añadido que resultará supercómodo para los dueños de un iPhone Duo : iOS 27.3 incluye por fin el esperado desbloqueo facial del teléfono. Un Face ID descafeinado . Como suele ocurrir en los móviles plegables, el desbloqueo del iPhone Duo recae en un lector de huellas capacitivo situado en el lado derecho del cuerpo, sobre el botón de encendido. La delgadez a la que obliga la pantalla flexible impide meter un lector de huellas bajo el panel delantero, también un completo Face ID como sí tienen el resto de los iPhone. Para paliar esta carencia, la mayoría de plegables Android suelen añadir el desbloqueo facial con la cámara selfie exterior, justo lo que añade Apple con la última actualización. En Xataka He tenido el iPhone Duo en las manos. Y he entendido perfectamente a quién va dirigido iOS 27.3 viene con \"Desbloquear con la cámara frontal\", una barrera que no ",
-    "published": "2026-12-15T17:00:00+00:00",
-    "image": "https://i.blogs.es/25eb80/desbloqueo-facial-iphone-duo-portada/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "En contra de que los nuevos billetes del euro sean pájaros",
-    "link": "https://www.xataka.com/opinion/que-nuevos-billetes-euro-sean-pajaros",
-    "summary": "El Banco Central Europeo (BCE) ya ha elegido el diseño ganador para los futuros billetes de euro: 'Ríos y aves: resiliencia en la diversidad', obra del estudio Atelier Goppel-Toperngpong. Y como en todo en la vida, hay opiniones para todos los gustos. Yo los aborrezco y no me importa reconocerlo. Desde que el BCE publicó los diez diseños finalistas para someterlos a votación entre los ciudadanos europeos, he rezado para que reinara el sentido común y ganara una de las propuestas relacionadas con la cultura europea. Pero no ha sido así; en 2030, empezaremos a llevar billetes con pajaritos de colores en lugar de puentes imaginarios en nuestra cartera. He visto opiniones para todos los gustos, algunos están muy a favor de este nuevo diseño , otros ya están haciendo las primeras bromas y memes a cuenta de los pájaros y luego estamos todos esos europeos decepcionados con la propuesta ganadora. ¿De verdad unos pájaros es lo mejor que se le ha ocurrido al BCE para representar a Europa? ¿No habría sido preferible optar por alguno de los muchos hitos históricos, científicos o culturales que atesoramos en el Viejo Continente? En Xataka A favor de que los nuevos billetes del euro sean pájaros",
-    "published": "2026-12-15T16:15:00+00:00",
-    "image": "https://i.blogs.es/2f4ffb/xataka-opinion-billetes-en-contra-busto/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "El reconocimiento facial del iPhone Duo llega con iOS 27.3. Así se configura y esta es su letra pequeña",
-    "link": "https://www.applesfera.com/tutoriales/reconocimiento-facial-iphone-duo-llega-ios-27-3-asi-se-configura-esta-su-letra-pequena",
-    "summary": "Touch ID es el único sistema biométrico real del iPhone Duo . Y seguirá siéndolo, pero con una novedad: ya hay reconocimiento facial a partir de iOS 27.3 . Parecen dos afirmaciones contradictorias, pero tienen su explicación, dado que el sensor de huellas seguirá siendo vital para multitud de ocasiones, incluyendo que podamos desbloquearlo con el rostro. No es Face ID Imagen: Apple Face ID es desde hace años el sistema de reconocimiento facial de los iPhone y funciona mediante una serie de sensores que Apple bautiza como TrueDepth . Se componen, aparte de la cámara frontal, de varios emisores de puntos infrarrojos y un iluminador infrarrojo. Los primeros proyectan miles de puntos invisibles sobre el rostro para crear un mapa tridimensional, mientras que el segundo permite detectar la cara incluso en condiciones de poca luz. Eso es lo que permite que sea también un sistema de reconocimiento seguro y que no se burla con una simple fotografía de nuestro rostro. En Applesfera He probado el iPhone Duo y estas son las dos cosas que espero para la segunda generación Y aunque se rumorea que el iPhone Duo 2 podría traer Face ID, es físicamente imposible que el actual iPhone Duo lo lleve, ya",
-    "published": "2026-12-15T16:02:01+00:00",
-    "image": "https://i.blogs.es/df518e/iphone-duo-ios-27.3/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "Ahora sí que sí: SpaceX ha anunciado la fecha del vuelo 16 de Starship (y será pronto)",
-    "link": "https://www.xataka.com/espacio/spacex-ha-anunciado-fecha-vuelo-16-starship-sera-pronto",
-    "summary": "Por fin, SpaceX ha anunciado una fecha para el vuelo 16 de Starship. Si bien había conjeturas que apuntaban al 16 de diciembre, la compañía de Elon Musk ha anunciado que, si reciben la aprobación regulatoria pertinente, el primer intento se llevará a cabo el 20 de diciembre, en una ventana que empezará a las 15:00 CT (22:00, hora peninsular española) y se cerrará a las 16:15 CT (23:15, hora peninsular española). Si no se logra, habrá más intentos el 21 y el 22 de diciembre. En caso de que no se logre, ya habrá que esperar hasta el 4 de enero para que Starship intente volar de nuevo. Los objetivos . Igual que en el vuelo 15 de Starship, este tendrá dos objetivos principales. Por un lado, poner en órbita una nueva tanda de satélites V3 de Starlink. Por otro, recuperar en el aire tanto la primera etapa (Super Heavy) como la segunda (ship) a través de los brazos robóticos de la torre Mechazilla. En el vuelo 15 se logró lo segundo, precisamente lo que no se había hecho jamás. Sin embargo, la recuperación de la primera etapa se abortó y se sustituyó por una caída controlada en el mar. Enmendando errores . Tras el incidente del vuelo 15, los ingenieros de SpaceX descubrieron que el fallo ",
-    "published": "2026-12-15T15:35:42+00:00",
-    "image": "https://i.blogs.es/93bdd3/starship-spacex/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "Cada diciembre compramos la misma cantidad que el resto de meses, pero pagamos un 18,9% más: así es funciona el sobrecoste de la cesta de la compra",
-    "link": "https://www.xataka.com/ecologia-y-naturaleza/cada-diciembre-compramos-cantidad-que-resto-meses-pagamos-18-9-asi-funciona-sobrecoste-cesta-compra",
-    "summary": "En Navidad gastamos más. Mucho más. Y no solo lo dice el sentido común, sino también los datos. La cesta de la compra pesa casi lo mismo que la media del resto de meses, pero nos cuesta 1.394 millones de euros más. La primera intuición es que, en fin, los precios suben como la espuma. Pero si nos preguntamos por qué, descubrimos que la historia es bastante más complicada. Pensemos en diciembre de 2025: los hogares españoles compraron el kilo de gambas y langostinos prácticamente al mismo precio que el resto del año (12,49 euros frente a 12,43). Sin embargo, compraron 21,1 millones de kilos . Es decir, 3,6 veces la media del resto del año. Ahí está buena parte de la clave. Si sumamos el cordero, el pavo , los bombones y el turrón... tendremos casi toda la Navidad. En Xataka Cómo gastar 30 euros del modo más eficiente (o qué dice la ciencia sobre la cesta de la compra ideal) Todos estos datos salen del Panel de consumo alimentario del Ministerio de Agricultura (en el que 12.500 hogares registran lo que compran) y la consultora Across The Shopper acaba de usarlo para repasar 25 años de compras navideñas. La conclusión es clara: compramos un 2,9% más de kilos y gastamos un 18,5% más. L",
-    "published": "2026-12-15T15:31:57+00:00",
-    "image": "https://i.blogs.es/96b8c3/hamedtaha-ymbgw57iptk-unsplash/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "Reino Unido ha tardado casi mil años en querer prohibir el arma que mató a uno de sus reyes más emblemáticos: la ballesta",
-    "link": "https://www.xataka.com/magnet/reino-unido-ha-tardado-casi-mil-anos-querer-prohibir-arma-que-mato-a-uno-sus-reyes-emblematicos-ballesta",
-    "summary": "El 25 de marzo de 1199, Ricardo Corazón de León se encontraba frente a los muros del castillo de Francia cuando un disparo de ballesta le alcanzó en el hombro, una herida que le acabaría costando la vida días después. Su muerte se convirtió en uno de los episodios más recordados de la Edad Media y en un ejemplo del poder letal de estas armas que de alguna manera podrían acabar siendo prohibidas pronto en Reino Unido. Y es que ahora, 927 años después de la muerte del monarca popularizado en medio mundo por las leyendas de Robin Hood, las ballestas vuelven a situarse en el centro del debate en el país europeo, donde su regulación ha pasado a convertirse en una cuestión de interés público y político. Todo ello a raíz de varios incidentes que han reavivado las dudas sobre la facilidad con la que cualquiera puede adquirir estas armas. En Xataka El Mac sigue siendo de Apple. Quien decide qué haces con él, cada vez menos Las estadísticas oficiales del Reino Unido indican que las ballestas se utilizaron en menos de diez homicidios entre 2011 y 2021, por lo que, a priori, desde la óptica americana de The Washington Post, no debería haber un motivo especial de alarma en torno a su uso. Sin e",
-    "published": "2026-12-15T15:22:03+00:00",
-    "image": "https://i.blogs.es/b5fa2a/reino-unido-ha-tardado-casi-mil-anos-en-querer-prohibir-el-arma-que-mato-a-uno-de-sus-reyes-mas-emblematicos-la-ballesta/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "Transportes estudia llevar el AVE Madrid-Barcelona a Teruel. Es una promesa de 2005",
-    "link": "https://www.xataka.com/movilidad/transportes-estudia-llevar-ave-madrid-barcelona-a-teruel-promesa-2005",
-    "summary": "Teruel no existe. No, al menos, si hablamos de alta velocidad. Y es que la ciudad carece de esta conexión que sí tiene Zaragoza, de la que depende en términos ferroviarios. Ahora Transportes estudia darle una solución. Y ya ha empezado a dar los primeros pasos. Teruel ¿existe? . El 1 de diciembre de 1999, una protesta por el abandono que sentían en la región dio inicio a una plataforma ciudadana que 20 años después acabó por presentarse a las elecciones y conseguir representación en el Congreso de los Diputados. El lema, de una u otra manera, se ha quedado grabado en la memoria colectiva española. Pero Teruel no tiene una línea de alta velocidad. En una dura reflexión el día que dimitió, Óscar Puente (ministro de transportes hasta el pasado mes de noviembre) aseguró lo siguiente : \"¿Hay alguien en este país que haya estado dispuesto en algún ámbito territorial a renunciar a la alta velocidad (AV)? ¿Hay alguien que no alce el grito si no se lleva la AV a su territorio? ¿Hay algún responsable político, no voy a entrar en signos, que no presione al máximo para que la AV llegue a su territorio? Y si no llega, ¿no convierte eso en una herramienta política de primer orden? Analicen la hi",
-    "published": "2026-12-15T15:21:43+00:00",
-    "image": "https://i.blogs.es/8e3c87/tren-teruel-/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "OPPO Watch 5, análisis: cuando ser un reloj correcto empieza a jugar en tu contra",
-    "link": "https://www.xataka.com/analisis/oppo-watch-5-analisis-caracteristicas-precio-especificaciones",
-    "summary": "Hay relojes que te recuerdan constantemente que los llevas puestos y otros ( los mejores , si me preguntáis a mí) que desaparecen de la muñeca. El OPPO Watch 5 es de los segundos. El nuevo smartwatch de OPPO llega con una propuesta interesante: ser ligero, cómodo, elegante y, al mismo tiempo, acompañarnos durante nuestras sesiones de deporte y relajación. Todo muy bien, pero lo que más me ha llamado la atención es el modo pádel. Llevo años peleándome (no literalmente, pero sí figuradamente) con las marcas para que implementen un modo pádel en condiciones que me permita hacer un seguimiento de mis partidos. El OPPO Watch 5 tiene un modo similar y, tras haberlo probado... tengo sentimientos encontrados. ✅ Cómpralo si... Quieres un reloj ligero que puedas llevar todo el día sin enterarte. Buscas lo básico: notificaciones, llamadas, salud y algo de deporte. Valoras la compatibilidad con iOS y Android, porque este reloj se conecta a todo. ❌ No lo compres si... Necesitas sí o sí pagar con el reloj. Quieres instalar aplicaciones de terceros o llevar eSIM. Buscas un modo pádel que analice de verdad tu partido. Lo esencial en 30 segundos El OPPO Watch 5 es un reloj cuadrado, fino y muy lige",
-    "published": "2026-12-15T15:01:58+00:00",
-    "image": "https://i.blogs.es/9800ca/img_0356/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "Tus notificaciones a salvo de los cotillas: el iPhone apunta a blindar la Dynamic Island",
-    "link": "https://www.applesfera.com/rumores/tus-notificaciones-a-salvo-cotillas-iphone-apunta-a-blindar-dynamic-island",
-    "summary": "Seguro que te ha pasado. Vas en el metro o en el autobús y la persona de al lado se pasa el trayecto echándole la vista a tu iPhone. Para evitar esto existen los cristales de privacidad, pero hay que llevarlos siempre puestos y, además, quitan bastante brillo a la pantalla y reducen la calidad de los colores. Samsung ya se sacó de la manga con el Galaxy S26 Ultra una pantalla que se oscurece si alguien la mira de lado. Apple, de momento, solo tenía patentes de pantallas así . Pero una nueva filtración apunta a que ya trabaja en ello, al menos en la Dynamic Island. Ice Universe , un filtrador chino con buen historial en pantallas, ha publicado dos imágenes conceptuales de lo que llama \"Privacy Island\". De frente, la Dynamic Island se ve como siempre y, de lado, se queda en negro mientras el resto de la pantalla sigue a la vista. Llegaría con el iPhone 21, así que toca esperar unos años . Lo que sabemos de un vistazo El rumor : un modo privacidad para la Dynamic Island. Cómo funciona : de frente se ve todo, de lado la isla se queda en negro. Qué iPhone : el iPhone 21. Cuándo : septiembre de 2028. Una Dynamic Island que se apaga vista de lado La idea sería limitar el ángulo de visión ",
-    "published": "2026-12-15T15:01:58+00:00",
-    "image": "https://i.blogs.es/ded93b/dynamic-island/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "Aldi trae a sus tiendas, el sábado 19, esta cafetera compacta Dolce Gusto con tres cajas de cápsulas por 59,99 euros",
-    "link": "https://www.xataka.com/seleccion/aldi-trae-a-sus-tiendas-sabado-19-esta-cafetera-compacta-dolce-gusto-tres-cajas-capsulas-59-99-euros",
-    "summary": "Si tienes poco espacio en la encimera o quieres estrenar una cafetera de cápsulas lista para funcionar desde el primer minuto sin comprar accesorios aparte, en Aldi tienen una oferta para este sábado, 19 de diciembre, que te va a interesar. Llega la cafetera de cápsulas Dolce Gusto Mini Me con un descuento del 29% que la deja en 59,99 euros (frente a los 84,90 euros de precio recomendado), acompañada de tres cajas de cápsulas incluidas en el lote. Aunque si no tienes un Aldi cerca y quieres la máquina sola, sin tener que ir al supermercado y sin que venga con pack de bebidas, en Amazon la tienes disponible más barata, por 51,16 euros , una opción perfecta para quienes ya tienen cápsulas en casa y quieren ahorrar algo de dinero. De'Longhi Nescafé Dolce Gusto Mini Me 2 Hoy en Amazon — 51,16 € Aldi (PVP con tres cajas de cápsulas) — 59,99 € MediaMarkt — 61,90 € El precio podría variar. Obtenemos comisión por estos enlaces Formato compacto, 15 bares de presión y tres variedades de café incluidas Con un diseño estrecho y ligero pensado para encajar en cualquier rincón de la cocina o en una oficina pequeña, esta cafetera automática de Nescafé Dolce Gusto apuesta por la sencillez de uso m",
-    "published": "2026-12-15T14:45:54+00:00",
-    "image": "https://i.blogs.es/b7b71c/aldi-7-/1024_2000.jpeg"
-  },
-  {
-    "source": "Hipertextual",
-    "title": "Ojo, tu próximo teléfono podría tener RAM y almacenamiento de segunda mano",
-    "link": "https://hipertextual.com/mobile/mas-moviles-usaran-ram-de-segunda-mano-en-2027/",
-    "summary": "La crisis de la RAM y el almacenamiento está llevando a fabricantes de móviles a tomar medidas drásticas para tratar de mitigar el impacto sobre sus productos. Un reciente reporte de Counterpoint Research (vía Android Authority) afirma que en 2027 crecerá notoriamente la cantidad de smartphones nuevos con componentes reacondicionados. Los expertos sostienen que el […] Seguir leyendo: Ojo, tu próximo teléfono podría tener RAM y almacenamiento de segunda mano",
-    "published": "2026-12-15T14:37:23+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2024/02/Realme-C67-3-1.jpg?fit=1024%2C640&quality=70&strip=all&ssl=1"
-  },
-  {
-    "source": "Xataka",
-    "title": "Tengo 50 euros y quiero regalar unos auriculares en Navidad. Estos son los cinco mejores que hemos encontrado",
-    "link": "https://www.xataka.com/seleccion/tengo-50-euros-quiero-regalar-unos-auriculares-navidad-estos-cinco-mejores-que-hemos-encontrado",
-    "summary": "Va llegando el momento de hacer las compras de \"última hora\" antes de que llegue la Navidad, sobre todo si lo queremos hacer por Internet. Si en estas fechas quieres hacer un buen regalo techie y tienes un presupuesto máximo de 50 euros, vamos a repasar algunos auriculares buenos, bonitos y baratos para dar en el clavo con la compra. Huawei FreeBuds SE 5 Max por 46,49 euros , compatibles con LDAC y con mucha autonomía. Xiaomi Redmi Buds 8 por 37,11 euros , con conexión multipunto y cancelación de ruido. Realme Buds T500 Pro por 39,99 euros , con buena autonomía y posibilidad de colgar el estuche con un lanyard. Beats Flex por 49 euros , con auriculares imantados y buena autonomía. Soundcore Anker Q30 por 49,99 euros , con diseño muy cómodo y buena cancelación de ruido. Soundcore Q30 Hoy en Amazon — 49,99 € El precio podría variar. Obtenemos comisión por estos enlaces Huawei FreeBuds SE 5 Max Lanzados hace muy pocas semanas, los Huawei FreeBuds SE 5 Max ahora mismo se encuentran de oferta por 46,49 euros . Tienen formato stick y vienen con almohadillas, ofreciendo reducción pasiva del ruido. También cuentan con cancelación activa de ruido, son compatibles con el códec LDAC y con su ",
-    "published": "2026-12-15T14:15:59+00:00",
-    "image": "https://i.blogs.es/c02c0a/auriculares-beats-y-soundcore/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "Uno de los lagos más altos del mundo está desapareciendo. El problema no es que llueva menos, sino que el 93% de su agua se evapora",
-    "link": "https://www.xataka.com/ecologia-y-naturaleza/uno-lagos-altos-mundo-esta-desapareciendo-problema-no-que-llueva-sino-que-93-su-agua-se-evapora",
-    "summary": "A 3810 metros de altitud, entre Perú y Bolivia, se extiende una masa de agua de unos 8.500 kilómetros cuadrados que durante milenios ha actuado como un regulador climático y despensa del Altiplano andino. El lago Titicaca es el lago navegable más alto del planeta, pero en los últimos años sus orillas no paran de retroceder, puesto que entre mayo y noviembre de este año su nivel ha caído alrededor de 64 centímetros y las previsiones apuntan a que podría perder otros 15 o 20 centímetros antes de que acabe el año. Lo que pasa. El descenso coyuntural de los últimos meses, que ya dejó escenas de embarcaciones varadas y totorales secos durante la sequía de 2023, es solo la punta del iceberg. A partir de ese momento, tres investigaciones reconstruyen con precisión cómo funciona realmente la fontanería del Titicaca, y el diagnóstico apunta a que el problema no es que llueva menos, sino que el lago se está convirtiendo en una gigantesca sartén expuesta al calentamiento del altiplano. El verdadero sumidero. Durante décadas, la falta de estaciones de medición continuas en toda la cuenca obligó a estimar el balance hídrico del lago con márgenes de incertidumbre muy altos. Para resolverlo, se f",
-    "published": "2026-12-15T14:02:03+00:00",
-    "image": "https://i.blogs.es/ccd8fd/lago-titicaca/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "Amazon se asegura al menos 70 lanzamientos en un cohete que no ha volado nunca",
-    "link": "https://www.xataka.com/espacio/amazon-se-asegura-al-70-lanzamientos-cohete-que-no-ha-volado-nunca",
-    "summary": "Amazon Leo quiere plantar cara a Starlink, pero la industria no se lo está poniendo fácil. De los cuatro cohetes que está utilizando últimamente para sus lanzamientos, actualmente hay dos en tierra. Por un lado, el New Glenn de Blue Origin, que explotó durante una prueba en mayo , destruyendo incluso su plataforma de lanzamiento. Por otro, el Vulcan de ULA, que precisamente falló el pasado mes de noviembre cuando intentaba poner en órbita 40 satélites de Amazon Leo. Solo siguen operativos el Ariane 64, con el que se lanzó con éxito otro lote de satélites poco después del incidente de ULA, y el Falcon 9 de SpaceX. Este último llevará a cabo un nuevo lanzamiento próximamente, pero depender de tu principal competidor no es la mejor opción del mundo cuando quieres destacar. Por todo esto, Amazon ha cerrado un suculento contrato con Relativity Space para volar a bordo de su Terran R. ¿El problema? Se trata de un cohete que, por ahora, no ha volado jamás. 70 lanzamientos. Amazon ha acordado con Relativity 28 lanzamientos para 2028, aunque la compañía ha puesto a su disposición un total de 70. Se espera que Terran R haga su vuelo inaugural en 2027 si todo va bien, así que para entonces ya",
-    "published": "2026-12-15T13:57:46+00:00",
-    "image": "https://i.blogs.es/38ae20/terran-r/1024_2000.jpeg"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Diseño definitivo del Galaxy S27 Pro confirmado por la FCC",
-    "link": "https://www.muycomputer.com/2026/12/15/diseno-definitivo-del-galaxy-s27-pro-confirmado-por-la-fcc/",
-    "summary": "La FCC de Estados Unidos ha confirmado el diseño del Galaxy S27 Pro, un smartphone con el que Samsung abrirá una nueva categoría dentro de su línea Galaxy S, y que complementará al resto de modelos que, en teoría, se mantendrán sin cambios. Con esto quiero decir que veremos un Galaxy S27 estándar, un S27+ […] La entrada Diseño definitivo del Galaxy S27 Pro confirmado por la FCC se publicó primero en MuyComputer .",
-    "published": "2026-12-15T13:23:59+00:00",
-    "image": ""
-  },
-  {
-    "source": "Xataka",
-    "title": "Android Auto despliega su mayor rediseño en años: modo claro, mapas a pantalla completa y un Gemini menos invasivo",
-    "link": "https://www.xataka.com/automovil/android-auto-despliega-su-mayor-rediseno-anos-modo-claro-mapas-a-pantalla-completa-gemini-invasivo",
-    "summary": "Google ha empezado a desplegar la nueva interfaz de Android Auto que presentó en mayo. El rediseño es de los más profundos que la plataforma ha recibido en mucho tiempo, y de momento solo llega a quienes forman parte del programa beta de forma gradual. Se espera que la versión estable para todos llegue a partir de 2027. Lenguaje visual . Más allá de lo estético, Android Auto necesitaba sobre todo un cambio para adaptarse y aprovechar los distintos formatos de pantalla de los coches. El rediseño adopta Material 3 Expressive , el lenguaje visual que Google ya usa en sus móviles. Lo que ya se puede ver. Durante esta primera fase, encontraremos novedades sobre todo en lo visual y en comodidad de uso: Modo claro. Ahora hay tres opciones: claro, oscuro y automático, que alterna entre los dos según el sensor de luz del coche. Mapas de borde a borde. Google Maps ocupa ahora toda la pantalla. Además, la tarjeta de música o vídeo se puede apartar deslizándola para dejar el mapa despejado, algo especialmente útil en pantallas panorámicas o verticales. Un Gemini más discreto. El asistente se adapta al nuevo tema claro y ya no abre las ventanas que tapaban buena parte de la interfaz. Ajustes rá",
-    "published": "2026-12-15T13:22:44+00:00",
-    "image": "https://i.blogs.es/b1e9d6/android-auto/1024_2000.png"
-  },
-  {
-    "source": "Applesfera",
-    "title": "Un ChatGPT que controle todo tu Mac con la voz. Existe, se llama Skydive y hay un truco para usarlo desde España",
-    "link": "https://www.applesfera.com/aplicaciones-os-x-1/chatgpt-que-controle-todo-tu-mac-voz-existe-se-llama-skydive-hay-truco-para-usarlo-espana",
-    "summary": "\"Espectacular\" es el adjetivo que más se está repitiendo al describir a Skydive, la nueva aplicación de los creadores de ChatGPT . Esta aplicación sirve \"simplemente\" para controlar el Mac con la voz. Y que ese \"simplemente\" no se malinterprete. Lo que Skydive trae se antoja como un cambio importantísimo en la era de la IA . Y sí, probablemente estés harto de leer eso prácticamente cada semana cuando alguna gran compañía presenta nuevos modelos o aplicaciones, pero esto tiene claros tintes de serlo. No había nada igual. Qué es Skydive y cómo usarlo Imagen: OpenAI Lo llamativo de Skydive es que, como con anteriores herramientas de OpenAI, se ha lanzado únicamente para macOS . Suponemos que la idea en el futuro es llevarla también a Windows e incluso a plataformas móviles, pero a día de hoy es solo a los ordenadores de Apple donde llega. Otra limitación es que solamente está disponible para usuarios de pago de ChatGPT en Estados Unidos . No obstante, se puede utilizar con una VPN anclada en este territorio. Eso sí, necesitarás hablar en inglés en cualquier caso, ya que de momento solo funciona en la lengua de Shakespeare. Técnicamente no hace falta tener una app aparte. Basta con ten",
-    "published": "2026-12-15T13:01:59+00:00",
-    "image": "https://i.blogs.es/0b2c66/skydive/1024_2000.jpeg"
-  },
-  {
-    "source": "Xataka",
-    "title": "Parece magia, pero es ChatGPT: Skydive deja controlar el ordenador con la voz. Así lo he probado en España",
-    "link": "https://www.xataka.com/robotica-e-ia/como-activar-chatgpt-skydive-espana-requisitos-pasos-para-controlar-mac-solo-voz",
-    "summary": "Para manejar un ordenador es necesario utilizar dos elementos: el teclado y el ratón. Puede sustituirse el primero por la voz y el segundo por un touchpad (o una pantalla táctil), pero estos dos métodos de entrada han continuado inamovibles casi desde que Steve Jobs introdujo el ratón que había visto en Xerox en el primer Macintosh . Ahora, con la IA existe una tercera vía de control: el computer use. Skydive hace extremadamente sencillo usar el Mac por completo solo con la voz. ¿Qué es ChatGPT Skydive? Es una nueva herramienta que ha introducido OpenAI en su aplicación para ordenadores Mac. Con ella, y siempre que puedas activarla, tendrás completo acceso a tu Mac usando como dedos y ratón la inteligencia de ChatGPT Astra . Puedes decirle que abra tus emails, que mueva archivos de una carpeta a otra, que rellene un formulario en pantalla e, incluso, que experimente con el juego que tenga en pantalla. Skydive ejecutará las acciones físicamente sobre la pantalla mientras tú ves todos los pasos. ChatGPT Skydive suma el control por IA a las capacidades inteligentes de los modelos GPT. Lo he estado probando y funciona realmente bien: sabe qué tiene que hacer cuando se lo dices, se muev",
-    "published": "2026-12-15T13:00:00+00:00",
-    "image": "https://i.blogs.es/657573/chatgpt-skydive-portada/1024_2000.jpeg"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Liquid Frames: multigeneración de fotogramas en cualquier GPU",
-    "link": "https://www.muycomputer.com/2026/12/15/liquid-frames-multigeneracion-de-fotogramas-en-cualquier-gpu/",
-    "summary": "La multigeneración de fotogramas es una tecnología de gran valor que, por desgracia, solo está disponible de forma oficial para las GeForce RTX 50, Sin embargo, existen herramientas y soluciones que permiten utilizarla de manera «oficiosa» en tarjetas gráficas «no compatibles», incluyendo además las Radeon de AMD y las Arc de Intel. Una de las […] La entrada Liquid Frames: multigeneración de fotogramas en cualquier GPU se publicó primero en MuyComputer .",
-    "published": "2026-12-15T12:07:53+00:00",
-    "image": ""
-  },
-  {
-    "source": "Applesfera",
-    "title": "iOS 27.3 cierra 137 vulnerabilidades y hay alguna que da escalofríos",
-    "link": "https://www.applesfera.com/ios/ios-27-3-cierra-137-vulnerabilidades-hay-alguna-que-da-escalofrios",
-    "summary": "iOS 27.3 viene cargado de novedades . Es una gran actualización para cerrar el año. Si no es por el modo oscuro de Safari, es por la nueva app Salud . Hay motivos de sobra para lanzarse a actualizar . Pero si aun así ninguno te llama la atención, al menos que sea por seguridad. iOS 27.3 corrige 137 vulnerabilidades en el iPhone y el iPad. La mayoría son fallos muy técnicos, pero alguno da escalofríos, como el de una app sin permisos que podía ver lo que tecleábamos en otras aplicaciones, contraseñas incluidas. Apple publica una nota de seguridad con cada actualización y la de iOS 27.3 enumera 137 vulnerabilidades corregidas. Y eso solo en iOS y iPadOS, porque Apple ha lanzado a la vez macOS Golden Gate 27.3, watchOS 27.3, tvOS 27.3 y visionOS 27.3. Si sumamos los parches de todos los sistemas, l a cifra supera los 340 . Una veintena de agujeros WebKit y ocho en el kernel WebKit es el motor que usa Safari para mostrar las páginas web y también el que utilizan las apps que abren páginas web dentro de ellas. Apple corrige 21 fallos en él. La mayoría se activaban con una web preparada a propósito , capaz de cerrar Safari de golpe o de corromper la memoria del iPhone. Otro permitía a un",
-    "published": "2026-12-15T12:01:58+00:00",
-    "image": "https://i.blogs.es/3f99b1/27-3/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "El MacBook Neo se deja ver entre las ofertas de Navidad. Pero solo tienes unas pocas horas para comprarlo rebajado",
-    "link": "https://www.applesfera.com/seleccion/macbook-neo-se-deja-ver-ofertas-navidad-solo-tienes-unas-pocas-horas-para-comprarlo-rebajado",
-    "summary": "Desde que el MacBook Neo subió de precio hace ya casi medio año, hemos visto pocas ofertas. Y las que hemos visto han sido muy pequeñas. Pero la cosa ha cambiado en plena época Navideña con unos Apple Days en MediaMarkt cargados de descuentos. Ahora, el ordenador de Apple se puede comprar por 699 euros , el mismo precio que vimos en meses como junio. Eso sí, los Apple Days de MediaMarkt finalizan en pocas horas. Concretamente, mañana, 16 de diciembre, a las 09:00 horas. MacBook Neo (8 GB, 256 GB) PVP en MediaMarkt — 699,00 € Fnac — 713,00 € PcComponentes — 739,00 € El Corte Inglés — 759,00 € Reacondicionados Back Market — 739,00 € El precio podría variar. Obtenemos comisión por estos enlaces Un buen precio para el MacBook económico El MacBook Neo es un ordenador portátil especialmente interesante por su relación calidad-precio. Quizás no sea el más potente de Apple, pero sí que es ideal tanto para estudiantes como para trabajadores , sobre todo si buscamos realizar tareas de ofimática, navegación por Internet y algo de edición de imágenes. En Applesfera Qué monitor comprar para Mac en 2026: Guía de monitores de alta definición para Mac mini y MacBook A nivel interno incorpora el A1",
-    "published": "2026-12-15T11:35:57+00:00",
-    "image": "https://i.blogs.es/2bd809/macbook-neo/1024_2000.jpeg"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Vuelve la GeForce RTX 3070 Ti: primeras unidades disponibles a final de mes",
-    "link": "https://www.muycomputer.com/2026/12/15/vuelve-la-geforce-rtx-3070-ti-primeras-unidades-disponibles-a-final-de-mes/",
-    "summary": "Fuentes chinas aseguran que varias ensambladoras, entre las que se encuentran GIGABYTE, MSI y Palit, van a relanzar la GeForce RTX 3070 Ti. Este movimiento puede parecer extraño, pero tiene una explicación, y es que con la crisis de la DRAM y el aumento del coste de los nodos de fabricación más avanzados los precios […] La entrada Vuelve la GeForce RTX 3070 Ti: primeras unidades disponibles a final de mes se publicó primero en MuyComputer .",
-    "published": "2026-12-15T10:51:44+00:00",
-    "image": ""
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Timekettle anuncia AI Memory+ para su gama de dispositivos de traducción",
-    "link": "https://www.muycomputer.com/2026/12/15/timekettle-ai-memory-dispositivos-traduccion/",
-    "summary": "Los traductores automáticos han evolucionado considerablemente durante los últimos años. Herramientas como Google Translate y los dispositivos de traducción simultánea permiten comunicarnos en diferentes idiomas con una facilidad que hasta hace poco parecía ciencia ficción. Sin embargo, todavía tienen un problema importante: no siempre comprenden el contexto de una conversación. Los nombres propios, las expresiones […] La entrada Timekettle anuncia AI Memory+ para su gama de dispositivos de traducción se publicó primero en MuyComputer .",
-    "published": "2026-12-15T10:32:26+00:00",
-    "image": ""
-  },
-  {
-    "source": "Applesfera",
-    "title": "Firefox y Chrome se quejaron de los impedimentos de Apple para tener sus motores en el iPhone. Apple lo soluciona... en parte",
-    "link": "https://www.applesfera.com/ios/firefox-chrome-se-quejaron-impedimentos-apple-para-tener-sus-motores-iphone-apple-soluciona-parte",
-    "summary": "Da igual que uses Safari en el iPhone que Firefox, Chrome, Opera, Brave o cualquier otro. En resumidas cuentas, es como usar siempre el mismo navegador, pero con distinta apariencia. Eso se debe a que todos van impulsados por la misma tecnología de fondo, que es algo que en la Unión Europea quieren combatir, pero que Apple no ha terminado de permitir. A lomos de WebKit. Así es como se llama el motor del navegador Safari de iOS que es, a su vez, el mismo que tienen absolutamente todos los navegadores que se instalen en el iPhone, ya que es una imposición de Apple a nivel mundial, salvo en la Unión Europea. Eso hace que, en esencia, todos los navegadores de iOS sean iguales salvo por la interfaz. Con WebKit, todos los navegadores tienen el mismo renderizado de páginas webs, mismas compatibilidades y mismas limitaciones a la hora de implementar funcionalidades. De ahí que durante años fuese una queja recurrente por parte de los desarrolladores, que sentían muy limitadas sus opciones en iOS. En Applesfera Sí, Apple puede eliminar tus archivos de iCloud con iOS 27.3. Pero no es lo que parece Precedentes. Hace casi tres años que entró en vigor la DMA , normativa europea para la competenc",
-    "published": "2026-12-15T10:31:27+00:00",
-    "image": "https://i.blogs.es/8ce772/navegadores-iphone/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "El iPhone Air apunta a despedirse tras dos generaciones",
-    "link": "https://www.applesfera.com/rumores/iphone-air-apunta-a-despedirse-dos-generaciones",
-    "summary": "Apple ha probado varias veces a meter un \"tercer iPhone\" entre el normal y el Pro, pero nunca le ha terminado de salir bien . Al iPhone mini le dio tiempo a dos partidos con el 12 mini y el 13 mini. El iPhone Plus aguantó tres (14 Plus, 15 Plus y 16 Plus). Cinco años entre ambos que terminaron igual: despidiéndose por falta de ventas. El iPhone Air llegó en 2025 para intentarlo con otra idea, la de ser el iPhone más fino que ha hecho Apple, y todo apunta a que va a correr la misma suerte. Fixed Focus Digital , un reconocido filtrador chino, no encuentra ni rastro de un iPhone Air 3 en los planes de Apple. Así que el iPhone Air 2 que llegaría en primavera podría ser el último . A estas alturas Apple tampoco necesita más modelos complementarios, porque ya tiene el iPhone normal, el Pro, el Duo y la gama \"e\". Lo que sí se queda es todo lo aprendido . El iPhone Duo es en el fondo un iPhone Air que se dobla, y el iPhone del 20 aniversario va a heredar muchísimo de él. Dos modelos fugaces que dejan la esencia del iPhone Air repartida por toda la familia. Lo que sabemos de un vistazo El rumor : no hay rastro de un iPhone Air 3 en los planes de Apple para 2027 y 2028. iPhone Air 2 : llegar",
-    "published": "2026-12-15T09:30:00+00:00",
-    "image": "https://i.blogs.es/77650e/iphone-air-2/1024_2000.jpeg"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "El firmware UEFI será obligatorio para ejecutar las nuevas versiones de Windows 11 en 2027",
-    "link": "https://www.muycomputer.com/2026/12/15/el-firmware-uefi-sera-obligatorio-para-ejecutar-las-nuevas-versiones-de-windows-11-en-2027/",
-    "summary": "Las nuevas versiones preliminares y las futuras versiones del sistema operativo Windows 11 no se iniciarán en equipos con BIOS heredada. Si bien Windows 11 siempre ha requerido una UEFI moderna para su compatibilidad oficial, los usuarios podían omitir este requisito y ejecutarlo en un equipo con BIOS heredada. Esto no será posible en el […] La entrada El firmware UEFI será obligatorio para ejecutar las nuevas versiones de Windows 11 en 2027 se publicó primero en MuyComputer .",
-    "published": "2026-12-15T09:21:43+00:00",
-    "image": ""
-  },
-  {
-    "source": "Applesfera",
-    "title": "iOS 27.3 cambia las reglas de iCloud y Apple podrá eliminar tus archivos. La clave está en cómo los compartes",
-    "link": "https://www.applesfera.com/seguridad/apple-puede-eliminar-tus-archivos-icloud-ios-27-3-no-que-parece",
-    "summary": "Es probable que leas que, a partir de iOS 27.3 , macOS 27.3 y el resto de versiones lanzadas esta semana, Apple puede ver, examinar y eliminar tus archivos almacenados en iCloud Drive. Y es cierto... a medias. Podrá hacerlo, pero no con todos los archivos y no en todas las circunstancias . De hecho, no es algo exclusivo de la plataforma de Apple. Google Drive, Dropbox, OneDrive y otras tantas plataformas de almacenamiento en la nube llevan años aplicando una serie de políticas con las carpetas y archivos compartidos abiertamente por el usuario. Es decir, que no se aplica a todos los archivos. Y eso es exactamente lo que hará Apple. Qué cambia con las versiones 27.3 Imagen: Applesfera Bien sea con la opción gratuita de 5 GB o con cualquier plan de iCloud+, es posible almacenar decenas y decenas de archivos en iCloud Drive. De serie, solamente tú puedes acceder a ellos y ni siquiera Apple puede verlos, así que ni mucho menos podrá borrarlos. También desde hace años es posible compartir carpetas completas con otros usuarios, para lo cual existen dos opciones: Invitar a personas que tienen ya una cuenta de Apple , a las cuales puedes compartir dicho archivo o carpeta a través de Mensaj",
-    "published": "2026-12-15T08:15:00+00:00",
-    "image": "https://i.blogs.es/64f3a4/icloud/1024_2000.jpeg"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "GTA VI convierte una broma de hace 18 años en una mecánica de juego",
-    "link": "https://www.muycomputer.com/2026/12/15/gta-vi-convierte-una-broma-de-hace-18-anos-en-una-mecanica-de-juego/",
-    "summary": "Entre las numerosas posibilidades que ofrece el smartphone de los protagonistas de GTA VI, del que ya hablamos al abordar la posibilidad de escuchar las emisoras de radio fuera del coche, encontramos una aplicación cuya historia merece especial atención. Se trata de Scooter Bros, un servicio que permite a Jason y Lucía solicitar la entrega […] La entrada GTA VI convierte una broma de hace 18 años en una mecánica de juego se publicó primero en MuyComputer .",
-    "published": "2026-12-15T08:01:22+00:00",
-    "image": ""
-  },
-  {
-    "source": "Applesfera",
-    "title": "iOS 27.3 estrena la nueva app Salud y es lo mejor que le ha pasado en años",
-    "link": "https://www.applesfera.com/aplicaciones-ios/ios-27-3-estrena-nueva-app-salud-mejor-que-le-ha-pasado-anos",
-    "summary": "La app Salud lleva con nosotros muchísimos años , pero entender gracias a ella cómo estaba nuestro cuerpo era tarea difícil. El Apple Watch mide nuestro ritmo cardíaco o cómo dormimos. Los últimos modelos, como el Series 12 , incluso nos dicen cuánta energía tenemos para afrontar el día. Mientras tanto, la app Salud seguía siendo poco más que un buscador. Con iOS 27.3 Apple por fin la ha cambiado de arriba abajo . El cambio es espectacular. Ahora tenemos información en tiempo real, ejercicios para saber cómo estamos físicamente o una edad biológica que nos dice si estamos más jóvenes (o mayores) de lo que creemos. La he estado probando a fondo y es de lo mejor que le ha pasado en años. Lo que necesitas para tener la nueva app Salud Como mínimo iOS 27.3 Un iPhone 15 Pro o posterior, porque la app usa funciones de Apple Intelligence. Es opcional, pero con un Apple Watch podrás sacarle todo el partido. La nueva pestaña Datos te da todo el día de un vistazo Nada más abrirla, la app es muchísimo más simple . Abajo tienes dos pestañas que se llevan todo el protagonismo: Datos y Longevidad. Datos es la que más vamos a usar en el día a día. En la parte de arriba reúne varios apartados a lo",
-    "published": "2026-12-15T07:35:09+00:00",
-    "image": "https://i.blogs.es/a9c3fd/salud/1024_2000.jpeg"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "El iPod encuentra una segunda vida dentro del iPhone",
-    "link": "https://www.muycomputer.com/2026/12/15/el-ipod-encuentra-una-segunda-vida-dentro-del-iphone/",
-    "summary": "Cuando en mayo de 2022 nos hacíamos eco de la desaparición del último iPod del catálogo de Apple, difícilmente podíamos imaginar que, apenas cuatro años después, estaríamos asistiendo a un renovado interés por estos reproductores musicales. Ya lo vimos el pasado mes de abril, al abordar cómo la generación Z está redescubriendo el encanto de […] La entrada El iPod encuentra una segunda vida dentro del iPhone se publicó primero en MuyComputer .",
-    "published": "2026-12-15T07:01:32+00:00",
-    "image": ""
-  },
-  {
-    "source": "Hipertextual",
-    "title": "OpenAI presenta una IA que maneja tu Mac como si fuera una persona",
-    "link": "https://hipertextual.com/inteligencia-artificial/openai-skydive-que-es-como-funciona/",
-    "summary": "OpenAI ha lanzado una actualización para ChatGPT que le permitirá controlar tu ordenador a una velocidad nunca antes vista. Conocida como Skydive, esta interfaz puede controlar aplicaciones y realizar tareas mediante lenguaje natural, ya sea escribiendo o hablando. OpenAI la ha descrito como una forma de usar tu ordenador \"a la velocidad del pensamiento\". Según […] Seguir leyendo: OpenAI presenta una IA que maneja tu Mac como si fuera una persona",
-    "published": "2026-12-15T00:41:28+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/openai-skydive-2.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-  },
-  {
-    "source": "Hipertextual",
-    "title": "TikTok llega a Disney+ con vídeos cortos de ‘Avengers: Doomsday’",
-    "link": "https://hipertextual.com/cine-television/tiktok-disney-plus-videos-app/",
-    "summary": "Disney ha anunciado una colaboración con TikTok para añadir vídeos cortos a su servicio de streaming. El gigante de Hollywood lanzó una iniciativa conocida como TikTok on Disney+, la cual incluirá vídeos creados por fans y ciertos creadores. Los primeros en aparecer en la plataforma estarán centrados en Avengers: Doomsday, la próxima película de Marvel […] Seguir leyendo: TikTok llega a Disney+ con vídeos cortos de ‘Avengers: Doomsday’",
-    "published": "2026-12-14T20:45:54+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/07/Avengers-Doomsday-San-Diego-Comic-Con.jpg?fit=1024%2C614&quality=70&strip=all&ssl=1"
-  },
-  {
-    "source": "Hipertextual",
-    "title": "Google presenta un Gemini mucho más ambicioso: así funciona su nuevo agente de IA",
-    "link": "https://hipertextual.com/inteligencia-artificial/gemini-agent-nuevo-asistente-google/",
-    "summary": "Google está transformando a Gemini en un nuevo asistente autónomo y proactivo. Siguiendo los pasos de Meta, el gigante tecnológico anunció Gemini Agent, una IA que puede gestionar tareas a lo largo del día a través de una conversación. A diferencia de la versión habitual, que responde preguntas y te ayuda a encontrar cosas, esta […] Seguir leyendo: Google presenta un Gemini mucho más ambicioso: así funciona su nuevo agente de IA",
-    "published": "2026-12-14T18:56:34+00:00",
-    "image": "https://imgs.hipertextual.com/wp-content/uploads/2026/12/vega_blog_inline1_261213b_blog.mp4"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "GTA VI empieza a superar en PC el rendimiento de las consolas",
-    "link": "https://www.muycomputer.com/2026/12/14/gta-vi-empieza-a-superar-en-pc-el-rendimiento-de-las-consolas/",
-    "summary": "Apenas han transcurrido tres semanas desde que nos hacíamos eco de los primeros proyectos para llevar GTA VI a PC sin esperar al lanzamiento oficial por parte de Rockstar, y los avances que está consiguiendo la comunidad resultan verdaderamente sorprendentes. Hace unos días comprobábamos que el videojuego ya era capaz de funcionar con una gráfica […] La entrada GTA VI empieza a superar en PC el rendimiento de las consolas se publicó primero en MuyComputer .",
-    "published": "2026-12-14T18:54:22+00:00",
-    "image": ""
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Corea del Sur quiere convertir la IA en un servicio universal",
-    "link": "https://www.muycomputer.com/2026/12/14/corea-del-sur-quiere-convertir-la-ia-en-un-servicio-universal/",
-    "summary": "La democratización del acceso a la inteligencia artificial empieza a adquirir una nueva dimensión, en la que las administraciones públicas pueden desempeñar un papel determinante. Ya vimos un ejemplo de ello en agosto del año pasado, cuando el Gobierno británico planteó la posibilidad de ofrecer ChatGPT Plus gratuitamente a toda su población. Corea del Sur […] La entrada Corea del Sur quiere convertir la IA en un servicio universal se publicó primero en MuyComputer .",
-    "published": "2026-12-14T18:31:21+00:00",
-    "image": ""
-  },
-  {
-    "source": "Applesfera",
-    "title": "Ya es oficial: Apple lanza iOS 27.3 y estas son todas las novedades que llegan al iPhone",
-    "link": "https://www.applesfera.com/ios/oficial-apple-lanza-ios-27-3-estas-todas-novedades-que-llegan-al-iphone",
-    "summary": "Se acaba de lanzar una de las actualizaciones más grandes de iOS 27 . Se trata de iOS 27.3, versión que llegó en beta a principios de noviembre y que ahora está disponible para todos. Entre sus novedades, hay un rediseño de la aplicación de Salud , así como mejoras en pequeños elementos del sistema e incluso un reconocimiento facial para el iPhone Duo. Al igual que las anteriores, iOS 27.3 es compatible con iPhone 11 y modelos posteriores . La versión está ya disponible a nivel mundial, por lo que si tienes uno de estos dispositivos, deberías poder actualizar ya. Índice de Contenidos (10) Novedades que trae iOS 27.3 al iPhone Nueva app de Salud Reconocimiento facial en iPhone Duo Modo oscuro en Safari Seguridad Otras novedades de iOS 27.3 Cómo actualizar tu iPhone a iOS 27.3 Desde los ajustes Con un Mac Con un PC Windows Novedades que trae iOS 27.3 al iPhone Una gran novedad y otras pequeñas novedades y cambios conforman la nueva actualización de iOS 27.3. Estas son las más destacadas. Nueva app de Salud Se trata de la mayor renovación de la app en años con un diseño mucho más ordenado e intuitivo. La idea es que la app deje de ser un simple almacén para las métricas y sea una herr",
-    "published": "2026-12-14T18:13:00+00:00",
-    "image": "https://i.blogs.es/83def5/ios-27.3/1024_2000.jpeg"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Core Ultra 9 4970K, primeras señales de que Intel puede plantar cara a los Ryzen X3D",
-    "link": "https://www.muycomputer.com/2026/12/14/core-ultra-9-4970k-primeras-senales-de-que-intel-puede-plantar-cara-a-los-ryzen-x3d/",
-    "summary": "Hace unas semanas, cuando conocimos las especificaciones de siete procesadores de la familia Core Ultra 4000, destacábamos la importancia que Intel ha concedido a la memoria caché en su próxima generación de procesadores. Su apuesta por competir con los Ryzen X3D de AMD mediante configuraciones con grandes cantidades de caché L3 constituye una de las […] La entrada Core Ultra 9 4970K, primeras señales de que Intel puede plantar cara a los Ryzen X3D se publicó primero en MuyComputer .",
-    "published": "2026-12-14T18:01:46+00:00",
-    "image": ""
-  },
-  {
-    "source": "Hipertextual",
-    "title": "El jefe de Anthropic (Claude) admite que no entiende cómo funciona la IA",
-    "link": "https://hipertextual.com/inteligencia-artificial/jefe-anthropic-no-sabe-como-funciona-ia/",
-    "summary": "Dario Amodei, uno de los personajes más influyentes en el desarrollo de la inteligencia artificial, admitió que no entiende del todo esa tecnología. El director ejecutivo de Anthropic afirmó que ni su empresa ni el resto de la industria comprenden lo que ocurre dentro de los modelos avanzados de IA. El responsable de Claude dio […] Seguir leyendo: El jefe de Anthropic (Claude) admite que no entiende cómo funciona la IA",
-    "published": "2026-12-14T17:45:37+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/dario-amodei-anthropic.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Anthropic y la paradoja de crear una inteligencia artificial que todavía no comprendemos",
-    "link": "https://www.muycomputer.com/2026/12/14/anthropic-y-la-paradoja-de-crear-una-inteligencia-artificial-que-todavia-no-comprendemos/",
-    "summary": "Ayer mismo nos hacíamos eco del descubrimiento de un posible planeta enano con ayuda de Claude, una extraordinaria demostración de las posibilidades que ofrece la inteligencia artificial en el ámbito de la investigación científica. Hoy, curiosamente, el protagonista vuelve a ser Anthropic, aunque por una razón muy diferente. Dario Amodei, máximo responsable de la compañía, […] La entrada Anthropic y la paradoja de crear una inteligencia artificial que todavía no comprendemos se publicó primero en MuyComputer .",
-    "published": "2026-12-14T17:34:12+00:00",
-    "image": ""
-  },
-  {
-    "source": "Applesfera",
-    "title": "\"El iPhone 20 Pro será una gran renovación\". Lo confirma el rumorólogo más importante de Apple",
-    "link": "https://www.applesfera.com/rumores/iphone-20-pro-sera-gran-renovacion-confirma-rumorologo-importante-apple",
-    "summary": "Del iPhone del 20 aniversario ya sabemos bastantes cosas. Las filtraciones hablan de una pantalla que se curva por los cuatro lados, de unos bordes casi invisibles e incluso de la vuelta del titanio . También se ha filtrado que Apple trabaja con cuatro modelos: dos con pantalla plana y dos curvos, aunque todavía no está claro cuántos verán la luz finalmente. Muchos rumores y de fuentes muy distintas, así que faltaba que alguien pusiera algo de orden. Y ese alguien ha sido Mark Gurman, el rumorólogo con mejor historial en todo lo que tiene que ver con Apple. En su último informe vuelve a hablar del iPhone 20 Pro y del iPhone 20 Pro Max como una gran renovación respecto al iPhone 18 Pro . Con bordes casi invisibles y un cristal que se curva por los cuatro lados. Según cuenta, Apple quiere celebrar los 20 años del iPhone con un diseño nuevo de arriba abajo. Lo que sabemos de un vistazo Modelos : iPhone 20 Pro y iPhone 20 Pro Max. Diseño : nuevo de arriba abajo, con bordes casi invisibles. Pantalla : cristal curvado por los cuatro lados. Material : podría volver el titanio. Software : iOS 28 renovaría la multitarea para aprovechar la pantalla curva. Cuándo : septiembre de 2027, junto a",
-    "published": "2026-12-14T17:01:25+00:00",
-    "image": "https://i.blogs.es/90d4b1/iphone-20/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "Apple dice que no llega tarde a la IA. Sus próximos movimientos dicen otra cosa",
-    "link": "https://www.applesfera.com/rumores/apple-dice-que-no-llega-tarde-a-ia-sus-proximos-movimientos-dicen-otra-cosa",
-    "summary": "Aunque John Ternus cree que a Apple no se le ha pasado el tren de la IA y \"vende\" las maravillas de Siri AI , la realidad es bien distinta . La nueva Siri existe, pero sigue muy limitada geográficamente. Incluso, en aquellos dispositivos y países en los que funciona, se nota que aún tiene mucho margen de mejora . Por un lado, se filtra que el nuevo CEO ha pedido rehacer iOS para poder adaptarlo a la era de la IA. Sobre todo para la IA agéntica que se espera que debute en iOS 28 y compañía. Ahora también sabemos que Apple prepara cambios importantes en una parte menos visible de su estrategia, pero fundamental para que todo lo demás funcione. Apple quiere darle vitaminas a sus servidores Imagen: Apple El filtrador Mark Gurman cuenta que uno de los grandes retos de Apple para 2027 está en una renovación de su infraestructura de servidores . En cncreto, la compañía estaría preparando una nueva generación de Private Cloud Compute, que es como llama a su sistema de procesamiento en la nube para aquellas peticiones exigentes que Apple Intelligence no puede ejecutar en el propio dispositivo. El motivo es que parte de las funciones actuales de Apple Intelligence en la nube todavía funciona",
-    "published": "2026-12-14T16:03:07+00:00",
-    "image": "https://i.blogs.es/cb375b/apple-intelligence/1024_2000.jpeg"
-  },
-  {
-    "source": "Hipertextual",
-    "title": "Ahora tienes que pagar para jugar al Solitario de Windows sin ver anuncios",
-    "link": "https://hipertextual.com/software/solitario-de-windows-anuncios-suscripcion/",
-    "summary": "El Solitario de Windows supo ser un juego extremadamente adictivo para cualquiera con acceso a un PC, especialmente durante la década del noventa. Fue un favorito de los usuarios desde su introducción en Windows 3.0, acarreando esa popularidad a versiones posteriores del software. Sin embargo, con el correr de los años no ha podido librarse […] Seguir leyendo: Ahora tienes que pagar para jugar al Solitario de Windows sin ver anuncios",
-    "published": "2026-12-14T15:03:56+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Solitario2.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-  },
-  {
-    "source": "MuyComputer",
-    "title": "Este emulador DOS crea un PC retro virtual adaptado a cada juego",
-    "link": "https://www.muycomputer.com/2026/12/14/este-emulador-dos-crea-un-pc-retro-virtual-adaptado-a-cada-juego/",
-    "summary": "A pesar de que el PC es, sin duda, una de las plataformas con mayor retrocompatibilidad y mejor soporte a nivel de legado en juegos es cierto que hay títulos muy antiguos que, al final, no funcionan con un sistema operativo actual como Windows 11, o pueden funcionar pero con serios problemas a nivel técnico […] La entrada Este emulador DOS crea un PC retro virtual adaptado a cada juego se publicó primero en MuyComputer .",
-    "published": "2026-12-14T15:01:01+00:00",
-    "image": ""
-  },
-  {
-    "source": "MuyComputer",
-    "title": "PS6 podría contar con su propia alternativa a DLSS Ray Reconstruction: te explicamos por qué es importante",
-    "link": "https://www.muycomputer.com/2026/12/14/ps6-podria-contar-con-su-propia-alternativa-a-dlss-ray-reconstruction-te-explicamos-por-que-es-importante/",
-    "summary": "PS6 va a contar con una GPU Radeon de AMD basada en la arquitectura RDNA 5. Sabemos, gracias a la información que han ido dando tanto la propia AMD como Sony que esta consola estará mejor preparada para trabajar con trazado de rayos, y que soportará tecnologías de IA aplicada a gaming de nueva generación, […] La entrada PS6 podría contar con su propia alternativa a DLSS Ray Reconstruction: te explicamos por qué es importante se publicó primero en MuyComputer .",
-    "published": "2026-12-14T13:42:43+00:00",
-    "image": ""
-  },
-  {
-    "source": "Hipertextual",
-    "title": "Olvídate de los MacBook Pro sin pantalla táctil: pagar por el touch dejará de ser opcional",
-    "link": "https://hipertextual.com/apple/apple-podria-eliminar-macbook-pro-sin-pantalla-tactil/",
-    "summary": "Apple trabaja para eliminar los MacBook Pro sin pantalla táctil de su catálogo, según Mark Gurman. En la edición más reciente de su newsletter Power On, el periodista de Bloomberg habló sobre los planes de la compañía para 2027. El próximo año estará especialmente cargado de lanzamientos, con la celebración del vigésimo aniversario del iPhone […] Seguir leyendo: Olvídate de los MacBook Pro sin pantalla táctil: pagar por el touch dejará de ser opcional",
-    "published": "2026-12-14T13:33:20+00:00",
-    "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/10/Apple-MacBook-Pro-with-PROLED-XDR-Display-lifestyle-remote-work-261028-scaled.jpg?fit=1024%2C683&quality=70&strip=all&ssl=1"
-  },
-  {
-    "source": "Applesfera",
-    "title": "Si vas a comprar un iPhone, hoy es el día para hacerlo. Este móvil vuelve a bajar a su precio mínimo histórico durante unas horas",
-    "link": "https://www.applesfera.com/seleccion/vas-a-comprar-iphone-hoy-dia-para-hacerlo-este-movil-vuelve-a-bajar-a-su-precio-minimo-historico-durante-unas-horas",
-    "summary": "Si hay un móvil que ha recibido muchas, y muy buenas, ofertas desde su lanzamiento, ese ha sido el iPhone Air , y no en el iPhone 17e que es el más económico de la marca. Lo vimos rebajado durante el Black Friday, y ahora también lo tenemos a muy buen precio durante el Día sin IVA de MediaMarkt que ha caído hasta los 799 euros . iPhone Air (256 GB) PVP en MediaMarkt — 799,00 € Reacondicionados Back Market — 715,00 € El precio podría variar. Obtenemos comisión por estos enlaces Un iPhone potente, muy delgado y con un buen precio El iPhone Air estará de oferta hasta mañana, 15 de diciembre , a las 09:00 horas. Se trata de la mejor oferta que ha tenido la tienda hasta la fecha, pasando de costar los 1.319 euros habitual a los 799 euros actuales. Eso sí, únicamente está disponible en su configuración de 256 GB. En Applesfera iPhone reacondicionados 2026: los mejores móviles usados y qué tener en cuenta antes de comprar uno Si dejamos a un lado el iPhone Duo que desplegado es más finito (5,2 mm), el iPhone Air es el móvil de Apple con formato tradicional más delgado. Tiene un grosor de 5,6 mm y un tamaño que no vemos en otros de los móviles actuales de Apple con una diagonal de pantalla",
-    "published": "2026-12-14T11:31:22+00:00",
-    "image": "https://i.blogs.es/3fd6ab/iphone-air/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "2027 apunta a ser el gran año del Apple Watch: filtrados nuevos modelos y mejoras en watchOS 28",
-    "link": "https://www.applesfera.com/rumores/2027-apunta-a-ser-gran-ano-apple-watch-filtrados-nuevos-modelos-mejoras-watchos-28",
-    "summary": "Salvo aquel año en el que se rumoreó un Apple Watch con bordes planos, los relojes de Apple apenas han cambiado en más de diez años. Sin embargo, un informe reciente del filtrador Mark Gurman apunta a una renovación profunda de toda la gama , incluyendo también novedades en cuando a software. Solamente el Apple Watch Series 13 estaba \"asegurado\". No por Apple, pero sí por el sentido común viendo que cada año se renueva esta gama. Los 'Ultra' y 'SE' no siempre salen anualmente, pero el filtrador asegura que llegarán el año que viene con novedades. Y lo mejor es que ha dado detalles acerca de los cambios previstos. Nuevo diseño para las tres gamas de Apple Watch Apple Watch SE 3, Apple Watch Series 12 y Apple Watch Ultra 4 | Imagen: Apple No se espera una gran revolución como diseños redondos o alguna otra estética, pero Mark Gurman sí adelanta que habrá rediseño en las tres familias de Apple Watch . Y no serán simples retoques, al menos por lo que se sabe por el momento. El motivo, según Gurman, es que la compañía lleva mucho tiempo sin introducir cambios significativos en el diseño de sus relojes. El Apple Watch Series 12 , por ejemplo, sigue manteniendo la misma esencia que el Ser",
-    "published": "2026-12-14T10:31:22+00:00",
-    "image": "https://i.blogs.es/e7fb3c/apple-watch/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "Así pinta el 2027 de Apple: un marzo cargado de lanzamientos y lo gordo guardado para después",
-    "link": "https://www.applesfera.com/rumores/asi-pinta-2027-apple-marzo-cargado-lanzamientos-gordo-guardado-para-despues",
-    "summary": "Diciembre cierra un año de Apple para el recuerdo . En este final de año hemos tenido el MacBook Pro táctil y el iPhone Duo . Dos productos que durante años solo han existido en los rumores y que por fin podemos tener en la mano. Un Mac para tocar y un iPhone para doblar. Y todo esto con John Ternus recién sentado en su silla de CEO. Menudo estreno. Pero en Cupertino ya tienen la cabeza puesta en 2027 , y el año nuevo está a la vuelta de la esquina. Mark Gurman, el mayor rumorólogo de Apple, ha adelantado en su último informe todo el calendario de lanzamientos. Es el año en que el iPhone cumple 20 años y, según él, el más cargado de la historia de Apple. Aquí te lo resumimos por fechas, para que sepas qué llega y cuándo. Lo que sabemos de un vistazo Hasta marzo : iPhone 18, iPhone 18e, iPad, MacBook Neo y MacBook Air. Primavera : iPad Air con OLED, iPad Pro, nuevos Apple Pencil e iPhone Air 2. Junio : las primeras gafas de Apple y iOS 28, en la WWDC. Otoño : iPhone 20 Pro, iPhone Duo 2, rediseño del Apple Watch y AirPods con cámara. Final de año : MacBook Pro con chip M7 y HomeView robótico. De marzo a primavera: el año arranca por la gama más asequible Pasar el fin de año con un p",
-    "published": "2026-12-14T09:31:22+00:00",
-    "image": "https://i.blogs.es/1715ed/apple-keynote/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "Apple quiere cambiar la forma de gestionar apps en el iPhone. Y ya se ha filtrado para iOS 28",
-    "link": "https://www.applesfera.com/rumores/se-esta-empezando-a-calentar-gurman-filtra-novedades-ios-28-que-prepara-apple",
-    "summary": "Aunque estamos aún a seis meses de su presentación, iOS 28 está ya desarrollándose. Y más allá de la polémica visión contraria del CEO y el Vicepresidente de Software , se están ya trabajando en novedades específicas respecto a la multitarea o a los gestos para moverse entre aplicaciones. Así al menos lo ha filtrado Mark Gurman, quien en su último informe explica que Apple está ya replanteándose cómo gestionar varias apps al mismo tiempo en sus dispositivos. Esto es especialmente relevante en dispositivos que ya admiten múltiples apps a la vez como el iPhone Duo , aunque los cambios se prevén para todos. Apple quiere darle una vuelta a la multitarea de iOS 28 Imagen: Applesfera Según ha explicado Gurman, Apple está ya trabajando en un rediseño de la multitarea que llegaría también a otros sistemas de la compañía. Y aunque parece que todavía no hay una idea final acerca de cómo será, el filtrador afirma que el desarrollo está \"empezando a calentarse\" en el sentido de que está ganando intensidad de cara a la WWDC27. La idea sería adaptar mejor esta experiencia a los cambios de hardware . Gurman pone como ejemplo el iPhone Duo, que acaba de estrenarse con un sistema de multitarea bast",
-    "published": "2026-12-14T07:50:00+00:00",
-    "image": "https://i.blogs.es/e2ab21/multitarea-ios-28/1024_2000.jpeg"
-  },
-  {
-    "source": "Applesfera",
-    "title": "Cómo hacer una copia de seguridad de Mac de la forma más fácil",
-    "link": "https://www.applesfera.com/tutoriales/como-hacer-copia-seguridad-mac-forma-facil-1",
-    "summary": "Poder hacer una copia de seguridad del Mac es fundamental para mantener todos nuestros datos a salvo . Es evidente que podemos sincronizar mucha información a través de iCloud u otros servicios en la nube. Y ya te avanzamos que Time Machine es la mejor fórmula, aunque no la única. Esta herramienta viene integrada en macOS y permite automatizar las copias de seguridad para que no tengamos que preocuparnos de hacerlas manualmente. Como sea, aquí te contamos cómo hacer una copia de seguridad del Mac y cómo recuperar tus archivos si los pierdes. Un almacenamiento externo... y nada más Si eres nuevo en las plataformas de Apple, o en materia de copias de seguridad, lo primero en lo que debes fijarte para mantener la información de tu Mac a salvo es en Time Machine. Este es el nombre del sistema de copias de seguridad del Mac , y un excelente recurso que, de la forma más sencilla posible, te permite guardar todo el contenido de tu ordenador en un almacenamiento externo. Imagen: Apple Para utilizarlo necesitas un disco duro o SSD externo. Lo recomendable es que tenga más capacidad que el almacenamiento interno de tu Mac . Por ejemplo, si tu ordenador tiene 512 GB, puedes optar por una unid",
-    "published": "2026-12-13T17:01:23+00:00",
-    "image": "https://i.blogs.es/985d73/copia-seguridad-mac/1024_2000.jpeg"
   }
 ]
